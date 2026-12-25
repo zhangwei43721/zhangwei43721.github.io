@@ -863,9 +863,9 @@
 </ul>
 </li>
 </ul>
-<blockquote>
-<p><strong>命名规范</strong>：库文件名通常遵循 <code>lib&lt;库名&gt;.后缀</code> 的格式。例如 <code>libmath.a</code> 或 <code>libcustom.so</code>。链接时使用 <code>-l&lt;库名&gt;</code>，如 <code>-lmath</code>、<code>-lcustom</code>。</p>
-</blockquote>
+<div class="tag-plugin colorful note" color="blue"><div class="title"><strong><p>命名规范</p>
+</strong></div><div class="body"><p>库文件名通常遵循 <code>lib&lt;库名&gt;.后缀</code> 的格式。例如 <code>libmath.a</code> 或 <code>libcustom.so</code>。链接时使用 <code>-l&lt;库名&gt;</code>，如 <code>-lmath</code>、<code>-lcustom</code>。</p></div></div>
+
 <hr>
 <h3 id="2-静态库的制作与使用"><a href="#2-静态库的制作与使用" class="headerlink" title="2. 静态库的制作与使用"></a>2. 静态库的制作与使用</h3><h4 id="2-1-制作静态库"><a href="#2-1-制作静态库" class="headerlink" title="2.1 制作静态库"></a>2.1 制作静态库</h4><p>假设有功能模块 <code>a.c</code> 和 <code>b.c</code>。</p>
 <ol>
@@ -884,9 +884,9 @@
 </ul>
 </li>
 </ol>
-<h4 id="重点：库的依赖顺序"><a href="#重点：库的依赖顺序" class="headerlink" title="重点：库的依赖顺序"></a>重点：库的依赖顺序</h4><blockquote>
-<p>如果库 <code>libb.a</code> 依赖于 <code>liba.a</code>，那么在链接时，被依赖的库最好放在后面，不然链接器找不到定义</p>
-<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># 正确: -la 在 -lb 之后</span></span><br><span class="line">gcc main.c -o main -L. -lb -la</span><br><span class="line"></span><br><span class="line"><span class="comment"># 错误: 链接器找不到 fa 的定义</span></span><br><span class="line">gcc main.c -o main -L. -la -lb</span><br></pre></td></tr></tbody></table></figure></blockquote>
+<h4 id="重点：库的依赖顺序"><a href="#重点：库的依赖顺序" class="headerlink" title="重点：库的依赖顺序"></a>重点：库的依赖顺序</h4><div class="tag-plugin colorful note" color="amber"><div class="title"><strong><p>链接顺序注意</p>
+</strong></div><div class="body"><p>如果库 <code>libb.a</code> 依赖于 <code>liba.a</code>，那么在链接时，被依赖的库最好放在后面，不然链接器找不到定义</p><figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># 正确: -la 在 -lb 之后</span></span><br><span class="line">gcc main.c -o main -L. -lb -la</span><br><span class="line"></span><br><span class="line"><span class="comment"># 错误: 链接器找不到 fa 的定义</span></span><br><span class="line">gcc main.c -o main -L. -la -lb</span><br></pre></td></tr></tbody></table></figure></div></div>
+
 <hr>
 <h3 id="3-动态库的制作与应用"><a href="#3-动态库的制作与应用" class="headerlink" title="3. 动态库的制作与应用"></a>3. 动态库的制作与应用</h3><h4 id="3-1-制作动态库"><a href="#3-1-制作动态库" class="headerlink" title="3.1 制作动态库"></a>3.1 制作动态库</h4><ol>
 <li><p><strong>生成位置无关的目标文件 (<code>.o</code>)</strong>：<br>动态库的代码必须是<strong>位置无关代码 (PIC)</strong>，因为它在内存中的加载地址是不固定的</p>

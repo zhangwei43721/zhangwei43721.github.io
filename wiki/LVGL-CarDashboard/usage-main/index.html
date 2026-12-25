@@ -374,7 +374,7 @@
     <div class="top bread-nav footnote"><div class="top-row"><div class="left" id="breadcrumb"><a class="cap breadcrumb" href="/">主页</a>
 <span class="sep"></span><a class="cap breadcrumb" id="menu" href="/wiki/">文档</a><span class="sep"></span><a class="cap breadcrumb" id="proj" href="/wiki/LVGL-CarDashboard/">车载仪表盘</a>
 </div></div><div class="meta-row">
-<div class="flex-row" id="post-meta"><span class="text created">更新于：<time datetime="2026-12-17T14:27:49.139Z">2026-12-17</time></span></div>
+<div class="flex-row" id="post-meta"><span class="text created">更新于：<time datetime="2026-12-25T10:39:01.529Z">2026-12-25</time></span></div>
 </div></div>
     
     <div class="bottom only-title">
@@ -389,9 +389,9 @@
   </div></div>
 <article class="md-text content slide-up"><p><code>main.c</code> 文件是整个项目的<strong>Orchestrator (编排器) 和 Bootstrap Loader (引导加载程序)</strong>。它负责在程序启动时进行所有必要的初始化，然后进入一个无限循环来驱动整个应用程序的运行。</p>
 <p>其最核心的设计是利用 C 语言的<strong>预处理器 (Preprocessor)</strong>，特别是 <code>#if USE_SDL ... #else ... #endif</code> 这样的<strong>条件编译 (Conditional Compilation)</strong> 块，来实现平台代码的抽象。这意味着同一份 <code>main.c</code> 源代码，无需任何修改，就可以被编译成面向完全不同硬件平台的两个版本：一个用于 PC/SDL 仿真，另一个用于嵌入式 ARM/Framebuffer 运行。</p>
-<blockquote>
-<p><strong>关键点</strong>: <code>USE_SDL</code> 这个宏的值并不是由开发者手动修改的。它是由 <code>CMakeLists.txt</code> 在执行 <code>cmake</code> 配置阶段时，根据目标平台自动写入到 <code>lv_drv_conf.h</code> 文件中的，实现了完全的自动化。</p>
-</blockquote>
+<div class="tag-plugin colorful note" color="blue"><div class="title"><strong><p>关键点</p>
+</strong></div><div class="body"><p><code>USE_SDL</code> 这个宏的值并不是由开发者手动修改的。它是由 <code>CMakeLists.txt</code> 在执行 <code>cmake</code> 配置阶段时，根据目标平台自动写入到 <code>lv_drv_conf.h</code> 文件中的，实现了完全的自动化。</p></div></div>
+
 <h3 id="核心职责"><a href="#核心职责" class="headerlink" title="核心职责"></a>核心职责</h3><ol>
 <li><strong>平台硬件抽象层 (HAL) 初始化</strong>: 根据编译目标，选择性地初始化显示驱动（SDL 或 Framebuffer）和输入驱动（SDL Mouse/Keyboard 或 evdev）。</li>
 <li><strong>LVGL 核心库初始化</strong>: 调用 <code>lv_init()</code> 启动 LVGL 引擎。</li>

@@ -560,7 +560,7 @@
     <div class="top bread-nav footnote"><div class="top-row"><div class="left" id="breadcrumb"><a class="cap breadcrumb" href="/">主页</a>
 <span class="sep"></span><a class="cap breadcrumb" id="menu" href="/wiki/">文档</a><span class="sep"></span><a class="cap breadcrumb" id="proj" href="/wiki/Smart_Home_System/">智能家居系统</a>
 </div></div><div class="meta-row">
-<div class="flex-row" id="post-meta"><span class="text created">更新于：<time datetime="2026-10-01T10:41:09.010Z">2026-10-01</time></span></div>
+<div class="flex-row" id="post-meta"><span class="text created">更新于：<time datetime="2026-12-25T10:45:43.840Z">2026-12-25</time></span></div>
 </div></div>
     
     <div class="bottom only-title">
@@ -574,7 +574,7 @@
   </div>
   </div></div>
 <article class="md-text content slide-up"><p>本项目根据编译目标平台的不同，依赖于不同的库。</p>
-<h3 id="1-PC-Linux-平台依赖"><a href="#1-PC-Linux-平台依赖" class="headerlink" title="1. PC (Linux) 平台依赖"></a>1. PC (Linux) 平台依赖</h3><p>在PC上编译时，项目依赖于您系统上已经安装好的开发库。您需要通过包管理器（如apt）来安装它们。</p>
+<div class="tag-plugin tabs" id="tab_22"><div class="nav-tabs"><div class="tab active"><a href="#tab_22-1">PC (Linux) 平台依赖</a></div><div class="tab"><a href="#tab_22-2">ARM 平台依赖</a></div></div><div class="tab-content"><div class="tab-pane active" id="tab_22-1"><p>在PC上编译时，项目依赖于您系统上已经安装好的开发库。您需要通过包管理器（如apt）来安装它们。</p>
 <ul>
 <li><strong>核心库</strong>: <code>build-essential</code>, <code>cmake</code>, <code>pkg-config</code></li>
 <li><strong>LVGL 模拟器</strong>: <code>libsdl2-dev</code></li>
@@ -582,9 +582,7 @@
 <li><strong>网络与通信</strong>: <code>libssl-dev</code>, <code>libcurl4-openssl-dev</code>, <code>libmosquitto-dev</code>, <code>libcjson-dev</code></li>
 </ul>
 <p>您可以使用以下命令在Debian/Ubuntu系统上一次性安装所有依赖：</p>
-<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo apt install build-essential cmake pkg-config libsdl2-dev libfreetype6-dev libpng-dev zlib1g-dev libssl-dev libcurl4-openssl-dev libmosquitto-dev libcjson-dev</span><br></pre></td></tr></tbody></table></figure>
-
-<h3 id="2-ARM-平台依赖"><a href="#2-ARM-平台依赖" class="headerlink" title="2. ARM 平台依赖"></a>2. ARM 平台依赖</h3><p>在为ARM平台交叉编译时，CMake被配置为<strong>不使用</strong>系统库，而是链接项目 <code>libs/</code> 目录下预编译好的<strong>静态库</strong>。</p>
+<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo apt install build-essential cmake pkg-config libsdl2-dev libfreetype6-dev libpng-dev zlib1g-dev libssl-dev libcurl4-openssl-dev libmosquitto-dev libcjson-dev</span><br></pre></td></tr></tbody></table></figure></div><div class="tab-pane" id="tab_22-2"><p>在为ARM平台交叉编译时，CMake被配置为<strong>不使用</strong>系统库，而是链接项目 <code>libs/</code> 目录下预编译好的<strong>静态库</strong>。</p>
 <p>这些库包括:</p>
 <ul>
 <li><code>libs/freetype/lib/arm/libfreetype.a</code></li>
@@ -593,10 +591,9 @@
 <li><code>libs/mosquitto/lib/libmosquitto.a</code></li>
 <li><code>libs/curl/lib/libcurl.a</code></li>
 </ul>
-<p>这种方式的好处是，您无需在交叉编译环境中为目标平台逐一编译这些依赖库，项目本身已经自带了这些“干粮”。</p>
+<p>这种方式的好处是，您无需在交叉编译环境中为目标平台逐一编译这些依赖库，项目本身已经自带了这些“干粮”。</p></div></div></div>
+
 <h3 id="3-库版本说明"><a href="#3-库版本说明" class="headerlink" title="3. 库版本说明"></a>3. 库版本说明</h3><p>所有使用的第三方库（如LVGL, cJSON, mosquitto等）直接使用其最新稳定版即可，项目没有对特定旧版本的依赖</p>
-<pre><code>
-</code></pre>
 
 
 
@@ -649,7 +646,7 @@
       <button type="button" class="cap-action ui-interactive card-hover card-hover--spotlight" data-shell-action="toggle-toc" aria-label="Toggle table of contents" aria-pressed="false"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6h11m-11 6h11m-11 6h11M4 6h1v4m-1 0h2m0 8H4c0-1 2-2 2-3s-1-1.5-2-1"/></svg></span></button>
     </div>
   
-  <div class="widget-body"><ol class="toc ui-collection-adapter"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#1-PC-Linux-%E5%B9%B3%E5%8F%B0%E4%BE%9D%E8%B5%96"><span class="toc-text">1. PC (Linux) 平台依赖</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#2-ARM-%E5%B9%B3%E5%8F%B0%E4%BE%9D%E8%B5%96"><span class="toc-text">2. ARM 平台依赖</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#3-%E5%BA%93%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E"><span class="toc-text">3. 库版本说明</span></a></li></ol></div>
+  <div class="widget-body"><ol class="toc ui-collection-adapter"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#3-%E5%BA%93%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E"><span class="toc-text">3. 库版本说明</span></a></li></ol></div>
   <div class="widget-footer"><a class="top ui-interactive" onclick="util.scrollTop()"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" d="M20.536 3.464C22 4.93 22 7.286 22 12s0 7.071-1.465 8.535C19.072 22 16.714 22 12 22s-7.071 0-8.536-1.465C2 19.072 2 16.714 2 12s0-7.071 1.464-8.536C4.93 2 7.286 2 12 2s7.071 0 8.535 1.464" opacity=".5"/><path fill="currentColor" d="M9.53 12.03a.75.75 0 0 1-1.06-1.06l3-3a.75.75 0 0 1 1.06 0l3 3a.75.75 0 1 1-1.06 1.06L12 9.56z"/><path fill="currentColor" d="M9.53 16.03a.75.75 0 0 1-1.06-1.06l3-3a.75.75 0 0 1 1.06 0l3 3a.75.75 0 1 1-1.06 1.06L12 13.56z"/></svg></span><span>回到顶部</span></a><a class="buttom ui-interactive" onclick="util.scrollComment()"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" d="m13.629 20.472l-.542.916c-.483.816-1.69.816-2.174 0l-.542-.916c-.42-.71-.63-1.066-.968-1.262c-.338-.197-.763-.204-1.613-.219c-1.256-.021-2.043-.098-2.703-.372a5 5 0 0 1-2.706-2.706C2 14.995 2 13.83 2 11.5v-1c0-3.273 0-4.91.737-6.112a5 5 0 0 1 1.65-1.651C5.59 2 7.228 2 10.5 2h3c3.273 0 4.91 0 6.113.737a5 5 0 0 1 1.65 1.65C22 5.59 22 7.228 22 10.5v1c0 2.33 0 3.495-.38 4.413a5 5 0 0 1-2.707 2.706c-.66.274-1.447.35-2.703.372c-.85.015-1.275.022-1.613.219c-.338.196-.548.551-.968 1.262" opacity=".5"/><path fill="currentColor" d="M7.25 9A.75.75 0 0 1 8 8.25h8a.75.75 0 0 1 0 1.5H8A.75.75 0 0 1 7.25 9m0 3.5a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 0 1.5H8a.75.75 0 0 1-.75-.75"/></svg></span><span>参与讨论</span></a></div>
 </widget>
 

@@ -558,7 +558,7 @@
     <div class="top bread-nav footnote"><div class="top-row"><div class="left" id="breadcrumb"><a class="cap breadcrumb" href="/">主页</a>
 <span class="sep"></span><a class="cap breadcrumb" id="menu" href="/wiki/">文档</a><span class="sep"></span><a class="cap breadcrumb" id="proj" href="/wiki/Smart_Home_System/">智能家居系统</a>
 </div></div><div class="meta-row">
-<div class="flex-row" id="post-meta"><span class="text created">更新于：<time datetime="2026-10-01T10:41:09.013Z">2026-10-01</time></span></div>
+<div class="flex-row" id="post-meta"><span class="text created">更新于：<time datetime="2026-12-25T10:39:01.507Z">2026-12-25</time></span></div>
 </div></div>
     
     <div class="bottom only-title">
@@ -641,9 +641,9 @@
 <p>编辑 <code>obj/Include/config.h</code> 文件，修改以下宏定义：</p>
 <figure class="highlight c"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">#<span class="keyword">define</span> MQTT_BROKER_HOST <span class="string">"192.168.1.100"</span>  <span class="comment">// MQTT 服务器的 IP 地址或域名</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">define</span> MQTT_BROKER_PORT 1883            <span class="comment">// 端口，默认为 1883</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">define</span> MQTT_KEEPALIVE 60                <span class="comment">// 心跳超时时间</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">define</span> MQTT_USERNAME <span class="string">"test"</span>             <span class="comment">// 用户名 (如果服务器需要)</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">define</span> MQTT_PASSWORD <span class="string">"123456"</span>           <span class="comment">// 密码 (如果服务器需要)</span></span></span><br></pre></td></tr></tbody></table></figure>
 
-<blockquote>
-<p><strong>提示</strong>：如果您的服务器部署在运行代码的同一台机器上，地址可以是 <code>"127.0.0.1"</code>。如果是局域网内的另一台设备，请填写其局域网IP地址。</p>
-</blockquote>
+<div class="tag-plugin colorful note" color="blue"><div class="title"><strong><p>提示</p>
+</strong></div><div class="body"><p>如果您的服务器部署在运行代码的同一台机器上，地址可以是 <code>"127.0.0.1"</code>。如果是局域网内的另一台设备，请填写其局域网IP地址。</p></div></div>
+
 <h4 id="步骤-3：测试服务器连通性"><a href="#步骤-3：测试服务器连通性" class="headerlink" title="步骤 3：测试服务器连通性"></a>步骤 3：测试服务器连通性</h4><p>在运行主项目前，您可以使用命令行工具 <code>mosquitto_sub</code> 和 <code>mosquitto_pub</code> 来验证服务器是否正常工作。</p>
 <ol>
 <li><p><strong>打开一个终端，订阅主题</strong><br>该命令会监听多个主题，等待消息。</p>

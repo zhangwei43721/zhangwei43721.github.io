@@ -560,7 +560,7 @@
     <div class="top bread-nav footnote"><div class="top-row"><div class="left" id="breadcrumb"><a class="cap breadcrumb" href="/">主页</a>
 <span class="sep"></span><a class="cap breadcrumb" id="menu" href="/wiki/">文档</a><span class="sep"></span><a class="cap breadcrumb" id="proj" href="/wiki/Smart_Home_System/">智能家居系统</a>
 </div></div><div class="meta-row">
-<div class="flex-row" id="post-meta"><span class="text created">更新于：<time datetime="2026-10-01T10:41:09.009Z">2026-10-01</time></span></div>
+<div class="flex-row" id="post-meta"><span class="text created">更新于：<time datetime="2026-12-25T10:39:01.456Z">2026-12-25</time></span></div>
 </div></div>
     
     <div class="bottom only-title">
@@ -578,7 +578,7 @@
 <figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">git <span class="built_in">clone</span> https://github.com/zhangwei43721/Smart_Home_System.git</span><br><span class="line"><span class="built_in">cd</span> Smart_Home_System</span><br></pre></td></tr></tbody></table></figure>
 
 
-<h2 id="2-在Linux-PC上模拟运行"><a href="#2-在Linux-PC上模拟运行" class="headerlink" title="2. 在Linux PC上模拟运行"></a>2. 在Linux PC上模拟运行</h2><p>这是一种无需硬件即可快速验证UI和业务逻辑的方法</p>
+<h2 id="2-编译与运行"><a href="#2-编译与运行" class="headerlink" title="2. 编译与运行"></a>2. 编译与运行</h2><div class="tag-plugin tabs" id="tab_21"><div class="nav-tabs"><div class="tab active"><a href="#tab_21-1">Linux PC 模拟运行</a></div><div class="tab"><a href="#tab_21-2">ARM 交叉编译</a></div></div><div class="tab-content"><div class="tab-pane active" id="tab_21-1"><p>这是一种无需硬件即可快速验证UI和业务逻辑的方法</p>
 <ol>
 <li><p><strong>创建构建目录</strong>：</p>
 <figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">mkdir</span> build</span><br><span class="line"><span class="built_in">cd</span> build</span><br></pre></td></tr></tbody></table></figure>
@@ -594,8 +594,7 @@
 <figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">./Smart_Home</span><br></pre></td></tr></tbody></table></figure>
 <p>此时，您应该能看到一个SDL窗口弹窗，显示项目的LVGL界面。</p>
 </li>
-</ol>
-<h2 id="3-交叉编译-嵌入式目标"><a href="#3-交叉编译-嵌入式目标" class="headerlink" title="3. 交叉编译 (嵌入式目标)"></a>3. 交叉编译 (嵌入式目标)</h2><p>当您需要为ARM等嵌入式平台编译时，需要指定交叉编译工具链。</p>
+</ol></div><div class="tab-pane" id="tab_21-2"><p>当您需要为ARM等嵌入式平台编译时，需要指定交叉编译工具链。</p>
 <ol>
 <li><p><strong>准备工具链文件</strong>:<br>修改 <code>arm-gcc.cmake</code> 工具链文件，内容如下，你需要指定这些工具链到自己安装的目录下：</p>
 <figure class="highlight cmake"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">set</span>(CMAKE_SYSTEM_NAME Generic)</span><br><span class="line"><span class="keyword">set</span>(CMAKE_C_COMPILER arm-none-eabi-gcc)</span><br><span class="line"><span class="keyword">set</span>(CMAKE_CXX_COMPILER arm-none-eabi-g++)</span><br><span class="line"><span class="comment"># ... 其他工具链相关设置</span></span><br></pre></td></tr></tbody></table></figure>
@@ -607,7 +606,7 @@
 <figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">make</span><br></pre></td></tr></tbody></table></figure>
 <p>编译完成后，将生成适用于目标平台的二进制文件到 <code>bin/</code> 目录下，您可以通过烧录工具将其下载到硬件中运行。</p>
 </li>
-</ol>
+</ol></div></div></div>
 
 
 
@@ -660,7 +659,7 @@
       <button type="button" class="cap-action ui-interactive card-hover card-hover--spotlight" data-shell-action="toggle-toc" aria-label="Toggle table of contents" aria-pressed="false"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6h11m-11 6h11m-11 6h11M4 6h1v4m-1 0h2m0 8H4c0-1 2-2 2-3s-1-1.5-2-1"/></svg></span></button>
     </div>
   
-  <div class="widget-body"><ol class="toc ui-collection-adapter"><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#1-%E5%85%8B%E9%9A%86%E4%BB%93%E5%BA%93"><span class="toc-text">1. 克隆仓库</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#2-%E5%9C%A8Linux-PC%E4%B8%8A%E6%A8%A1%E6%8B%9F%E8%BF%90%E8%A1%8C"><span class="toc-text">2. 在Linux PC上模拟运行</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#3-%E4%BA%A4%E5%8F%89%E7%BC%96%E8%AF%91-%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%9B%AE%E6%A0%87"><span class="toc-text">3. 交叉编译 (嵌入式目标)</span></a></li></ol></div>
+  <div class="widget-body"><ol class="toc ui-collection-adapter"><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#1-%E5%85%8B%E9%9A%86%E4%BB%93%E5%BA%93"><span class="toc-text">1. 克隆仓库</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#2-%E7%BC%96%E8%AF%91%E4%B8%8E%E8%BF%90%E8%A1%8C"><span class="toc-text">2. 编译与运行</span></a></li></ol></div>
   <div class="widget-footer"><a class="top ui-interactive" onclick="util.scrollTop()"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" d="M20.536 3.464C22 4.93 22 7.286 22 12s0 7.071-1.465 8.535C19.072 22 16.714 22 12 22s-7.071 0-8.536-1.465C2 19.072 2 16.714 2 12s0-7.071 1.464-8.536C4.93 2 7.286 2 12 2s7.071 0 8.535 1.464" opacity=".5"/><path fill="currentColor" d="M9.53 12.03a.75.75 0 0 1-1.06-1.06l3-3a.75.75 0 0 1 1.06 0l3 3a.75.75 0 1 1-1.06 1.06L12 9.56z"/><path fill="currentColor" d="M9.53 16.03a.75.75 0 0 1-1.06-1.06l3-3a.75.75 0 0 1 1.06 0l3 3a.75.75 0 1 1-1.06 1.06L12 13.56z"/></svg></span><span>回到顶部</span></a><a class="buttom ui-interactive" onclick="util.scrollComment()"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" d="m13.629 20.472l-.542.916c-.483.816-1.69.816-2.174 0l-.542-.916c-.42-.71-.63-1.066-.968-1.262c-.338-.197-.763-.204-1.613-.219c-1.256-.021-2.043-.098-2.703-.372a5 5 0 0 1-2.706-2.706C2 14.995 2 13.83 2 11.5v-1c0-3.273 0-4.91.737-6.112a5 5 0 0 1 1.65-1.651C5.59 2 7.228 2 10.5 2h3c3.273 0 4.91 0 6.113.737a5 5 0 0 1 1.65 1.65C22 5.59 22 7.228 22 10.5v1c0 2.33 0 3.495-.38 4.413a5 5 0 0 1-2.707 2.706c-.66.274-1.447.35-2.703.372c-.85.015-1.275.022-1.613.219c-.338.196-.548.551-.968 1.262" opacity=".5"/><path fill="currentColor" d="M7.25 9A.75.75 0 0 1 8 8.25h8a.75.75 0 0 1 0 1.5H8A.75.75 0 0 1 7.25 9m0 3.5a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 0 1.5H8a.75.75 0 0 1-.75-.75"/></svg></span><span>参与讨论</span></a></div>
 </widget>
 

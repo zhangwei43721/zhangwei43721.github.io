@@ -590,9 +590,9 @@
 <li><strong>跨平台</strong>：PowerShell Core（7.x）⽀持多操作系统。</li>
 <li><strong>安全性</strong>：默认情况下，脚本运⾏受执⾏策略限制（需要调整 <code>ExecutionPolicy</code>）。</li>
 </ul>
-<blockquote>
-<p><strong>注意</strong>：因为 PowerShell 默认是没有开启脚本权限的，所以需要先执⾏⼀下 <code>Get-ExecutionPolicy</code> 来看⼀眼权限，然后使⽤ <code>Set-ExecutionPolicy</code> 这个命令来临时给⼀下权限（只在当前窗⼝有效，关闭后需要重新给权限，这样会⽐较安全）。</p>
-</blockquote>
+<div class="tag-plugin colorful note" color="amber"><div class="title"><strong><p>注意</p>
+</strong></div><div class="body"><p>因为 PowerShell 默认是没有开启脚本权限的，所以需要先执⾏⼀下 <code>Get-ExecutionPolicy</code> 来看⼀眼权限，然后使⽤ <code>Set-ExecutionPolicy</code> 这个命令来临时给⼀下权限（只在当前窗⼝有效，关闭后需要重新给权限，这样会⽐较安全）。</p></div></div>
+
 <ul>
 <li><code>Restricted</code>：默认的设置，不允许任何 script 运⾏。</li>
 <li><code>AllSigned</code>：只能运⾏经过数字证书签名的 script。</li>
