@@ -574,7 +574,7 @@
   </div>
   </div></div>
 <article class="md-text content slide-up"><p>本项目根据编译目标平台的不同，依赖于不同的库。</p>
-<div class="tag-plugin tabs" id="tab_22"><div class="nav-tabs"><div class="tab active"><a href="#tab_22-1">PC (Linux) 平台依赖</a></div><div class="tab"><a href="#tab_22-2">ARM 平台依赖</a></div></div><div class="tab-content"><div class="tab-pane active" id="tab_22-1"><p>在PC上编译时，项目依赖于您系统上已经安装好的开发库。您需要通过包管理器（如apt）来安装它们。</p>
+<div class="tag-plugin tabs" id="tab_19"><div class="nav-tabs"><div class="tab active"><a href="#tab_19-1">PC (Linux) 平台依赖</a></div><div class="tab"><a href="#tab_19-2">ARM 平台依赖</a></div></div><div class="tab-content"><div class="tab-pane active" id="tab_19-1"><p>在PC上编译时，项目依赖于您系统上已经安装好的开发库。您需要通过包管理器（如apt）来安装它们。</p>
 <ul>
 <li><strong>核心库</strong>: <code>build-essential</code>, <code>cmake</code>, <code>pkg-config</code></li>
 <li><strong>LVGL 模拟器</strong>: <code>libsdl2-dev</code></li>
@@ -582,7 +582,7 @@
 <li><strong>网络与通信</strong>: <code>libssl-dev</code>, <code>libcurl4-openssl-dev</code>, <code>libmosquitto-dev</code>, <code>libcjson-dev</code></li>
 </ul>
 <p>您可以使用以下命令在Debian/Ubuntu系统上一次性安装所有依赖：</p>
-<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo apt install build-essential cmake pkg-config libsdl2-dev libfreetype6-dev libpng-dev zlib1g-dev libssl-dev libcurl4-openssl-dev libmosquitto-dev libcjson-dev</span><br></pre></td></tr></tbody></table></figure></div><div class="tab-pane" id="tab_22-2"><p>在为ARM平台交叉编译时，CMake被配置为<strong>不使用</strong>系统库，而是链接项目 <code>libs/</code> 目录下预编译好的<strong>静态库</strong>。</p>
+<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo apt install build-essential cmake pkg-config libsdl2-dev libfreetype6-dev libpng-dev zlib1g-dev libssl-dev libcurl4-openssl-dev libmosquitto-dev libcjson-dev</span><br></pre></td></tr></tbody></table></figure></div><div class="tab-pane" id="tab_19-2"><p>在为ARM平台交叉编译时，CMake被配置为<strong>不使用</strong>系统库，而是链接项目 <code>libs/</code> 目录下预编译好的<strong>静态库</strong>。</p>
 <p>这些库包括:</p>
 <ul>
 <li><code>libs/freetype/lib/arm/libfreetype.a</code></li>

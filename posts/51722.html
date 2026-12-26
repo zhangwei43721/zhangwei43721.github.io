@@ -33,12 +33,12 @@
     })();
   </script>
 
-  <meta name="description" content="我平时重度依赖 Claude Code，踩了不少坑，也摸索出了一些能切实提高效率的习惯。 今天整理了 15 个我最常用的技巧，有些是自己折腾出来的，有些是看别人操作学到的。直接上干货。 0.使用新出的自动模式Claude Code 最近新出了个自动模式，能让它自己根据上下文判断什么时候需要权限，什么时候不需要权限，什么时候需要开子代理，什么时候不需要开子代理，什么时候需要切 Plan 模式，什么时" data-stellar-page-meta="">
+  <meta name="description" content="整理 15 个高频实用的 Claude Code 开发习惯，涵盖自动模式、权限别名、项目初始化、反馈闭环、子代理与并行工作区。" data-stellar-page-meta="">
 <meta property="og:type" content="article" data-stellar-page-meta="">
 <meta property="og:title" content="15条高频实用的ClaudeCode技巧" data-stellar-page-meta="">
 <meta property="og:url" content="https://blog.skyforever.top/posts/51722" data-stellar-page-meta="">
 <meta property="og:site_name" content="Sky Blog" data-stellar-page-meta="">
-<meta property="og:description" content="我平时重度依赖 Claude Code，踩了不少坑，也摸索出了一些能切实提高效率的习惯。 今天整理了 15 个我最常用的技巧，有些是自己折腾出来的，有些是看别人操作学到的。直接上干货。 0.使用新出的自动模式Claude Code 最近新出了个自动模式，能让它自己根据上下文判断什么时候需要权限，什么时候不需要权限，什么时候需要开子代理，什么时候不需要开子代理，什么时候需要切 Plan 模式，什么时" data-stellar-page-meta="">
+<meta property="og:description" content="整理 15 个高频实用的 Claude Code 开发习惯，涵盖自动模式、权限别名、项目初始化、反馈闭环、子代理与并行工作区。" data-stellar-page-meta="">
 <meta property="og:locale" content="zh_CN" data-stellar-page-meta="">
 <meta property="og:image" content="https://image.skyforever.top/blog/2026/04/ba3de548854c7ead238f866c197fb1f2.webp" data-stellar-page-meta="">
 <meta property="article:author" content="Skyforever" data-stellar-page-meta="">
@@ -75,7 +75,7 @@
 
   
 
-  <script type="application/ld+json" data-stellar-page-meta="">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Skyforever","sameAs":[]},"dateCreated":"2026-04-16T00:07:28+08:00","dateModified":"2026-04-15T16:07:28.000Z","datePublished":"2026-04-16T00:07:28+08:00","description":"我平时重度依赖 Claude Code，踩了不少坑，也摸索出了一些能切实提高效率的习惯。\n今天整理了 15 个我最常用的技巧，有些是自己折腾出来的，有些是看别人操作学到的。直接上干货。\n0.使用新出的自动模式Claude Code 最近新出了个自动模式，能让它自己根据上下文判断什么时候需要权限，什么时候不需要权限，什么时候需要开子代理，什么时候不需要开子代理，什么时候需要切 Plan 模式，...","headline":"15条高频实用的ClaudeCode技巧","mainEntityOfPage":{"@type":"WebPage","@id":"https://blog.skyforever.top/posts/51722"},"publisher":{"@type":"Organization","name":"Skyforever","sameAs":[]},"url":"https://blog.skyforever.top/posts/51722","image":["https://image.skyforever.top/blog/2026/04/ba3de548854c7ead238f866c197fb1f2.webp"],"keywords":"Claude Code, Agent, AI","thumbnailUrl":"https://image.skyforever.top/blog/2026/04/ba3de548854c7ead238f866c197fb1f2.webp"}</script>
+  <script type="application/ld+json" data-stellar-page-meta="">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Skyforever","sameAs":[]},"dateCreated":"2026-04-16T00:07:28+08:00","dateModified":"2026-04-15T16:07:28.000Z","datePublished":"2026-04-16T00:07:28+08:00","description":"我平时重度依赖 Claude Code，踩了不少坑，也摸索出了一些能切实提高效率的习惯。\n今天整理了 15 个我最常用的技巧，有些是自己折腾出来的，有些是看别人操作学到的。还没装好环境的话可以先看 Claude Code 使用指南。\n先说新出的自动模式Claude Code 最近新出了个自动模式，能让它自己根据上下文判断什么时候需要权限，什么时候不需要权限，什么时候需要开子代理，什么时候不需...","headline":"15条高频实用的ClaudeCode技巧","mainEntityOfPage":{"@type":"WebPage","@id":"https://blog.skyforever.top/posts/51722"},"publisher":{"@type":"Organization","name":"Skyforever","sameAs":[]},"url":"https://blog.skyforever.top/posts/51722","image":["https://image.skyforever.top/blog/2026/04/ba3de548854c7ead238f866c197fb1f2.webp"],"keywords":"Claude Code, Agent, AI","thumbnailUrl":"https://image.skyforever.top/blog/2026/04/ba3de548854c7ead238f866c197fb1f2.webp"}</script>
   <!-- 修正主题写死的 viewport 缩放限制：移除 maximum-scale=1，允许双指缩放 -->
 <script>
 (function () {
@@ -246,114 +246,6 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;114514&#x2F;" title="用ai批量生成课设报告">
-  
-  
-  <span class="ui-collection__initial" aria-hidden="true">用</span>
-  
-    <span class="ui-collection__content">
-      
-      <span class="ui-collection__title">用ai批量生成课设报告</span>
-      
-      
-    </span>
-  
-  
-  
-</a>
-
-  
-    
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;51722&#x2F;" title="15条高频实用的ClaudeCode技巧">
-  
-  
-  <span class="ui-collection__initial" aria-hidden="true">1</span>
-  
-    <span class="ui-collection__content">
-      
-      <span class="ui-collection__title">15条高频实用的ClaudeCode技巧</span>
-      
-      
-    </span>
-  
-  
-  
-</a>
-
-  
-    
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;46321&#x2F;" title="2026年如何使用AI辅助做嵌入式开发">
-  
-  
-  <span class="ui-collection__initial" aria-hidden="true">2</span>
-  
-    <span class="ui-collection__content">
-      
-      <span class="ui-collection__title">2026年如何使用AI辅助做嵌入式开发</span>
-      
-      
-    </span>
-  
-  
-  
-</a>
-
-  
-    
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;15440&#x2F;" title="Linux命令速查手册">
-  
-  
-  <span class="ui-collection__initial" aria-hidden="true">L</span>
-  
-    <span class="ui-collection__content">
-      
-      <span class="ui-collection__title">Linux命令速查手册</span>
-      
-      
-    </span>
-  
-  
-  
-</a>
-
-  
-    
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;47291&#x2F;" title="BLE 低功耗蓝牙">
-  
-  
-  <span class="ui-collection__initial" aria-hidden="true">B</span>
-  
-    <span class="ui-collection__content">
-      
-      <span class="ui-collection__title">BLE 低功耗蓝牙</span>
-      
-      
-    </span>
-  
-  
-  
-</a>
-
-  
-    
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;25562&#x2F;" title="3D打印入门指南">
-  
-  
-  <span class="ui-collection__initial" aria-hidden="true">3</span>
-  
-    <span class="ui-collection__content">
-      
-      <span class="ui-collection__title">3D打印入门指南</span>
-      
-      
-    </span>
-  
-  
-  
-</a>
-
-  
-    
 <a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;114515&#x2F;" title="校园网多设备共享">
   
   
@@ -372,14 +264,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;53819&#x2F;" title="用国产模型写代码，我为什么换成了 Pi Agent">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;58575&#x2F;" title="IOS小火箭教程">
   
   
-  <span class="ui-collection__initial" aria-hidden="true">用</span>
+  <span class="ui-collection__initial" aria-hidden="true">I</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">用国产模型写代码，我为什么换成了 Pi Agent</span>
+      <span class="ui-collection__title">IOS小火箭教程</span>
       
       
     </span>
@@ -390,14 +282,122 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;37648&#x2F;" title="一个信息追踪 Python 脚本">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;114514&#x2F;" title="用ai批量生成课设报告">
   
   
-  <span class="ui-collection__initial" aria-hidden="true">一</span>
+  <span class="ui-collection__initial" aria-hidden="true">用</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">一个信息追踪 Python 脚本</span>
+      <span class="ui-collection__title">用ai批量生成课设报告</span>
+      
+      
+    </span>
+  
+  
+  
+</a>
+
+  
+    
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;46597&#x2F;" title="解决 GitHub 无法访问问题">
+  
+  
+  <span class="ui-collection__initial" aria-hidden="true">解</span>
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">解决 GitHub 无法访问问题</span>
+      
+      
+    </span>
+  
+  
+  
+</a>
+
+  
+    
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;30908&#x2F;" title="Keil MDK5 社区版安装与配置">
+  
+  
+  <span class="ui-collection__initial" aria-hidden="true">K</span>
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">Keil MDK5 社区版安装与配置</span>
+      
+      
+    </span>
+  
+  
+  
+</a>
+
+  
+    
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;3106&#x2F;" title="Vim技巧整理">
+  
+  
+  <span class="ui-collection__initial" aria-hidden="true">V</span>
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">Vim技巧整理</span>
+      
+      
+    </span>
+  
+  
+  
+</a>
+
+  
+    
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;114521&#x2F;" title="为博客搭建免费图床">
+  
+  
+  <span class="ui-collection__initial" aria-hidden="true">为</span>
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">为博客搭建免费图床</span>
+      
+      
+    </span>
+  
+  
+  
+</a>
+
+  
+    
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;61125&#x2F;" title="嘉立创EDA 核心快捷键与实用技巧速查">
+  
+  
+  <span class="ui-collection__initial" aria-hidden="true">嘉</span>
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">嘉立创EDA 核心快捷键与实用技巧速查</span>
+      
+      
+    </span>
+  
+  
+  
+</a>
+
+  
+    
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;11721&#x2F;" title="图形化Git使用指南">
+  
+  
+  <span class="ui-collection__initial" aria-hidden="true">图</span>
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">图形化Git使用指南</span>
       
       
     </span>
@@ -442,44 +442,45 @@
 <div class="flex-row" id="post-meta"><span class="text created">发布于：<time datetime="2026-04-15T16:07:28.000Z">2026-04-16</time></span><span class="sep updated"></span><span class="text updated">更新于：<time datetime="2026-04-15T16:07:28.000Z">2026-04-16</time></span></div>
 </div></div>
     
-    <div class="bottom only-title">
+    <div class="bottom">
       
       <div class="text-area">
         <h1 class="text title"><span>15条高频实用的ClaudeCode技巧</span></h1>
-        
+        <div class="text subtitle">少走弯路，把终端里的编程助手用顺手</div>
       </div>
     </div>
     
   </div>
   </div></div>
 <article class="md-text content slide-up"><p>我平时重度依赖 Claude Code，踩了不少坑，也摸索出了一些能切实提高效率的习惯。</p>
-<p>今天整理了 15 个我最常用的技巧，有些是自己折腾出来的，有些是看别人操作学到的。直接上干货。</p>
-<h4 id="0-使用新出的自动模式"><a href="#0-使用新出的自动模式" class="headerlink" title="0.使用新出的自动模式"></a>0.使用新出的自动模式</h4><p>Claude Code 最近新出了个自动模式，能让它自己根据上下文判断什么时候需要权限，什么时候不需要权限，什么时候需要开子代理，什么时候不需要开子代理，什么时候需要切 Plan 模式，什么时候不需要切 Plan 模式。</p>
+<p>今天整理了 15 个我最常用的技巧，有些是自己折腾出来的，有些是看别人操作学到的。还没装好环境的话可以先看 <a href="/posts/52013" data-md-link=""><span class="md-link-icon ui-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="currentColor"><g opacity=".5"><path d="M19.7388 4.26118C17.0572 1.57961 12.7095 1.57961 10.0279 4.26118L9.30707 4.98203C9.01418 5.27492 9.01418 5.7498 9.30707 6.04269C9.59997 6.33558 10.0748 6.33558 10.3677 6.04269L11.0886 5.32184C13.1844 3.22605 16.5823 3.22605 18.6781 5.32184C20.7739 7.41763 20.7739 10.8156 18.6781 12.9114L17.9573 13.6322C17.6644 13.9251 17.6644 14.4 17.9573 14.6929C18.2502 14.9858 18.725 14.9858 19.0179 14.6929L19.7388 13.972C22.4203 11.2905 22.4203 6.94276 19.7388 4.26118Z"></path><path d="M6.04269 9.30707C6.33558 9.59997 6.33558 10.0748 6.04269 10.3677L5.32184 11.0886C3.22605 13.1844 3.22605 16.5823 5.32184 18.6781C7.41763 20.7739 10.8156 20.7739 12.9114 18.6781L13.6322 17.9573C13.9251 17.6644 14.4 17.6644 14.6929 17.9573C14.9858 18.2501 14.9858 18.725 14.6929 19.0179L13.972 19.7388C11.2905 22.4203 6.94276 22.4203 4.26118 19.7388C1.57961 17.0572 1.57961 12.7095 4.26118 10.0279L4.98203 9.30707C5.27492 9.01418 5.7498 9.01418 6.04269 9.30707Z"></path></g><path d="M14.6933 9.30707C14.9862 9.59997 14.9862 10.0748 14.6933 10.3677L10.3682 14.6928C10.0753 14.9857 9.60045 14.9857 9.30756 14.6928C9.01467 14.3999 9.01467 13.9251 9.30756 13.6322L13.6327 9.30707C13.9255 9.01418 14.4004 9.01418 14.6933 9.30707Z"></path></g></svg></span>Claude Code 使用指南</a>。</p>
+<h2 id="先说新出的自动模式"><a href="#先说新出的自动模式" class="headerlink" title="先说新出的自动模式"></a>先说新出的自动模式</h2><p>Claude Code 最近新出了个自动模式，能让它自己根据上下文判断什么时候需要权限，什么时候不需要权限，什么时候需要开子代理，什么时候不需要开子代理，什么时候需要切 Plan 模式，什么时候不需要切 Plan 模式。</p>
 <p>自动模式不是简单的一刀切，把所有权限确认全关掉，而是走了一个更灵活的路子，在真正执行动作前，先让一个分类器模型过一遍，判断这个操作是不是安全、是不是符合你的任务意图。</p>
 <p>像大规模删文件、把敏感数据发到外部、危险命令执行、超出任务范围的异常操作，都会被重点拦截。</p>
 <p>如果分类器觉得不对劲，Claude 会先换办法，不行再回来找你确认。</p>
-<p>但也别高兴太早，Auto mode 并不是 100% 安全，相比 –dangerously-skip-permissions 虽然降低了风险，但并不能完全消除风险，官方仍然建议还是在隔离环境中使用。</p>
+<p>但也别高兴太早，Auto mode 并不是 100% 安全，相比 <code>--dangerously-skip-permissions</code> 虽然降低了风险，但并不能完全消除风险，官方仍然建议在隔离环境中使用。</p>
 <p>官方说它还会增加一点延迟和额外消耗，而且如果连续拦截太多次，最后还是会退回人工确认。</p>
-<p>说白了，默认模式太谨慎，裸奔模式太激进，Auto mode 就是卡是一种折中的方案。<br>目前官方写的是：Team 先用，Enterprise 和 API 正在陆续放开，需要 Claude Sonnet 4.6 或 Claude Opus 4.6，像 Claude 3、Haiku、Bedrock、Vertex、Foundry 这些暂时还不支持。</p>
+<p>说白了，默认模式太谨慎，裸奔模式太激进，Auto mode 就算是一种折中的方案。<br>目前官方写的是：Team 先用，Enterprise 和 API 正在陆续放开，需要 Claude Sonnet 4.6 或 Claude Opus 4.6，像 Claude 3、Haiku、Bedrock、Vertex、Foundry 这些暂时还不支持。</p>
 <p>CLI 开启方式是：</p>
-<p>claude –enable-auto-mode</p>
-<p>进入会话后，可以按 Shift + Tab 切换到 Auto 模式。</p>
-<h4 id="1-绕过权限弹窗并设置别名"><a href="#1-绕过权限弹窗并设置别名" class="headerlink" title="1. 绕过权限弹窗并设置别名"></a>1. 绕过权限弹窗并设置别名</h4><p>每次跑脚本都要点确认很烦。最省事的做法是直接在 shell 里配个别名：</p>
+<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># 启动并启用自动模式</span></span><br><span class="line">claude --enable-auto-mode</span><br></pre></td></tr></tbody></table></figure>
+
+<p>进入会话后，可以按 <code>Shift + Tab</code> 切换到 Auto 模式。</p>
+<h2 id="1-绕过权限弹窗并设置别名"><a href="#1-绕过权限弹窗并设置别名" class="headerlink" title="1. 绕过权限弹窗并设置别名"></a>1. 绕过权限弹窗并设置别名</h2><p>每次跑脚本都要点确认很烦。最省事的做法是直接在 shell 里配个别名：</p>
 <figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">alias</span> c-d=<span class="string">"claude --dangerously-skip-permissions"</span></span><br></pre></td></tr></tbody></table></figure>
 
 <p>或者去编辑 <code>~/.claude/settings.json</code> 文件（注意加这行 <code>skipDangerousModePermissionPrompt: true</code>）：</p>
 <figure class="highlight json"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"><span class="punctuation">{</span></span><br><span class="line">  <span class="attr">"permissions"</span><span class="punctuation">:</span> <span class="punctuation">{</span></span><br><span class="line">    <span class="attr">"defaultMode"</span><span class="punctuation">:</span> <span class="string">"bypassPermissions"</span></span><br><span class="line">  <span class="punctuation">}</span><span class="punctuation">,</span></span><br><span class="line">  <span class="attr">"skipDangerousModePermissionPrompt"</span><span class="punctuation">:</span> <span class="literal"><span class="keyword">true</span></span></span><br><span class="line"><span class="punctuation">}</span></span><br></pre></td></tr></tbody></table></figure>
 
 <p>搞定后下一次直接输入<code>c-d</code>拉起最高权限实例，清净很多。</p>
-<h4 id="2-用-claude-init-初始化-CLAUDE-md"><a href="#2-用-claude-init-初始化-CLAUDE-md" class="headerlink" title="2. 用 claude init 初始化 CLAUDE.md"></a>2. 用 <code>claude init</code> 初始化 CLAUDE.md</h4><p>接手老项目，别指望 AI 自己能瞬间领悟。直接在终端敲 <code>claude init</code>，它会自己摸索代码库并生成初版 <code>CLAUDE.md</code>（这是它分析出来的代码库基本情况，方便ClaudeCode快速上手）。</p>
+<h2 id="2-在会话内用-init-初始化-CLAUDE-md"><a href="#2-在会话内用-init-初始化-CLAUDE-md" class="headerlink" title="2. 在会话内用 /init 初始化 CLAUDE.md"></a>2. 在会话内用 <code>/init</code> 初始化 CLAUDE.md</h2><p>接手老项目，别指望 AI 自己能瞬间领悟。启动 Claude Code 进入会话后，输入 <code>/init</code>，它会自己摸索代码库并生成初版 <code>CLAUDE.md</code>（这是它分析出来的代码库基本情况，方便 Claude Code 快速上手）。</p>
 <p>就像你在公司带一个新人，你不是直接让他干活，而是先给新人一段时间去了解工作情况，这个功能就是让ai自己先去了解代码库，了解你代码的业务情况</p>
 <p>拿到ai理解的初版内容后一定要手动精简。保留项目简述、启动测试命令即可；编码规范用 <code>@</code> 引入外部规则文件。<br>最重要的是核心备忘——那些一旦删了 AI 就会写出报错代码的潜规则，保留到CLAUDE.md里。文档越短，效果越好。</p>
-<h4 id="3-告别纯命令行，用-UI-客户端"><a href="#3-告别纯命令行，用-UI-客户端" class="headerlink" title="3. 告别纯命令行，用 UI 客户端"></a>3. 告别纯命令行，用 UI 客户端</h4><p>终端里敲字费劲可以试试带 UI 的客户端。除了 VS Code 官方插件，最近我发现个非常有意思的 Web 看板项目<a target="_blank" rel="noopener" href="https://github.com/BloopAI/vibe-kanban/tree/main" data-md-link=""><span class="md-link-icon ui-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="currentColor"><g opacity=".5"><path d="M19.7388 4.26118C17.0572 1.57961 12.7095 1.57961 10.0279 4.26118L9.30707 4.98203C9.01418 5.27492 9.01418 5.7498 9.30707 6.04269C9.59997 6.33558 10.0748 6.33558 10.3677 6.04269L11.0886 5.32184C13.1844 3.22605 16.5823 3.22605 18.6781 5.32184C20.7739 7.41763 20.7739 10.8156 18.6781 12.9114L17.9573 13.6322C17.6644 13.9251 17.6644 14.4 17.9573 14.6929C18.2502 14.9858 18.725 14.9858 19.0179 14.6929L19.7388 13.972C22.4203 11.2905 22.4203 6.94276 19.7388 4.26118Z"></path><path d="M6.04269 9.30707C6.33558 9.59997 6.33558 10.0748 6.04269 10.3677L5.32184 11.0886C3.22605 13.1844 3.22605 16.5823 5.32184 18.6781C7.41763 20.7739 10.8156 20.7739 12.9114 18.6781L13.6322 17.9573C13.9251 17.6644 14.4 17.6644 14.6929 17.9573C14.9858 18.2501 14.9858 18.725 14.6929 19.0179L13.972 19.7388C11.2905 22.4203 6.94276 22.4203 4.26118 19.7388C1.57961 17.0572 1.57961 12.7095 4.26118 10.0279L4.98203 9.30707C5.27492 9.01418 5.7498 9.01418 6.04269 9.30707Z"></path></g><path d="M14.6933 9.30707C14.9862 9.59997 14.9862 10.0748 14.6933 10.3677L10.3682 14.6928C10.0753 14.9857 9.60045 14.9857 9.30756 14.6928C9.01467 14.3999 9.01467 13.9251 9.30756 13.6322L13.6327 9.30707C13.9255 9.01418 14.4004 9.01418 14.6933 9.30707Z"></path></g></svg></span>Vibe Kanban</a>。<br>你可以把任务分成“进行中、已完成、Review”，直接拖拽过去开启对应的 Claude Code 实例，让 Claude Code 多线并行操作非常直观。</p>
-<h4 id="4-连续按两次-ESC-快速回滚"><a href="#4-连续按两次-ESC-快速回滚" class="headerlink" title="4. 连续按两次 ESC 快速回滚"></a>4. 连续按两次 ESC 快速回滚</h4><p>发现代码改乱了，连按两次 ESC 可以直接触发回滚。</p>
+<h2 id="3-告别纯命令行，用-UI-客户端"><a href="#3-告别纯命令行，用-UI-客户端" class="headerlink" title="3. 告别纯命令行，用 UI 客户端"></a>3. 告别纯命令行，用 UI 客户端</h2><p>终端里敲字费劲可以试试带 UI 的客户端。除了 VS Code 官方插件，最近我发现个非常有意思的 Web 看板项目<a target="_blank" rel="noopener" href="https://github.com/BloopAI/vibe-kanban/tree/main" data-md-link=""><span class="md-link-icon ui-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="currentColor"><g opacity=".5"><path d="M19.7388 4.26118C17.0572 1.57961 12.7095 1.57961 10.0279 4.26118L9.30707 4.98203C9.01418 5.27492 9.01418 5.7498 9.30707 6.04269C9.59997 6.33558 10.0748 6.33558 10.3677 6.04269L11.0886 5.32184C13.1844 3.22605 16.5823 3.22605 18.6781 5.32184C20.7739 7.41763 20.7739 10.8156 18.6781 12.9114L17.9573 13.6322C17.6644 13.9251 17.6644 14.4 17.9573 14.6929C18.2502 14.9858 18.725 14.9858 19.0179 14.6929L19.7388 13.972C22.4203 11.2905 22.4203 6.94276 19.7388 4.26118Z"></path><path d="M6.04269 9.30707C6.33558 9.59997 6.33558 10.0748 6.04269 10.3677L5.32184 11.0886C3.22605 13.1844 3.22605 16.5823 5.32184 18.6781C7.41763 20.7739 10.8156 20.7739 12.9114 18.6781L13.6322 17.9573C13.9251 17.6644 14.4 17.6644 14.6929 17.9573C14.9858 18.2501 14.9858 18.725 14.6929 19.0179L13.972 19.7388C11.2905 22.4203 6.94276 22.4203 4.26118 19.7388C1.57961 17.0572 1.57961 12.7095 4.26118 10.0279L4.98203 9.30707C5.27492 9.01418 5.7498 9.01418 6.04269 9.30707Z"></path></g><path d="M14.6933 9.30707C14.9862 9.59997 14.9862 10.0748 14.6933 10.3677L10.3682 14.6928C10.0753 14.9857 9.60045 14.9857 9.30756 14.6928C9.01467 14.3999 9.01467 13.9251 9.30756 13.6322L13.6327 9.30707C13.9255 9.01418 14.4004 9.01418 14.6933 9.30707Z"></path></g></svg></span>Vibe Kanban</a>。<br>你可以把任务分成“进行中、已完成、Review”，直接拖拽过去开启对应的 Claude Code 实例，让 Claude Code 多线并行操作非常直观。</p>
+<h2 id="4-连续按两次-ESC-快速回滚"><a href="#4-连续按两次-ESC-快速回滚" class="headerlink" title="4. 连续按两次 ESC 快速回滚"></a>4. 连续按两次 ESC 快速回滚</h2><p>发现代码改乱了，连按两次 ESC 可以直接触发回滚。</p>
 <p>另外，关闭实例后终端会吐出一串恢复命令（类似 <code>claude -r &lt;会话名&gt;</code>）。</p>
 <p>下次直接跑这串命令，就能无缝回到上一次对话的最后状态，上下文都在。</p>
 <p><img class="lazy" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAABGdBTUEAALGPC/xhBQAAADhlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAAqACAAQAAAABAAAAAaADAAQAAAABAAAAAQAAAADa6r/EAAAAC0lEQVQIHWNgAAIAAAUAAY27m/MAAAAASUVORK5CYII=" data-src="https://image.skyforever.top/blog/2026/04/ba3de548854c7ead238f866c197fb1f2.webp" alt="回到上次对话的命令" onerror="this.onerror&#x3D;null;this.src&#x3D;&quot;&#x2F;images&#x2F;stellar-error.491ee870f4940739.svg&quot;"></p>
-<h4 id="5-别只给需求，给“反馈链路”"><a href="#5-别只给需求，给“反馈链路”" class="headerlink" title="5. 别只给需求，给“反馈链路”"></a>5. 别只给需求，给“反馈链路”</h4><p>没有反馈链路的提问方法:</p>
+<h2 id="5-别只给需求，给反馈链路"><a href="#5-别只给需求，给反馈链路" class="headerlink" title="5. 别只给需求，给反馈链路"></a>5. 别只给需求，给反馈链路</h2><p>没有反馈链路的提问方法:</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">帮我做一个邮箱密码登录功能</span><br></pre></td></tr></tbody></table></figure>
 
 <p>这么给 Claude Code 说，Claude Code 往往丢几行代码就觉得搞定，实际上根本跑不起来。</p>
@@ -487,18 +488,18 @@
 <figure class="highlight text"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line">帮我做一个邮箱密码登录功能。</span><br><span class="line">做完后请自己测试这个流程：</span><br><span class="line">- 错误输入要有提示</span><br><span class="line">- 正确登录后使用 Chrome MCP 跳转到 dashboard</span><br><span class="line">- 未登录访问 dashboard 要跳回 login</span><br><span class="line">如果测试失败，请继续修复，直到这条链路跑通再告诉我完成。</span><br></pre></td></tr></tbody></table></figure>
 
 <p>把单次对话变成一套循环闭环，让Claude Code自己跑闭环测试，他就知道他写的代码是否能达到效果，自己给代码多次迭代，可用性直接大大提高。</p>
-<h4 id="6-装上针对语言的-LSP-插件"><a href="#6-装上针对语言的-LSP-插件" class="headerlink" title="6. 装上针对语言的 LSP 插件"></a>6. 装上针对语言的 LSP 插件</h4><p>一定要装代码智能插件（LSP）。它能让文件一保存就自动诊断语法错误或包遗漏，不用等到最后编译才发现死胡同。</p>
+<h2 id="6-装上针对语言的-LSP-插件"><a href="#6-装上针对语言的-LSP-插件" class="headerlink" title="6. 装上针对语言的 LSP 插件"></a>6. 装上针对语言的 LSP 插件</h2><p>一定要装代码智能插件（LSP）。它能让文件一保存就自动诊断语法错误或包遗漏，不用等到最后编译才发现死胡同。</p>
 <p>在 Claude Code 里输入</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">/plugin</span><br></pre></td></tr></tbody></table></figure>
 
 <p>在插件的Discover（发现）页面搜索 LSP ,即可给 Claude Code 安装常用编程语言的分析工具，帮助 Claude Code 写出更正确的代码</p>
-<p><img class="lazy" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAABGdBTUEAALGPC/xhBQAAADhlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAAqACAAQAAAABAAAAAaADAAQAAAABAAAAAQAAAADa6r/EAAAAC0lEQVQIHWNgAAIAAAUAAY27m/MAAAAASUVORK5CYII=" data-src="https://image.skyforever.top/blog/2026/04/8d17b53a47060ddf3113e73646d41b26.webp" alt="给claudecode安装LSP" onerror="this.onerror&#x3D;null;this.src&#x3D;&quot;&#x2F;images&#x2F;stellar-error.491ee870f4940739.svg&quot;"></p>
-<h4 id="7-尽可能多用优质技能（Skills）"><a href="#7-尽可能多用优质技能（Skills）" class="headerlink" title="7. 尽可能多用优质技能（Skills）"></a>7. 尽可能多用优质技能（Skills）</h4><p>技能就是封装好的标准化工作流说明书。做架构设计或者前端 UI 只要挂上对应的技能，模型就会老老实实按既定规范走，极大减少盲盒概率。</p>
+<p><img class="lazy" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAABGdBTUEAALGPC/xhBQAAADhlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAAqACAAQAAAABAAAAAaADAAQAAAABAAAAAQAAAADa6r/EAAAAC0lEQVQIHWNgAAIAAAUAAY27m/MAAAAASUVORK5CYII=" data-src="https://image.skyforever.top/blog/2026/04/8d17b53a47060ddf3113e73646d41b26.webp" alt="安装语言分析插件" onerror="this.onerror&#x3D;null;this.src&#x3D;&quot;&#x2F;images&#x2F;stellar-error.491ee870f4940739.svg&quot;"></p>
+<h2 id="7-尽可能多用优质技能"><a href="#7-尽可能多用优质技能" class="headerlink" title="7. 尽可能多用优质技能"></a>7. 尽可能多用优质技能</h2><p>技能就是封装好的标准化工作流说明书。做架构设计或者前端 UI 只要挂上对应的技能，模型就会老老实实按既定规范走，极大减少盲盒概率。</p>
 <p>除了内置的，用命令一键去市场装现成的也很方便。</p>
 <p>可以在这个网站找到合适的Skills：<a target="_blank" rel="noopener" href="https://skillsmp.com/zh" data-md-link=""><span class="md-link-icon ui-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="currentColor"><g opacity=".5"><path d="M19.7388 4.26118C17.0572 1.57961 12.7095 1.57961 10.0279 4.26118L9.30707 4.98203C9.01418 5.27492 9.01418 5.7498 9.30707 6.04269C9.59997 6.33558 10.0748 6.33558 10.3677 6.04269L11.0886 5.32184C13.1844 3.22605 16.5823 3.22605 18.6781 5.32184C20.7739 7.41763 20.7739 10.8156 18.6781 12.9114L17.9573 13.6322C17.6644 13.9251 17.6644 14.4 17.9573 14.6929C18.2502 14.9858 18.725 14.9858 19.0179 14.6929L19.7388 13.972C22.4203 11.2905 22.4203 6.94276 19.7388 4.26118Z"></path><path d="M6.04269 9.30707C6.33558 9.59997 6.33558 10.0748 6.04269 10.3677L5.32184 11.0886C3.22605 13.1844 3.22605 16.5823 5.32184 18.6781C7.41763 20.7739 10.8156 20.7739 12.9114 18.6781L13.6322 17.9573C13.9251 17.6644 14.4 17.6644 14.6929 17.9573C14.9858 18.2501 14.9858 18.725 14.6929 19.0179L13.972 19.7388C11.2905 22.4203 6.94276 22.4203 4.26118 19.7388C1.57961 17.0572 1.57961 12.7095 4.26118 10.0279L4.98203 9.30707C5.27492 9.01418 5.7498 9.01418 6.04269 9.30707Z"></path></g><path d="M14.6933 9.30707C14.9862 9.59997 14.9862 10.0748 14.6933 10.3677L10.3682 14.6928C10.0753 14.9857 9.60045 14.9857 9.30756 14.6928C9.01467 14.3999 9.01467 13.9251 9.30756 13.6322L13.6327 9.30707C13.9255 9.01418 14.4004 9.01418 14.6933 9.30707Z"></path></g></svg></span>https://skillsmp.com/zh</a></p>
-<h4 id="8-没思路时，切-Plan-模式"><a href="#8-没思路时，切-Plan-模式" class="headerlink" title="8. 没思路时，切 Plan 模式"></a>8. 没思路时，切 Plan 模式</h4><p>遇到复杂需求不知道从哪下手，按下 <code>Shift + Tab</code> 切到 Claude Code 内置的 Plan 模式。</p>
+<h2 id="8-没思路时切-Plan-模式"><a href="#8-没思路时切-Plan-模式" class="headerlink" title="8. 没思路时切 Plan 模式"></a>8. 没思路时切 Plan 模式</h2><p>遇到复杂需求不知道从哪下手，按下 <code>Shift + Tab</code> 切到 Claude Code 内置的 Plan 模式。</p>
 <p>它会先探索代码库、跟你反复对齐思路，定好计划再动手写代码。前期对齐逻辑，后面基本不会跑偏。</p>
-<h4 id="9-抛弃“二手翻译”，直接喂报错日志"><a href="#9-抛弃“二手翻译”，直接喂报错日志" class="headerlink" title="9. 抛弃“二手翻译”，直接喂报错日志"></a>9. 抛弃“二手翻译”，直接喂报错日志</h4><p>用自己的解释漏掉了原始的信息：</p>
+<h2 id="9-抛弃二手翻译，直接喂报错日志"><a href="#9-抛弃二手翻译，直接喂报错日志" class="headerlink" title="9. 抛弃二手翻译，直接喂报错日志"></a>9. 抛弃二手翻译，直接喂报错日志</h2><p>用自己的解释漏掉了原始的信息：</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">登录跳转有问题，应该是token 没存上，你帮我修一下,</span><br></pre></td></tr></tbody></table></figure>
 
 <p>一旦这么说，大模型很容易顺着你的错觉钻牛角尖。</p>
@@ -506,12 +507,12 @@
 <p>你可以加上你怀疑的方向，但必须有原始信息，让它自己去排查所有可能性。</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">这是登录相关的控制台报错和接口返回，我怀疑是 token 存储或者路由守卫的问题，你先从这个方向排查，但也请结合日志判断真实原因。</span><br><span class="line">- 日志信息</span><br><span class="line">- 其他信息</span><br></pre></td></tr></tbody></table></figure>
 
-<h4 id="10-卡死的时候，果断-clear"><a href="#10-卡死的时候，果断-clear" class="headerlink" title="10. 卡死的时候，果断 /clear"></a>10. 卡死的时候，果断 <code>/clear</code></h4><p>如果你现在的任务和上一个任务毫无关联，就用 <code>/clear</code> 清空上下文。或者直接新开个对话，上下文堆积太多必定会导致模型变蠢。清空 AI 的脑子重来往往有奇效。</p>
-<p>在实际开发中，很多时候你开发新功能的时候不需要再了解之前的功能实现，不需要把你实现的部分给同事再说一边，和 ai 打交道也是同理</p>
-<h4 id="11-用子代理（Sub-agent）隔离污染"><a href="#11-用子代理（Sub-agent）隔离污染" class="headerlink" title="11. 用子代理（Sub-agent）隔离污染"></a>11. 用子代理（Sub-agent）隔离污染</h4><p>子代理是独立的上下文，在整个运行过程中不影响主代理的上下文</p>
+<h2 id="10-卡死的时候果断-clear"><a href="#10-卡死的时候果断-clear" class="headerlink" title="10. 卡死的时候果断 /clear"></a>10. 卡死的时候果断 <code>/clear</code></h2><p>如果你现在的任务和上一个任务毫无关联，就用 <code>/clear</code> 清空上下文。或者直接新开个对话，上下文堆积太多必定会导致模型变蠢。清空 AI 的脑子重来往往有奇效。</p>
+<p>在实际开发中，很多时候你开发新功能的时候不需要再了解之前的功能实现，不需要把你实现的部分给同事再说一遍，和 AI 打交道也是同理。</p>
+<h2 id="11-用子代理隔离污染"><a href="#11-用子代理隔离污染" class="headerlink" title="11. 用子代理隔离污染"></a>11. 用子代理隔离污染</h2><p>子代理是独立的上下文，在整个运行过程中不影响主代理的上下文</p>
 <p>使用 Claude Code 自带的子代理<br>1、explore 搜索代码<br>2、plan 生成计划<br>3、General-purpose 复杂任务</p>
-<p>什么情况下要去使用自定义子代理?<br>1、你要进行的价务时间比较长且和当前主代理没有多大关系，主代理更关心的是这个子代理的结果<br>比如code-review<br>主代理需要的是 codereview 的结果进行优化，至于过程完全不在意</p>
-<h4 id="12-用-btw-随时开小差"><a href="#12-用-btw-随时开小差" class="headerlink" title="12. 用 /btw 随时开小差"></a>12. 用 <code>/btw</code> 随时开小差</h4><p>英文是<strong>by the way</strong>，它在 Claude Code 中的功能非常实用，可以让你在不打断 AI 主任务的前提下，快速插入一个分支问题。</p>
+<p>什么情况下要去使用自定义子代理?<br>1、你要进行的任务时间比较长且和当前主代理没有多大关系，主代理更关心的是这个子代理的结果<br>比如code-review<br>主代理需要的是 codereview 的结果进行优化，至于过程完全不在意</p>
+<h2 id="12-用-btw-随时开小差"><a href="#12-用-btw-随时开小差" class="headerlink" title="12. 用 /btw 随时开小差"></a>12. 用 <code>/btw</code> 随时开小差</h2><p>英文是<strong>by the way</strong>，它在 Claude Code 中的功能非常实用，可以让你在不打断 AI 主任务的前提下，快速插入一个分支问题。</p>
 <p>以前你让Claude Code重构一个大模块，干着干着你突然想到一个问题，比如”诶那个测试文件在哪个目录来着”，你一问，Claude停下来回答你，然后上下文窗口里就多了一段完全不相关的对话，它重新开始干活的时候可能就跑偏了。</p>
 <p>这就是所谓的上下文污染，用Claude Code时间长的人应该都被坑过。</p>
 <p>要不然就是呆呆的，等到整个任务跑完，再去问，但是其实也是污染。</p>
@@ -524,11 +525,11 @@
 <p><img class="lazy" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAABGdBTUEAALGPC/xhBQAAADhlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAAqACAAQAAAABAAAAAaADAAQAAAABAAAAAQAAAADa6r/EAAAAC0lEQVQIHWNgAAIAAAUAAY27m/MAAAAASUVORK5CYII=" data-src="https://image.skyforever.top/blog/2026/09/1d139e49129d6f8935ecf979e9657e73.webp" alt="抓取流程说明" onerror="this.onerror&#x3D;null;this.src&#x3D;&quot;&#x2F;images&#x2F;stellar-error.491ee870f4940739.svg&quot;"></p>
 <p>之前的Claude的任务还是该干嘛继续干嘛，对话历史里干干净净，跟什么都没发生一样。</p>
 <p>而且几乎不费token，因为复用了当前的提示缓存。</p>
-<h4 id="13-用-worktree-开启多核并行"><a href="#13-用-worktree-开启多核并行" class="headerlink" title="13. 用 --worktree 开启多核并行"></a>13. 用 <code>--worktree</code> 开启多核并行</h4><p>如果你同时要修几个不相关的 Bug或者并行写不同的功能，又怕每个功能写完之后会相互冲突，用 <code>claude --worktree &lt;分支名&gt;</code> 启动。它会直接拉出一个隔离的 Git 工作区副本，几条线并行跑完全互不干扰。只要你脑子转得过来，这就是效率杀器。</p>
-<p>本身 git 的这个功能就是给多人编程团队写作用的，现在是一个人控制多个 AI 并行开发</p>
+<h2 id="13-用-worktree-开启多核并行"><a href="#13-用-worktree-开启多核并行" class="headerlink" title="13. 用 --worktree 开启多核并行"></a>13. 用 <code>--worktree</code> 开启多核并行</h2><p>如果你同时要修几个不相关的 Bug或者并行写不同的功能，又怕每个功能写完之后会相互冲突，用 <code>claude --worktree &lt;分支名&gt;</code> 启动。它会直接拉出一个隔离的 Git 工作区副本，几条线并行跑完全互不干扰。只要你脑子转得过来，这就是效率杀器。</p>
+<p>本身 git 的这个功能就是给多人编程团队协作的，现在是一个人控制多个 AI 并行开发</p>
 <p>具体使用用法可以查看：<a target="_blank" rel="noopener" href="https://zhuanlan.zhihu.com/p/2026589961529357680" data-md-link=""><span class="md-link-icon ui-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="currentColor"><g opacity=".5"><path d="M19.7388 4.26118C17.0572 1.57961 12.7095 1.57961 10.0279 4.26118L9.30707 4.98203C9.01418 5.27492 9.01418 5.7498 9.30707 6.04269C9.59997 6.33558 10.0748 6.33558 10.3677 6.04269L11.0886 5.32184C13.1844 3.22605 16.5823 3.22605 18.6781 5.32184C20.7739 7.41763 20.7739 10.8156 18.6781 12.9114L17.9573 13.6322C17.6644 13.9251 17.6644 14.4 17.9573 14.6929C18.2502 14.9858 18.725 14.9858 19.0179 14.6929L19.7388 13.972C22.4203 11.2905 22.4203 6.94276 19.7388 4.26118Z"></path><path d="M6.04269 9.30707C6.33558 9.59997 6.33558 10.0748 6.04269 10.3677L5.32184 11.0886C3.22605 13.1844 3.22605 16.5823 5.32184 18.6781C7.41763 20.7739 10.8156 20.7739 12.9114 18.6781L13.6322 17.9573C13.9251 17.6644 14.4 17.6644 14.6929 17.9573C14.9858 18.2501 14.9858 18.725 14.6929 19.0179L13.972 19.7388C11.2905 22.4203 6.94276 22.4203 4.26118 19.7388C1.57961 17.0572 1.57961 12.7095 4.26118 10.0279L4.98203 9.30707C5.27492 9.01418 5.7498 9.01418 6.04269 9.30707Z"></path></g><path d="M14.6933 9.30707C14.9862 9.59997 14.9862 10.0748 14.6933 10.3677L10.3682 14.6928C10.0753 14.9857 9.60045 14.9857 9.30756 14.6928C9.01467 14.3999 9.01467 13.9251 9.30756 13.6322L13.6327 9.30707C13.9255 9.01418 14.4004 9.01418 14.6933 9.30707Z"></path></g></svg></span>Claude Code CLI支持Worktree实现多分支并行独立工作</a></p>
-<h4 id="14-挂载少而精的-MCP-工具"><a href="#14-挂载少而精的-MCP-工具" class="headerlink" title="14. 挂载少而精的 MCP 工具"></a>14. 挂载少而精的 MCP 工具</h4><p>有了技能后，MCP 没必要装一堆花里胡哨的，留几个痛点级的就行。比如装一个 MySQL MCP，查数据落库时让它直接走协议查表，比手写脚本再去跑要快得多。或者装一个Chrome MCP,让ai自动点击网页上的按钮做测试。</p>
-<h4 id="15-用-精准投喂文件"><a href="#15-用-精准投喂文件" class="headerlink" title="15. 用 @ 精准投喂文件"></a>15. 用 <code>@</code> 精准投喂文件</h4><p>别让大模型自己海搜代码，费时又烧 Token。只要你大概知道逻辑在哪个目录，直接 <code>@</code> 把相关文件拽进去。指哪打哪才是最高效的用法。</p>
+<h2 id="14-挂载少而精的-MCP-工具"><a href="#14-挂载少而精的-MCP-工具" class="headerlink" title="14. 挂载少而精的 MCP 工具"></a>14. 挂载少而精的 MCP 工具</h2><p>有了技能后，MCP 没必要装一堆花里胡哨的，留几个痛点级的就行。比如装一个 MySQL MCP，查数据落库时让它直接走协议查表，比手写脚本再去跑要快得多。或者装一个Chrome MCP,让ai自动点击网页上的按钮做测试。</p>
+<h2 id="15-用-精准投喂文件"><a href="#15-用-精准投喂文件" class="headerlink" title="15. 用 @ 精准投喂文件"></a>15. 用 <code>@</code> 精准投喂文件</h2><p>别让大模型自己海搜代码，费时又烧 Token。只要你大概知道逻辑在哪个目录，直接 <code>@</code> 把相关文件拽进去。指哪打哪才是最高效的用法。</p>
 
 
 
@@ -539,7 +540,7 @@
 
   <div class="article-share slide-up" id="share">
     <div class="body">
-      <div class="social-wrap dis-select"><a class="social share-item qrcode ui-interactive is-icon-only" onclick="util.toggle(&quot;share-qrcode&quot;)" aria-label="分享文章: QR Code" title="分享文章: QR Code"><span class="share-item__icon ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" d="M10.553 13.447c-.424-.424-.95-.596-1.535-.675c-.553-.074-1.25-.074-2.086-.074H5.827c-.58 0-1.065 0-1.459.037c-.411.04-.795.124-1.146.34c-.345.21-.634.5-.845.844c-.216.352-.3.735-.34 1.147C2 15.459 2 15.944 2 16.525v.068c0 .884 0 1.597.055 2.17c.056.592.175 1.108.459 1.571c.288.47.682.864 1.152 1.152c.463.284.979.403 1.57.46C5.81 22 6.524 22 7.407 22h.07c.58 0 1.064 0 1.458-.037c.412-.04.795-.124 1.147-.34c.344-.21.633-.5.844-.844c.216-.352.3-.736.34-1.147c.037-.394.037-.879.037-1.46v-1.104c0-.836 0-1.533-.074-2.086c-.079-.584-.251-1.111-.675-1.535m-1.62-11.41c.412.04.795.124 1.147.34c.344.21.633.5.844.845c.216.351.3.735.34 1.146c.037.394.037.879.037 1.46v1.104c0 .836 0 1.533-.074 2.086c-.079.584-.251 1.111-.675 1.535s-.95.596-1.535.675c-.553.074-1.25.074-2.086.074H5.827c-.58 0-1.065 0-1.459-.037c-.411-.04-.795-.124-1.146-.34a2.56 2.56 0 0 1-.845-.844c-.216-.352-.3-.735-.34-1.147C2 8.54 2 8.056 2 7.475v-.068c0-.884 0-1.597.055-2.17c.056-.592.175-1.108.459-1.571c.288-.47.682-.864 1.152-1.152c.463-.284.979-.403 1.57-.46C5.81 2 6.524 2 7.407 2h.07c.58 0 1.064 0 1.458.037M16.593 2h-.068c-.58 0-1.065 0-1.46.037c-.41.04-.794.124-1.146.34c-.344.21-.633.5-.844.845c-.216.351-.3.735-.34 1.146c-.037.394-.037.879-.037 1.46v1.104c0 .836 0 1.533.074 2.086c.079.584.251 1.111.675 1.535s.95.596 1.535.675c.553.074 1.25.074 2.086.074h1.105c.58 0 1.065 0 1.459-.037c.411-.04.795-.124 1.146-.34c.345-.21.634-.5.845-.844c.216-.352.3-.735.34-1.147C22 8.54 22 8.056 22 7.475v-.068c0-.884 0-1.597-.055-2.17c-.056-.592-.175-1.108-.459-1.571a3.5 3.5 0 0 0-1.152-1.152c-.463-.284-.979-.403-1.57-.46C18.19 2 17.477 2 16.594 2" opacity=".5"/><path fill="currentColor" d="M14.093 21.302a.698.698 0 1 1-1.396 0v-2.79h1.396z" opacity=".4"/><path fill="currentColor" d="M21.302 12.698a.7.7 0 0 0-.697.697v3.256H22v-3.256a.7.7 0 0 0-.698-.697" opacity=".5"/><path fill="currentColor" d="M16.076 16.617c-.076.184-.076.417-.076.883s0 .699.076.883a1 1 0 0 0 .541.54c.184.077.417.077.883.077s.699 0 .883-.076a1 1 0 0 0 .54-.541c.077-.184.077-.417.077-.883s0-.699-.076-.883a1 1 0 0 0-.541-.54C18.199 16 17.966 16 17.5 16s-.699 0-.883.076a1 1 0 0 0-.54.541"/><path fill="currentColor" d="M22 18.535v-.023h-1.396c0 .443 0 .74-.016.97c-.015.224-.043.333-.073.405a1.16 1.16 0 0 1-.629.63c-.072.029-.18.056-.405.072c-.23.015-.527.016-.97.016h-1.86V22h1.883c.414 0 .759 0 1.042-.02a2.6 2.6 0 0 0 .844-.175a2.56 2.56 0 0 0 1.384-1.384c.112-.27.156-.549.176-.844c.02-.283.02-.628.02-1.042" opacity=".7"/><path fill="currentColor" d="M12.697 16.616v.035h1.396c0-.668 0-1.116.035-1.458c.034-.33.093-.482.16-.583a1.2 1.2 0 0 1 .321-.32c.101-.068.254-.128.584-.161c.342-.035.79-.036 1.458-.036h1.86v-1.395h-1.896c-.623 0-1.142 0-1.563.043c-.44.044-.85.142-1.218.388c-.28.187-.519.426-.706.706c-.246.368-.343.777-.388 1.217c-.043.421-.043.94-.043 1.564" opacity=".6"/><path fill="currentColor" d="M5.508 18.69c.219.155.528.155 1.146.155c.619 0 .928 0 1.146-.155a.8.8 0 0 0 .2-.199c.154-.218.154-.527.154-1.146s0-.927-.155-1.146A.8.8 0 0 0 7.8 16c-.218-.155-.527-.155-1.146-.155s-.927 0-1.146.155a.8.8 0 0 0-.199.2c-.155.218-.155.527-.155 1.145c0 .619 0 .928.155 1.146a.8.8 0 0 0 .2.2M6.654 8.155c-.618 0-.927 0-1.146-.155a.8.8 0 0 1-.199-.2c-.155-.217-.155-.527-.155-1.145c0-.619 0-.928.155-1.146a.8.8 0 0 1 .2-.2c.218-.154.527-.154 1.145-.154c.619 0 .928 0 1.146.155a.8.8 0 0 1 .2.199c.154.218.154.527.154 1.146s0 .928-.155 1.146A.8.8 0 0 1 7.8 8c-.218.155-.527.155-1.146.155M16.2 8c.218.155.527.155 1.146.155s.927 0 1.146-.155a.8.8 0 0 0 .199-.199c.155-.218.155-.528.155-1.146c0-.619 0-.928-.155-1.146a.8.8 0 0 0-.2-.2c-.218-.154-.527-.154-1.145-.154c-.619 0-.928 0-1.146.155a.8.8 0 0 0-.2.199c-.154.218-.154.527-.154 1.146s0 .928.155 1.146A.8.8 0 0 0 16.2 8"/></svg></span></a><a class="social share-item weibo ui-interactive is-icon-only" href="https:&#x2F;&#x2F;service.weibo.com&#x2F;share&#x2F;share.php?url&#x3D;https%3A%2F%2Fblog.skyforever.top%2Fposts%2F51722&amp;title&#x3D;15%E6%9D%A1%E9%AB%98%E9%A2%91%E5%AE%9E%E7%94%A8%E7%9A%84ClaudeCode%E6%8A%80%E5%B7%A7%20-%20Sky%20Blog&amp;summary&#x3D;%E6%88%91%E5%B9%B3%E6%97%B6%E9%87%8D%E5%BA%A6%E4%BE%9D%E8%B5%96%20Claude%20Code%EF%BC%8C%E8%B8%A9%E4%BA%86%E4%B8%8D%E5%B0%91%E5%9D%91%EF%BC%8C%E4%B9%9F%E6%91%B8%E7%B4%A2%E5%87%BA%E4%BA%86%E4%B8%80%E4%BA%9B%E8%83%BD%E5%88%87%E5%AE%9E%E6%8F%90%E9%AB%98%E6%95%88%E7%8E%87%E7%9A%84%E4%B9%A0%E6%83%AF%E3%80%82%0A%E4%BB%8A%E5%A4%A9%E6%95%B4%E7%90%86%E4%BA%86%2015%20%E4%B8%AA%E6%88%91%E6%9C%80%E5%B8%B8%E7%94%A8%E7%9A%84%E6%8A%80%E5%B7%A7%EF%BC%8C%E6%9C%89%E4%BA%9B%E6%98%AF%E8%87%AA%E5%B7%B1%E6%8A%98%E8%85%BE%E5%87%BA%E6%9D%A5%E7%9A%84%EF%BC%8C%E6%9C%89%E4%BA%9B%E6%98%AF%E7%9C%8B%E5%88%AB%E4%BA%BA%E6%93%8D%E4%BD%9C%E5%AD%A6%E5%88%B0%E7%9A%84%E3%80%82%E7%9B%B4%E6%8E%A5%E4%B8%8A%E5%B9%B2%E8%B4%A7%E3%80%82%0A0.%E4%BD%BF%E7%94%A8%E6%96%B0%E5%87%BA%E7%9A%84%E8%87%AA%E5%8A%A8%E6%A8%A1%E5%BC%8FClaude%20Code%20%E6%9C%80..." target="_blank" rel="external nofollow noopener noreferrer" aria-label="分享文章: Weibo" title="分享文章: Weibo"><span class="share-item__icon ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Simple Icons - https://creativecommons.org/publicdomain/zero/1.0/ --><path fill="currentColor" d="M10.098 20.323c-3.977.391-7.414-1.406-7.672-4.02-.259-2.609 2.759-5.047 6.74-5.441 3.979-.394 7.413 1.404 7.671 4.018.259 2.6-2.759 5.049-6.737 5.439l-.002.004zM9.05 17.219c-.384.616-1.208.884-1.829.602-.612-.279-.793-.991-.406-1.593.379-.595 1.176-.861 1.793-.601.622.263.82.972.442 1.592zm1.27-1.627c-.141.237-.449.353-.689.253-.236-.09-.313-.361-.177-.586.138-.227.436-.346.672-.24.239.09.315.36.18.601l.014-.028zm.176-2.719c-1.893-.493-4.033.45-4.857 2.118-.836 1.704-.026 3.591 1.886 4.21 1.983.64 4.318-.341 5.132-2.179.8-1.793-.201-3.642-2.161-4.149zm7.563-1.224c-.346-.105-.57-.18-.405-.615.375-.977.42-1.804 0-2.404-.781-1.112-2.915-1.053-5.364-.03 0 0-.766.331-.571-.271.376-1.217.315-2.224-.27-2.809-1.338-1.337-4.869.045-7.888 3.08C1.309 10.87 0 13.273 0 15.348c0 3.981 5.099 6.395 10.086 6.395 6.536 0 10.888-3.801 10.888-6.82 0-1.822-1.547-2.854-2.915-3.284v.01zm1.908-5.092c-.766-.856-1.908-1.187-2.96-.962-.436.09-.706.511-.616.932.09.42.511.691.932.602.511-.105 1.067.044 1.442.465.376.421.466.977.316 1.473-.136.406.089.856.51.992.405.119.857-.105.992-.512.33-1.021.12-2.178-.646-3.035l.03.045zm2.418-2.195c-1.576-1.757-3.905-2.419-6.054-1.968-.496.104-.812.587-.706 1.081.104.496.586.813 1.082.707 1.532-.331 3.185.15 4.296 1.383 1.112 1.246 1.429 2.943.947 4.416-.165.48.106 1.007.586 1.157.479.165.991-.104 1.157-.586.675-2.088.241-4.478-1.338-6.235l.03.045z"/></svg></span></a><a class="social share-item x ui-interactive is-icon-only" href="https:&#x2F;&#x2F;x.com&#x2F;intent&#x2F;tweet?text&#x3D;15%E6%9D%A1%E9%AB%98%E9%A2%91%E5%AE%9E%E7%94%A8%E7%9A%84ClaudeCode%E6%8A%80%E5%B7%A7%20-%20Sky%20Blog&amp;url&#x3D;https%3A%2F%2Fblog.skyforever.top%2Fposts%2F51722" target="_blank" rel="external nofollow noopener noreferrer" aria-label="分享文章: X" title="分享文章: X"><span class="share-item__icon ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Simple Icons - https://creativecommons.org/publicdomain/zero/1.0/ --><path fill="currentColor" d="M14.234 10.162L22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299l-.929-1.329L3.076 1.56h3.182l5.965 8.532l.929 1.329l7.754 11.09h-3.182z"/></svg></span></a><a class="social share-item telegram ui-interactive is-icon-only" href="https:&#x2F;&#x2F;t.me&#x2F;share&#x2F;url?url&#x3D;https%3A%2F%2Fblog.skyforever.top%2Fposts%2F51722&amp;text&#x3D;15%E6%9D%A1%E9%AB%98%E9%A2%91%E5%AE%9E%E7%94%A8%E7%9A%84ClaudeCode%E6%8A%80%E5%B7%A7%20-%20Sky%20Blog" target="_blank" rel="external nofollow noopener noreferrer" aria-label="分享文章: Telegram" title="分享文章: Telegram"><span class="share-item__icon ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Simple Icons - https://creativecommons.org/publicdomain/zero/1.0/ --><path fill="currentColor" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12a12 12 0 0 0 12-12A12 12 0 0 0 12 0zm4.962 7.224c.1-.002.321.023.465.14a.5.5 0 0 1 .171.325c.016.093.036.306.02.472c-.18 1.898-.962 6.502-1.36 8.627c-.168.9-.499 1.201-.82 1.23c-.696.065-1.225-.46-1.9-.902c-1.056-.693-1.653-1.124-2.678-1.8c-1.185-.78-.417-1.21.258-1.91c.177-.184 3.247-2.977 3.307-3.23c.007-.032.014-.15-.056-.212s-.174-.041-.249-.024q-.159.037-5.061 3.345q-.72.495-1.302.48c-.428-.008-1.252-.241-1.865-.44c-.752-.245-1.349-.374-1.297-.789q.04-.324.893-.663q5.247-2.286 6.998-3.014c3.332-1.386 4.025-1.627 4.476-1.635"/></svg></span></a><a class="social share-item whatsapp ui-interactive is-icon-only" href="https:&#x2F;&#x2F;wa.me&#x2F;?text&#x3D;15%E6%9D%A1%E9%AB%98%E9%A2%91%E5%AE%9E%E7%94%A8%E7%9A%84ClaudeCode%E6%8A%80%E5%B7%A7%20-%20Sky%20Blog%0Ahttps%3A%2F%2Fblog.skyforever.top%2Fposts%2F51722" target="_blank" rel="external nofollow noopener noreferrer" aria-label="分享文章: WhatsApp" title="分享文章: WhatsApp"><span class="share-item__icon ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Simple Icons - https://creativecommons.org/publicdomain/zero/1.0/ --><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967c-.273-.099-.471-.148-.67.15c-.197.297-.767.966-.94 1.164c-.173.199-.347.223-.644.075c-.297-.15-1.255-.463-2.39-1.475c-.883-.788-1.48-1.761-1.653-2.059c-.173-.297-.018-.458.13-.606c.134-.133.298-.347.446-.52s.198-.298.298-.497c.099-.198.05-.371-.025-.52s-.669-1.612-.916-2.207c-.242-.579-.487-.5-.669-.51a13 13 0 0 0-.57-.01c-.198 0-.52.074-.792.372c-.272.297-1.04 1.016-1.04 2.479c0 1.462 1.065 2.875 1.213 3.074s2.096 3.2 5.077 4.487c.709.306 1.262.489 1.694.625c.712.227 1.36.195 1.871.118c.571-.085 1.758-.719 2.006-1.413s.248-1.289.173-1.413c-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214l-3.741.982l.998-3.648l-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884c2.64 0 5.122 1.03 6.988 2.898a9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.9 11.9 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 0 0-3.48-8.413"/></svg></span></a><a class="social share-item email ui-interactive is-icon-only" href="mailto:?subject&#x3D;15%E6%9D%A1%E9%AB%98%E9%A2%91%E5%AE%9E%E7%94%A8%E7%9A%84ClaudeCode%E6%8A%80%E5%B7%A7%20-%20Sky%20Blog&amp;body&#x3D;https%3A%2F%2Fblog.skyforever.top%2Fposts%2F51722" aria-label="分享文章: Email" title="分享文章: Email"><span class="share-item__icon ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" fill-rule="evenodd" d="M3.172 5.172C2 6.343 2 8.229 2 12s0 5.657 1.172 6.828C4.343 20 6.229 20 10 20h4c3.771 0 5.657 0 6.828-1.172C22 17.657 22 15.771 22 12s0-5.657-1.172-6.828C19.657 4 17.771 4 14 4h-4C6.229 4 4.343 4 3.172 5.172m15.404 2.348a.75.75 0 0 1-.096 1.056l-2.196 1.83c-.887.739-1.605 1.338-2.24 1.746-.66.424-1.303.693-2.044.693s-1.384-.269-2.045-.693c-.634-.408-1.352-1.007-2.239-1.745L5.52 8.576a.75.75 0 1 1 .96-1.152l2.159 1.799c.933.777 1.58 1.315 2.128 1.667.529.34.888.455 1.233.455s.704-.115 1.233-.455c.547-.352 1.195-.89 2.128-1.667l2.159-1.8a.75.75 0 0 1 1.056.097" clip-rule="evenodd"/></svg></span></a></div>
+      <div class="social-wrap dis-select"><a class="social share-item qrcode ui-interactive is-icon-only" onclick="util.toggle(&quot;share-qrcode&quot;)" aria-label="分享文章: QR Code" title="分享文章: QR Code"><span class="share-item__icon ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" d="M10.553 13.447c-.424-.424-.95-.596-1.535-.675c-.553-.074-1.25-.074-2.086-.074H5.827c-.58 0-1.065 0-1.459.037c-.411.04-.795.124-1.146.34c-.345.21-.634.5-.845.844c-.216.352-.3.735-.34 1.147C2 15.459 2 15.944 2 16.525v.068c0 .884 0 1.597.055 2.17c.056.592.175 1.108.459 1.571c.288.47.682.864 1.152 1.152c.463.284.979.403 1.57.46C5.81 22 6.524 22 7.407 22h.07c.58 0 1.064 0 1.458-.037c.412-.04.795-.124 1.147-.34c.344-.21.633-.5.844-.844c.216-.352.3-.736.34-1.147c.037-.394.037-.879.037-1.46v-1.104c0-.836 0-1.533-.074-2.086c-.079-.584-.251-1.111-.675-1.535m-1.62-11.41c.412.04.795.124 1.147.34c.344.21.633.5.844.845c.216.351.3.735.34 1.146c.037.394.037.879.037 1.46v1.104c0 .836 0 1.533-.074 2.086c-.079.584-.251 1.111-.675 1.535s-.95.596-1.535.675c-.553.074-1.25.074-2.086.074H5.827c-.58 0-1.065 0-1.459-.037c-.411-.04-.795-.124-1.146-.34a2.56 2.56 0 0 1-.845-.844c-.216-.352-.3-.735-.34-1.147C2 8.54 2 8.056 2 7.475v-.068c0-.884 0-1.597.055-2.17c.056-.592.175-1.108.459-1.571c.288-.47.682-.864 1.152-1.152c.463-.284.979-.403 1.57-.46C5.81 2 6.524 2 7.407 2h.07c.58 0 1.064 0 1.458.037M16.593 2h-.068c-.58 0-1.065 0-1.46.037c-.41.04-.794.124-1.146.34c-.344.21-.633.5-.844.845c-.216.351-.3.735-.34 1.146c-.037.394-.037.879-.037 1.46v1.104c0 .836 0 1.533.074 2.086c.079.584.251 1.111.675 1.535s.95.596 1.535.675c.553.074 1.25.074 2.086.074h1.105c.58 0 1.065 0 1.459-.037c.411-.04.795-.124 1.146-.34c.345-.21.634-.5.845-.844c.216-.352.3-.735.34-1.147C22 8.54 22 8.056 22 7.475v-.068c0-.884 0-1.597-.055-2.17c-.056-.592-.175-1.108-.459-1.571a3.5 3.5 0 0 0-1.152-1.152c-.463-.284-.979-.403-1.57-.46C18.19 2 17.477 2 16.594 2" opacity=".5"/><path fill="currentColor" d="M14.093 21.302a.698.698 0 1 1-1.396 0v-2.79h1.396z" opacity=".4"/><path fill="currentColor" d="M21.302 12.698a.7.7 0 0 0-.697.697v3.256H22v-3.256a.7.7 0 0 0-.698-.697" opacity=".5"/><path fill="currentColor" d="M16.076 16.617c-.076.184-.076.417-.076.883s0 .699.076.883a1 1 0 0 0 .541.54c.184.077.417.077.883.077s.699 0 .883-.076a1 1 0 0 0 .54-.541c.077-.184.077-.417.077-.883s0-.699-.076-.883a1 1 0 0 0-.541-.54C18.199 16 17.966 16 17.5 16s-.699 0-.883.076a1 1 0 0 0-.54.541"/><path fill="currentColor" d="M22 18.535v-.023h-1.396c0 .443 0 .74-.016.97c-.015.224-.043.333-.073.405a1.16 1.16 0 0 1-.629.63c-.072.029-.18.056-.405.072c-.23.015-.527.016-.97.016h-1.86V22h1.883c.414 0 .759 0 1.042-.02a2.6 2.6 0 0 0 .844-.175a2.56 2.56 0 0 0 1.384-1.384c.112-.27.156-.549.176-.844c.02-.283.02-.628.02-1.042" opacity=".7"/><path fill="currentColor" d="M12.697 16.616v.035h1.396c0-.668 0-1.116.035-1.458c.034-.33.093-.482.16-.583a1.2 1.2 0 0 1 .321-.32c.101-.068.254-.128.584-.161c.342-.035.79-.036 1.458-.036h1.86v-1.395h-1.896c-.623 0-1.142 0-1.563.043c-.44.044-.85.142-1.218.388c-.28.187-.519.426-.706.706c-.246.368-.343.777-.388 1.217c-.043.421-.043.94-.043 1.564" opacity=".6"/><path fill="currentColor" d="M5.508 18.69c.219.155.528.155 1.146.155c.619 0 .928 0 1.146-.155a.8.8 0 0 0 .2-.199c.154-.218.154-.527.154-1.146s0-.927-.155-1.146A.8.8 0 0 0 7.8 16c-.218-.155-.527-.155-1.146-.155s-.927 0-1.146.155a.8.8 0 0 0-.199.2c-.155.218-.155.527-.155 1.145c0 .619 0 .928.155 1.146a.8.8 0 0 0 .2.2M6.654 8.155c-.618 0-.927 0-1.146-.155a.8.8 0 0 1-.199-.2c-.155-.217-.155-.527-.155-1.145c0-.619 0-.928.155-1.146a.8.8 0 0 1 .2-.2c.218-.154.527-.154 1.145-.154c.619 0 .928 0 1.146.155a.8.8 0 0 1 .2.199c.154.218.154.527.154 1.146s0 .928-.155 1.146A.8.8 0 0 1 7.8 8c-.218.155-.527.155-1.146.155M16.2 8c.218.155.527.155 1.146.155s.927 0 1.146-.155a.8.8 0 0 0 .199-.199c.155-.218.155-.528.155-1.146c0-.619 0-.928-.155-1.146a.8.8 0 0 0-.2-.2c-.218-.154-.527-.154-1.145-.154c-.619 0-.928 0-1.146.155a.8.8 0 0 0-.2.199c-.154.218-.154.527-.154 1.146s0 .928.155 1.146A.8.8 0 0 0 16.2 8"/></svg></span></a><a class="social share-item weibo ui-interactive is-icon-only" href="https:&#x2F;&#x2F;service.weibo.com&#x2F;share&#x2F;share.php?url&#x3D;https%3A%2F%2Fblog.skyforever.top%2Fposts%2F51722&amp;title&#x3D;15%E6%9D%A1%E9%AB%98%E9%A2%91%E5%AE%9E%E7%94%A8%E7%9A%84ClaudeCode%E6%8A%80%E5%B7%A7%20-%20Sky%20Blog&amp;summary&#x3D;%E6%95%B4%E7%90%86%2015%20%E4%B8%AA%E9%AB%98%E9%A2%91%E5%AE%9E%E7%94%A8%E7%9A%84%20Claude%20Code%20%E5%BC%80%E5%8F%91%E4%B9%A0%E6%83%AF%EF%BC%8C%E6%B6%B5%E7%9B%96%E8%87%AA%E5%8A%A8%E6%A8%A1%E5%BC%8F%E3%80%81%E6%9D%83%E9%99%90%E5%88%AB%E5%90%8D%E3%80%81%E9%A1%B9%E7%9B%AE%E5%88%9D%E5%A7%8B%E5%8C%96%E3%80%81%E5%8F%8D%E9%A6%88%E9%97%AD%E7%8E%AF%E3%80%81%E5%AD%90%E4%BB%A3%E7%90%86%E4%B8%8E%E5%B9%B6%E8%A1%8C%E5%B7%A5%E4%BD%9C%E5%8C%BA%E3%80%82" target="_blank" rel="external nofollow noopener noreferrer" aria-label="分享文章: Weibo" title="分享文章: Weibo"><span class="share-item__icon ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Simple Icons - https://creativecommons.org/publicdomain/zero/1.0/ --><path fill="currentColor" d="M10.098 20.323c-3.977.391-7.414-1.406-7.672-4.02-.259-2.609 2.759-5.047 6.74-5.441 3.979-.394 7.413 1.404 7.671 4.018.259 2.6-2.759 5.049-6.737 5.439l-.002.004zM9.05 17.219c-.384.616-1.208.884-1.829.602-.612-.279-.793-.991-.406-1.593.379-.595 1.176-.861 1.793-.601.622.263.82.972.442 1.592zm1.27-1.627c-.141.237-.449.353-.689.253-.236-.09-.313-.361-.177-.586.138-.227.436-.346.672-.24.239.09.315.36.18.601l.014-.028zm.176-2.719c-1.893-.493-4.033.45-4.857 2.118-.836 1.704-.026 3.591 1.886 4.21 1.983.64 4.318-.341 5.132-2.179.8-1.793-.201-3.642-2.161-4.149zm7.563-1.224c-.346-.105-.57-.18-.405-.615.375-.977.42-1.804 0-2.404-.781-1.112-2.915-1.053-5.364-.03 0 0-.766.331-.571-.271.376-1.217.315-2.224-.27-2.809-1.338-1.337-4.869.045-7.888 3.08C1.309 10.87 0 13.273 0 15.348c0 3.981 5.099 6.395 10.086 6.395 6.536 0 10.888-3.801 10.888-6.82 0-1.822-1.547-2.854-2.915-3.284v.01zm1.908-5.092c-.766-.856-1.908-1.187-2.96-.962-.436.09-.706.511-.616.932.09.42.511.691.932.602.511-.105 1.067.044 1.442.465.376.421.466.977.316 1.473-.136.406.089.856.51.992.405.119.857-.105.992-.512.33-1.021.12-2.178-.646-3.035l.03.045zm2.418-2.195c-1.576-1.757-3.905-2.419-6.054-1.968-.496.104-.812.587-.706 1.081.104.496.586.813 1.082.707 1.532-.331 3.185.15 4.296 1.383 1.112 1.246 1.429 2.943.947 4.416-.165.48.106 1.007.586 1.157.479.165.991-.104 1.157-.586.675-2.088.241-4.478-1.338-6.235l.03.045z"/></svg></span></a><a class="social share-item x ui-interactive is-icon-only" href="https:&#x2F;&#x2F;x.com&#x2F;intent&#x2F;tweet?text&#x3D;15%E6%9D%A1%E9%AB%98%E9%A2%91%E5%AE%9E%E7%94%A8%E7%9A%84ClaudeCode%E6%8A%80%E5%B7%A7%20-%20Sky%20Blog&amp;url&#x3D;https%3A%2F%2Fblog.skyforever.top%2Fposts%2F51722" target="_blank" rel="external nofollow noopener noreferrer" aria-label="分享文章: X" title="分享文章: X"><span class="share-item__icon ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Simple Icons - https://creativecommons.org/publicdomain/zero/1.0/ --><path fill="currentColor" d="M14.234 10.162L22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299l-.929-1.329L3.076 1.56h3.182l5.965 8.532l.929 1.329l7.754 11.09h-3.182z"/></svg></span></a><a class="social share-item telegram ui-interactive is-icon-only" href="https:&#x2F;&#x2F;t.me&#x2F;share&#x2F;url?url&#x3D;https%3A%2F%2Fblog.skyforever.top%2Fposts%2F51722&amp;text&#x3D;15%E6%9D%A1%E9%AB%98%E9%A2%91%E5%AE%9E%E7%94%A8%E7%9A%84ClaudeCode%E6%8A%80%E5%B7%A7%20-%20Sky%20Blog" target="_blank" rel="external nofollow noopener noreferrer" aria-label="分享文章: Telegram" title="分享文章: Telegram"><span class="share-item__icon ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Simple Icons - https://creativecommons.org/publicdomain/zero/1.0/ --><path fill="currentColor" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12a12 12 0 0 0 12-12A12 12 0 0 0 12 0zm4.962 7.224c.1-.002.321.023.465.14a.5.5 0 0 1 .171.325c.016.093.036.306.02.472c-.18 1.898-.962 6.502-1.36 8.627c-.168.9-.499 1.201-.82 1.23c-.696.065-1.225-.46-1.9-.902c-1.056-.693-1.653-1.124-2.678-1.8c-1.185-.78-.417-1.21.258-1.91c.177-.184 3.247-2.977 3.307-3.23c.007-.032.014-.15-.056-.212s-.174-.041-.249-.024q-.159.037-5.061 3.345q-.72.495-1.302.48c-.428-.008-1.252-.241-1.865-.44c-.752-.245-1.349-.374-1.297-.789q.04-.324.893-.663q5.247-2.286 6.998-3.014c3.332-1.386 4.025-1.627 4.476-1.635"/></svg></span></a><a class="social share-item whatsapp ui-interactive is-icon-only" href="https:&#x2F;&#x2F;wa.me&#x2F;?text&#x3D;15%E6%9D%A1%E9%AB%98%E9%A2%91%E5%AE%9E%E7%94%A8%E7%9A%84ClaudeCode%E6%8A%80%E5%B7%A7%20-%20Sky%20Blog%0Ahttps%3A%2F%2Fblog.skyforever.top%2Fposts%2F51722" target="_blank" rel="external nofollow noopener noreferrer" aria-label="分享文章: WhatsApp" title="分享文章: WhatsApp"><span class="share-item__icon ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Simple Icons - https://creativecommons.org/publicdomain/zero/1.0/ --><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967c-.273-.099-.471-.148-.67.15c-.197.297-.767.966-.94 1.164c-.173.199-.347.223-.644.075c-.297-.15-1.255-.463-2.39-1.475c-.883-.788-1.48-1.761-1.653-2.059c-.173-.297-.018-.458.13-.606c.134-.133.298-.347.446-.52s.198-.298.298-.497c.099-.198.05-.371-.025-.52s-.669-1.612-.916-2.207c-.242-.579-.487-.5-.669-.51a13 13 0 0 0-.57-.01c-.198 0-.52.074-.792.372c-.272.297-1.04 1.016-1.04 2.479c0 1.462 1.065 2.875 1.213 3.074s2.096 3.2 5.077 4.487c.709.306 1.262.489 1.694.625c.712.227 1.36.195 1.871.118c.571-.085 1.758-.719 2.006-1.413s.248-1.289.173-1.413c-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214l-3.741.982l.998-3.648l-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884c2.64 0 5.122 1.03 6.988 2.898a9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.9 11.9 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 0 0-3.48-8.413"/></svg></span></a><a class="social share-item email ui-interactive is-icon-only" href="mailto:?subject&#x3D;15%E6%9D%A1%E9%AB%98%E9%A2%91%E5%AE%9E%E7%94%A8%E7%9A%84ClaudeCode%E6%8A%80%E5%B7%A7%20-%20Sky%20Blog&amp;body&#x3D;https%3A%2F%2Fblog.skyforever.top%2Fposts%2F51722" aria-label="分享文章: Email" title="分享文章: Email"><span class="share-item__icon ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" fill-rule="evenodd" d="M3.172 5.172C2 6.343 2 8.229 2 12s0 5.657 1.172 6.828C4.343 20 6.229 20 10 20h4c3.771 0 5.657 0 6.828-1.172C22 17.657 22 15.771 22 12s0-5.657-1.172-6.828C19.657 4 17.771 4 14 4h-4C6.229 4 4.343 4 3.172 5.172m15.404 2.348a.75.75 0 0 1-.096 1.056l-2.196 1.83c-.887.739-1.605 1.338-2.24 1.746-.66.424-1.303.693-2.044.693s-1.384-.269-2.045-.693c-.634-.408-1.352-1.007-2.239-1.745L5.52 8.576a.75.75 0 1 1 .96-1.152l2.159 1.799c.933.777 1.58 1.315 2.128 1.667.529.34.888.455 1.233.455s.704-.115 1.233-.455c.547-.352 1.195-.89 2.128-1.667l2.159-1.8a.75.75 0 0 1 1.056.097" clip-rule="evenodd"/></svg></span></a></div>
       <div class="share-qrcode" id="share-qrcode" style="opacity:0;height:0"><img class="lazy" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAABGdBTUEAALGPC/xhBQAAADhlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAAqACAAQAAAABAAAAAaADAAQAAAABAAAAAQAAAADa6r/EAAAAC0lEQVQIHWNgAAIAAAUAAY27m/MAAAAASUVORK5CYII=" data-src="https://api.qrserver.com/v1/create-qr-code/?size=256x256&amp;data=https%3A%2F%2Fblog.skyforever.top%2Fposts%2F51722" onerror="this.onerror&#x3D;null;this.src&#x3D;&quot;&#x2F;images&#x2F;stellar-error.491ee870f4940739.svg&quot;"/></div>
     </div>
   </div>
@@ -589,7 +590,7 @@
       <button type="button" class="cap-action ui-interactive card-hover card-hover--spotlight" data-shell-action="toggle-toc" aria-label="Toggle table of contents" aria-pressed="false"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6h11m-11 6h11m-11 6h11M4 6h1v4m-1 0h2m0 8H4c0-1 2-2 2-3s-1-1.5-2-1"/></svg></span></button>
     </div>
   
-  <div class="widget-body"><ol class="toc ui-collection-adapter"><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#0-%E4%BD%BF%E7%94%A8%E6%96%B0%E5%87%BA%E7%9A%84%E8%87%AA%E5%8A%A8%E6%A8%A1%E5%BC%8F"><span class="toc-text">0.使用新出的自动模式</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#1-%E7%BB%95%E8%BF%87%E6%9D%83%E9%99%90%E5%BC%B9%E7%AA%97%E5%B9%B6%E8%AE%BE%E7%BD%AE%E5%88%AB%E5%90%8D"><span class="toc-text">1. 绕过权限弹窗并设置别名</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#2-%E7%94%A8-claude-init-%E5%88%9D%E5%A7%8B%E5%8C%96-CLAUDE-md"><span class="toc-text">2. 用 claude init 初始化 CLAUDE.md</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#3-%E5%91%8A%E5%88%AB%E7%BA%AF%E5%91%BD%E4%BB%A4%E8%A1%8C%EF%BC%8C%E7%94%A8-UI-%E5%AE%A2%E6%88%B7%E7%AB%AF"><span class="toc-text">3. 告别纯命令行，用 UI 客户端</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#4-%E8%BF%9E%E7%BB%AD%E6%8C%89%E4%B8%A4%E6%AC%A1-ESC-%E5%BF%AB%E9%80%9F%E5%9B%9E%E6%BB%9A"><span class="toc-text">4. 连续按两次 ESC 快速回滚</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#5-%E5%88%AB%E5%8F%AA%E7%BB%99%E9%9C%80%E6%B1%82%EF%BC%8C%E7%BB%99%E2%80%9C%E5%8F%8D%E9%A6%88%E9%93%BE%E8%B7%AF%E2%80%9D"><span class="toc-text">5. 别只给需求，给“反馈链路”</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#6-%E8%A3%85%E4%B8%8A%E9%92%88%E5%AF%B9%E8%AF%AD%E8%A8%80%E7%9A%84-LSP-%E6%8F%92%E4%BB%B6"><span class="toc-text">6. 装上针对语言的 LSP 插件</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#7-%E5%B0%BD%E5%8F%AF%E8%83%BD%E5%A4%9A%E7%94%A8%E4%BC%98%E8%B4%A8%E6%8A%80%E8%83%BD%EF%BC%88Skills%EF%BC%89"><span class="toc-text">7. 尽可能多用优质技能（Skills）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#8-%E6%B2%A1%E6%80%9D%E8%B7%AF%E6%97%B6%EF%BC%8C%E5%88%87-Plan-%E6%A8%A1%E5%BC%8F"><span class="toc-text">8. 没思路时，切 Plan 模式</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#9-%E6%8A%9B%E5%BC%83%E2%80%9C%E4%BA%8C%E6%89%8B%E7%BF%BB%E8%AF%91%E2%80%9D%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%96%82%E6%8A%A5%E9%94%99%E6%97%A5%E5%BF%97"><span class="toc-text">9. 抛弃“二手翻译”，直接喂报错日志</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#10-%E5%8D%A1%E6%AD%BB%E7%9A%84%E6%97%B6%E5%80%99%EF%BC%8C%E6%9E%9C%E6%96%AD-clear"><span class="toc-text">10. 卡死的时候，果断 &#x2F;clear</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#11-%E7%94%A8%E5%AD%90%E4%BB%A3%E7%90%86%EF%BC%88Sub-agent%EF%BC%89%E9%9A%94%E7%A6%BB%E6%B1%A1%E6%9F%93"><span class="toc-text">11. 用子代理（Sub-agent）隔离污染</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#12-%E7%94%A8-btw-%E9%9A%8F%E6%97%B6%E5%BC%80%E5%B0%8F%E5%B7%AE"><span class="toc-text">12. 用 &#x2F;btw 随时开小差</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#13-%E7%94%A8-worktree-%E5%BC%80%E5%90%AF%E5%A4%9A%E6%A0%B8%E5%B9%B6%E8%A1%8C"><span class="toc-text">13. 用 --worktree 开启多核并行</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#14-%E6%8C%82%E8%BD%BD%E5%B0%91%E8%80%8C%E7%B2%BE%E7%9A%84-MCP-%E5%B7%A5%E5%85%B7"><span class="toc-text">14. 挂载少而精的 MCP 工具</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#15-%E7%94%A8-%E7%B2%BE%E5%87%86%E6%8A%95%E5%96%82%E6%96%87%E4%BB%B6"><span class="toc-text">15. 用 @ 精准投喂文件</span></a></li></ol></div>
+  <div class="widget-body"><ol class="toc ui-collection-adapter"><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#%E5%85%88%E8%AF%B4%E6%96%B0%E5%87%BA%E7%9A%84%E8%87%AA%E5%8A%A8%E6%A8%A1%E5%BC%8F"><span class="toc-text">先说新出的自动模式</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#1-%E7%BB%95%E8%BF%87%E6%9D%83%E9%99%90%E5%BC%B9%E7%AA%97%E5%B9%B6%E8%AE%BE%E7%BD%AE%E5%88%AB%E5%90%8D"><span class="toc-text">1. 绕过权限弹窗并设置别名</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#2-%E5%9C%A8%E4%BC%9A%E8%AF%9D%E5%86%85%E7%94%A8-init-%E5%88%9D%E5%A7%8B%E5%8C%96-CLAUDE-md"><span class="toc-text">2. 在会话内用 &#x2F;init 初始化 CLAUDE.md</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#3-%E5%91%8A%E5%88%AB%E7%BA%AF%E5%91%BD%E4%BB%A4%E8%A1%8C%EF%BC%8C%E7%94%A8-UI-%E5%AE%A2%E6%88%B7%E7%AB%AF"><span class="toc-text">3. 告别纯命令行，用 UI 客户端</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#4-%E8%BF%9E%E7%BB%AD%E6%8C%89%E4%B8%A4%E6%AC%A1-ESC-%E5%BF%AB%E9%80%9F%E5%9B%9E%E6%BB%9A"><span class="toc-text">4. 连续按两次 ESC 快速回滚</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#5-%E5%88%AB%E5%8F%AA%E7%BB%99%E9%9C%80%E6%B1%82%EF%BC%8C%E7%BB%99%E5%8F%8D%E9%A6%88%E9%93%BE%E8%B7%AF"><span class="toc-text">5. 别只给需求，给反馈链路</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#6-%E8%A3%85%E4%B8%8A%E9%92%88%E5%AF%B9%E8%AF%AD%E8%A8%80%E7%9A%84-LSP-%E6%8F%92%E4%BB%B6"><span class="toc-text">6. 装上针对语言的 LSP 插件</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#7-%E5%B0%BD%E5%8F%AF%E8%83%BD%E5%A4%9A%E7%94%A8%E4%BC%98%E8%B4%A8%E6%8A%80%E8%83%BD"><span class="toc-text">7. 尽可能多用优质技能</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#8-%E6%B2%A1%E6%80%9D%E8%B7%AF%E6%97%B6%E5%88%87-Plan-%E6%A8%A1%E5%BC%8F"><span class="toc-text">8. 没思路时切 Plan 模式</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#9-%E6%8A%9B%E5%BC%83%E4%BA%8C%E6%89%8B%E7%BF%BB%E8%AF%91%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%96%82%E6%8A%A5%E9%94%99%E6%97%A5%E5%BF%97"><span class="toc-text">9. 抛弃二手翻译，直接喂报错日志</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#10-%E5%8D%A1%E6%AD%BB%E7%9A%84%E6%97%B6%E5%80%99%E6%9E%9C%E6%96%AD-clear"><span class="toc-text">10. 卡死的时候果断 &#x2F;clear</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#11-%E7%94%A8%E5%AD%90%E4%BB%A3%E7%90%86%E9%9A%94%E7%A6%BB%E6%B1%A1%E6%9F%93"><span class="toc-text">11. 用子代理隔离污染</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#12-%E7%94%A8-btw-%E9%9A%8F%E6%97%B6%E5%BC%80%E5%B0%8F%E5%B7%AE"><span class="toc-text">12. 用 &#x2F;btw 随时开小差</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#13-%E7%94%A8-worktree-%E5%BC%80%E5%90%AF%E5%A4%9A%E6%A0%B8%E5%B9%B6%E8%A1%8C"><span class="toc-text">13. 用 --worktree 开启多核并行</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#14-%E6%8C%82%E8%BD%BD%E5%B0%91%E8%80%8C%E7%B2%BE%E7%9A%84-MCP-%E5%B7%A5%E5%85%B7"><span class="toc-text">14. 挂载少而精的 MCP 工具</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#15-%E7%94%A8-%E7%B2%BE%E5%87%86%E6%8A%95%E5%96%82%E6%96%87%E4%BB%B6"><span class="toc-text">15. 用 @ 精准投喂文件</span></a></li></ol></div>
   <div class="widget-footer"><a class="top ui-interactive" onclick="util.scrollTop()"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" d="M20.536 3.464C22 4.93 22 7.286 22 12s0 7.071-1.465 8.535C19.072 22 16.714 22 12 22s-7.071 0-8.536-1.465C2 19.072 2 16.714 2 12s0-7.071 1.464-8.536C4.93 2 7.286 2 12 2s7.071 0 8.535 1.464" opacity=".5"/><path fill="currentColor" d="M9.53 12.03a.75.75 0 0 1-1.06-1.06l3-3a.75.75 0 0 1 1.06 0l3 3a.75.75 0 1 1-1.06 1.06L12 9.56z"/><path fill="currentColor" d="M9.53 16.03a.75.75 0 0 1-1.06-1.06l3-3a.75.75 0 0 1 1.06 0l3 3a.75.75 0 1 1-1.06 1.06L12 13.56z"/></svg></span><span>回到顶部</span></a><a class="buttom ui-interactive" onclick="util.scrollComment()"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" d="m13.629 20.472l-.542.916c-.483.816-1.69.816-2.174 0l-.542-.916c-.42-.71-.63-1.066-.968-1.262c-.338-.197-.763-.204-1.613-.219c-1.256-.021-2.043-.098-2.703-.372a5 5 0 0 1-2.706-2.706C2 14.995 2 13.83 2 11.5v-1c0-3.273 0-4.91.737-6.112a5 5 0 0 1 1.65-1.651C5.59 2 7.228 2 10.5 2h3c3.273 0 4.91 0 6.113.737a5 5 0 0 1 1.65 1.65C22 5.59 22 7.228 22 10.5v1c0 2.33 0 3.495-.38 4.413a5 5 0 0 1-2.707 2.706c-.66.274-1.447.35-2.703.372c-.85.015-1.275.022-1.613.219c-.338.196-.548.551-.968 1.262" opacity=".5"/><path fill="currentColor" d="M7.25 9A.75.75 0 0 1 8 8.25h8a.75.75 0 0 1 0 1.5H8A.75.75 0 0 1 7.25 9m0 3.5a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 0 1.5H8a.75.75 0 0 1-.75-.75"/></svg></span><span>参与讨论</span></a></div>
 </widget>
 

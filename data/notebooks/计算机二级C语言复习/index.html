@@ -696,13 +696,13 @@
 <li>十进制：<code>10</code></li>
 <li>八进制：<code>012</code></li>
 <li>十六进制：<code>0xA</code></li>
-<li><u><strong>注意：整形数据没有二进制形式！</strong></u></li>
+<li><strong>注意：C89/C99（及计算机二级考试环境）不支持二进制字面量（C23 与 GCC 扩展支持 <code>0b</code> 前缀）。</strong></li>
 </ul>
 </li>
 <li>类型：<ul>
 <li><code>int</code> (4 字节)</li>
 <li><code>short</code>（2 字节）</li>
-<li><code>long</code> (8 字节)</li>
+<li><code>long</code>（32 位系统及 Windows 64 位 LLP64 下为 4 字节，Linux 64 位 LP64 下为 8 字节）</li>
 <li><code>unsigned</code>(4 字节)</li>
 </ul>
 </li>
@@ -796,7 +796,7 @@
 </tr>
 <tr>
 <td><code>%lf</code></td>
-<td>long float</td>
+<td><code>double</code>（<code>scanf</code> 读取双精度必用；<code>printf</code> 用 <code>%f</code> 即可）</td>
 <td>双精度浮点型</td>
 </tr>
 <tr>
@@ -886,7 +886,7 @@
 </li>
 <li><p><strong>转义字符</strong></p>
 <ul>
-<li>示例：<code>'\n'</code> 表示换行，<code>'\101'</code> 表示 <code>'A'</code>，后面的数字表示 ASCII 码的偏移量，<u><strong>是 8 进制</strong></u>码</li>
+<li>示例：<code>'\n'</code> 表示换行，<code>'\101'</code> 表示 <code>'A'</code>，后面的数字表示 ASCII 码的偏移量，<strong>是 8 进制</strong>码</li>
 </ul>
 </li>
 <li><p><strong>字符与整型转换</strong></p>
@@ -913,7 +913,7 @@
 <li><p><strong>函数定义</strong></p>
 <ul>
 <li>格式：<figure class="highlight c"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="type">int</span> <span class="title function_">func</span><span class="params">(<span class="type">int</span> x)</span> {</span><br><span class="line">    <span class="keyword">return</span> x;</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure></li>
-<li>空函数定义：<code>void func(){};</code></li>
+<li>空函数定义：<code>void func(){}</code></li>
 </ul>
 </li>
 <li><p><strong>库函数</strong></p>
@@ -1058,7 +1058,7 @@
 </li>
 <li><p><strong>输入输出</strong></p>
 <ul>
-<li>示例：<code>gets(str);</code>, <code>puts(str);</code></li>
+<li>示例：<code>gets(str);</code>（已在 C11 废除，存在溢出风险，实际开发改用 <code>fgets()</code>）, <code>puts(str);</code></li>
 </ul>
 </li>
 <li><p><strong>字符串函数</strong></p>
@@ -1093,7 +1093,7 @@
 </tbody></table></div>
 <ul>
 <li>注意：<ul>
-<li><code>strlen()</code> 返回值是 <code>int</code> 类型，表示字符串的长度，即字符串中字符的个数，遇到’\0’之后就不再数了，即不包括 <code>'\0'</code>。</li>
+<li><code>strlen()</code> 返回值是 <code>size_t</code>（无符号整型），表示字符串的长度，即字符串中字符的个数，遇到’\0’之后就不再数了，即不包括 <code>'\0'</code>。</li>
 <li><code>strcmp()</code> 返回值是 <code>int</code> 类型，表示两个字符串的比较结果，返回值小于 0 表示第一个字符串小于第二个字符串，返回值大于 0 表示第一个字符串大于第二个字符串，返回值等于 0 表示两个字符串相等。</li>
 </ul>
 </li>
@@ -1254,7 +1254,7 @@
 <li><p><strong>文件结束判断</strong>：</p>
 <ul>
 <li><code>feof(fp)</code>：判断是否到达文件末尾，返回非 0 表示文件结束。<ul>
-<li>示例：<figure class="highlight c"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">while</span> (!feof(fp)) {</span><br><span class="line">    ch = fgetc(fp); <span class="comment">// 循环读取字符</span></span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure></li>
+<li>示例：<figure class="highlight c"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="type">int</span> ch; <span class="comment">// 必须用 int 接收以区分 EOF(-1) 与 0xFF 字符</span></span><br><span class="line"><span class="keyword">while</span> ((ch = fgetc(fp)) != EOF) { <span class="comment">// 不要用 while(!feof(fp))，否则末尾会多读一次 // 循环读取字符</span></span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure></li>
 </ul>
 </li>
 </ul>
@@ -1275,10 +1275,10 @@
 <hr>
 <h2 id="第十二章-深入讨论"><a href="#第十二章-深入讨论" class="headerlink" title="第十二章 深入讨论"></a>第十二章 深入讨论</h2><ul>
 <li><p><strong>编译预处理</strong></p>
-<p>凡以#开头的这一行，都是编译预处理命令行，编译预处理不加分号，<u><u>不占运行时间</u></u>。</p>
+<p>凡以#开头的这一行，都是编译预处理命令行，编译预处理不加分号，不占运行时间。</p>
 <p>宏替换仅是简单的文本替换，如#define&nbsp;&nbsp;f(x) &nbsp;(x)*(x)和#define &nbsp;f(x) &nbsp;x*x 替换 f(2+2)时就有区别，前者展开为(2+2)*(2+2)，后者为 2+2*2+2。</p>
 <p>如果源文件 f2.c 中有#include”f1.c”可以理解为：把源文件 f1.c 原样包含到 f2.c 中，使 f1.c 和 f2.c 融合到一起成为一个 C 程序编译。</p>
-<p>所以<u><u>一个 C 程序必有主函数</u></u>，但<u><u>一个 C 源文件未必有主函数</u></u>。</p>
+<p>所以一个 C 程序必有主函数，但一个 C 源文件未必有主函数。</p>
 </li>
 <li><p><strong>标识符作用域</strong></p>
 <p>局部变量：在函数内或复合语句内定义的变量，作用域为定义它的函数内。</p>
@@ -1295,7 +1295,7 @@
 <p>全局变量都是静态变量。</p>
 </li>
 <li><p><strong>动态存储分配</strong></p>
-<p>malloc(size)：创建连续 size 个字节存储区，返回值类型为 void *型。malloc 函数常用于<u><u>动态创建链表结点</u></u>，如 int *p; p=(int *)malloc(sizeof(int));。</p>
+<p>malloc(size)：创建连续 size 个字节存储区，返回值类型为 void *型。malloc 函数常用于动态创建链表结点，如 int *p; p=(int *)malloc(sizeof(int));。</p>
 <p>calloc（n,size）：创建 n 个同一类型的存储空间，可以理解为 n 个 malloc。</p>
 <p>free(p)：释放动态分配的存储单元。</p>
 </li>

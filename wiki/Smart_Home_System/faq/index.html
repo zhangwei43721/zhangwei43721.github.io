@@ -560,7 +560,7 @@
     <div class="top bread-nav footnote"><div class="top-row"><div class="left" id="breadcrumb"><a class="cap breadcrumb" href="/">主页</a>
 <span class="sep"></span><a class="cap breadcrumb" id="menu" href="/wiki/">文档</a><span class="sep"></span><a class="cap breadcrumb" id="proj" href="/wiki/Smart_Home_System/">智能家居系统</a>
 </div></div><div class="meta-row">
-<div class="flex-row" id="post-meta"><span class="text created">更新于：<time datetime="2026-12-25T10:39:01.425Z">2026-12-25</time></span></div>
+<div class="flex-row" id="post-meta"><span class="text created">更新于：<time datetime="2026-12-26T13:14:38.655Z">2026-12-26</time></span></div>
 </div></div>
     
     <div class="bottom only-title">
@@ -582,9 +582,6 @@
 
 <details class="tag-plugin colorful folding"><summary><p>Q3: <code>main.c</code> 里的 <code>#if USE_SDL</code> 是如何与CMake配合的？</p>
 </summary><div class="body"><p>这是本项目跨平台设计的核心，是一个“动态配置”的自动化流程：</p> <ol> <li>当你运行 <code>cmake ..</code> 时，<code>CMakeLists.txt</code> 脚本会首先<strong>检测你的平台</strong>。如果你是直接在PC上运行，它知道是PC平台；如果你使用了 <code>-DCMAKE_TOOLCHAIN_FILE=../arm.cmake</code>，它就知道是ARM平台。</li> <li>根据检测到的平台，CMake脚本会<strong>在编译前动态地修改</strong> <code>lv_drv_conf.h</code> 这个文件。<ul> <li>如果是PC平台，它会把 <code>#define USE_SDL 0</code> 这行改成 <code>#define USE_SDL 1</code>。</li> <li>如果是ARM平台，它会确保这行是 <code>#define USE_SDL 0</code>。</li> </ul> </li> <li>当C编译器开始编译 <code>main.c</code> 时，它看到的 <code>lv_drv_conf.h</code> 已经是被CMake修改过的版本了。</li> <li>因此，<code>#if USE_SDL</code> 这个预处理指令就能正确地选择应该编译哪一段代码：在PC上，<code>USE_SDL</code> 的值是1，于是SDL相关的代码被编译；在ARM上，值是0，于是Framebuffer相关的代码被编译。</li> </ol> <p><strong>总结：CMake负责在编译前“配置”好宏，C编译器负责根据宏的值“选择”代码。</strong></p> </div></details>
-
-<details class="tag-plugin colorful folding"><summary><p>Q4: 头文件 <code>.h</code> 和源文件 <code>.c</code> 是什么关系？</p>
-</summary><div class="body"><p>这是C语言模块化编程的基本思想：</p> <ul> <li><strong>.h (头文件)</strong>: 相当于一个模块的**“公开接口”或“说明书”**。它告诉其他模块：“我这里有这些函数（只写函数名、参数、返回值，不写实现）和这些数据结构可供你们使用”。在本项目中，这些文件大多集中在 <code>obj/Include/</code> 目录下。</li> <li><strong>.c (源文件)</strong>: 相当于模块的**“内部实现”**。它包含头文件中声明的那些函数的具体代码。</li> </ul> <p><strong>举例</strong>: <code>obj/hardware/hardware.c</code> 实现了 <code>control_led</code> 函数的具体逻辑（如何调用ioctl等）。然后，它在 <code>obj/Include/Hardware.h</code> 中写下 <code>int control_led(int led_num, int on);</code> 这句声明。当 <code>main.c</code> 需要控制LED时，它只需要 <code>#include "obj/Include/Hardware.h"</code>，然后就可以直接调用 <code>control_led()</code> 函数了，它不需要知道这个函数内部是怎么实现的。</p> </div></details>
 
 
 

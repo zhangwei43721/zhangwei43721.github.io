@@ -19,7 +19,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000">
   <meta name="theme-color" content="#f9fafb">
-  <title data-stellar-page-meta>车载仪表盘：(UI/) 代码解析 - Sky Blog</title>
+  <title data-stellar-page-meta>车载仪表盘：UI 界面代码解析 - Sky Blog</title>
   <script data-stellar-script="core">
     (function () {
       var key = 'stellar:v2:leftbar-state';
@@ -35,13 +35,13 @@
 
   <meta name="description" content="基于 LVGL v8.3 构建的高仿真度车载仪表盘，支持一次编码、多端运行与实时交互控制" data-stellar-page-meta="">
 <meta property="og:type" content="website" data-stellar-page-meta="">
-<meta property="og:title" content="(UI/) 代码解析" data-stellar-page-meta="">
+<meta property="og:title" content="UI 界面代码解析" data-stellar-page-meta="">
 <meta property="og:url" content="https://blog.skyforever.top/wiki/LVGL-CarDashboard/usage-ui/" data-stellar-page-meta="">
 <meta property="og:site_name" content="Sky Blog" data-stellar-page-meta="">
 <meta property="og:description" content="基于 LVGL v8.3 构建的高仿真度车载仪表盘，支持一次编码、多端运行与实时交互控制" data-stellar-page-meta="">
 <meta property="og:locale" content="zh_CN" data-stellar-page-meta="">
 <meta property="article:author" content="Skyforever" data-stellar-page-meta="">
-<meta name="twitter:card" content="summary" data-stellar-page-meta=""><meta name="twitter:title" content="(UI/) 代码解析" data-stellar-page-meta="">
+<meta name="twitter:card" content="summary" data-stellar-page-meta=""><meta name="twitter:title" content="UI 界面代码解析" data-stellar-page-meta="">
   
   
   
@@ -68,7 +68,7 @@
 
   
 
-  <script type="application/ld+json" data-stellar-page-meta="">{"@context":"https://schema.org","@type":"WebPage","@id":"https://blog.skyforever.top/wiki/LVGL-CarDashboard/usage-ui/","name":"(UI/) 代码解析","description":"基于 LVGL v8.3 构建的高仿真度车载仪表盘，支持一次编码、多端运行与实时交互控制","url":"https://blog.skyforever.top/wiki/LVGL-CarDashboard/usage-ui/","isPartOf":{"@type":"WebSite","name":"Sky Blog","url":"https://blog.skyforever.top"}}</script>
+  <script type="application/ld+json" data-stellar-page-meta="">{"@context":"https://schema.org","@type":"WebPage","@id":"https://blog.skyforever.top/wiki/LVGL-CarDashboard/usage-ui/","name":"UI 界面代码解析","description":"基于 LVGL v8.3 构建的高仿真度车载仪表盘，支持一次编码、多端运行与实时交互控制","url":"https://blog.skyforever.top/wiki/LVGL-CarDashboard/usage-ui/","isPartOf":{"@type":"WebSite","name":"Sky Blog","url":"https://blog.skyforever.top"}}</script>
   <!-- 修正主题写死的 viewport 缩放限制：移除 maximum-scale=1，允许双指缩放 -->
 <script>
 (function () {
@@ -184,7 +184,7 @@
 </a>
 
   
-</div></section><section class="widget-section"><div class="widget-header dis-select"><span class="name">使用说明</span></div><div class="ui-collection" data-layout="list" data-variant="nav" data-density="compact">
+</div></section><section class="widget-section"><div class="widget-header dis-select"><span class="name">代码详解</span></div><div class="ui-collection" data-layout="list" data-variant="nav" data-density="compact">
   
     
 <a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;wiki&#x2F;LVGL-CarDashboard&#x2F;usage&#x2F;" title="代码架构与实现详解">
@@ -204,17 +204,15 @@
 </a>
 
   
-</div></section><section class="widget-section"><div class="widget-header dis-select"><span class="name">代码详解</span></div><div class="ui-collection" data-layout="list" data-variant="nav" data-density="compact">
-  
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight is-active" href="&#x2F;wiki&#x2F;LVGL-CarDashboard&#x2F;usage-ui&#x2F;" title="(UI&#x2F;) 代码解析" aria-current="page">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight is-active" href="&#x2F;wiki&#x2F;LVGL-CarDashboard&#x2F;usage-ui&#x2F;" title="UI 界面代码解析" aria-current="page">
   
   
-  <span class="ui-collection__initial" aria-hidden="true">(</span>
+  <span class="ui-collection__initial" aria-hidden="true">U</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">(UI/) 代码解析</span>
+      <span class="ui-collection__title">UI 界面代码解析</span>
       
       
     </span>
@@ -225,14 +223,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;wiki&#x2F;LVGL-CarDashboard&#x2F;usage-obj&#x2F;" title="(obj&#x2F;) 代码解析">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;wiki&#x2F;LVGL-CarDashboard&#x2F;usage-obj&#x2F;" title="obj 核心逻辑代码解析">
   
   
-  <span class="ui-collection__initial" aria-hidden="true">(</span>
+  <span class="ui-collection__initial" aria-hidden="true">O</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">(obj/) 代码解析</span>
+      <span class="ui-collection__title">obj 核心逻辑代码解析</span>
       
       
     </span>
@@ -243,14 +241,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;wiki&#x2F;LVGL-CarDashboard&#x2F;usage-main&#x2F;" title="主程序入口 (main.c) 解析">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;wiki&#x2F;LVGL-CarDashboard&#x2F;usage-main&#x2F;" title="主程序入口 main.c 解析">
   
   
   <span class="ui-collection__initial" aria-hidden="true">主</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">主程序入口 (main.c) 解析</span>
+      <span class="ui-collection__title">主程序入口 main.c 解析</span>
       
       
     </span>
@@ -261,14 +259,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;wiki&#x2F;LVGL-CarDashboard&#x2F;usage-cmake&#x2F;" title="构建系统 (CMake) 解析">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;wiki&#x2F;LVGL-CarDashboard&#x2F;usage-cmake&#x2F;" title="构建系统 CMake 解析">
   
   
   <span class="ui-collection__initial" aria-hidden="true">构</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">构建系统 (CMake) 解析</span>
+      <span class="ui-collection__title">构建系统 CMake 解析</span>
       
       
     </span>
@@ -374,13 +372,13 @@
     <div class="top bread-nav footnote"><div class="top-row"><div class="left" id="breadcrumb"><a class="cap breadcrumb" href="/">主页</a>
 <span class="sep"></span><a class="cap breadcrumb" id="menu" href="/wiki/">文档</a><span class="sep"></span><a class="cap breadcrumb" id="proj" href="/wiki/LVGL-CarDashboard/">车载仪表盘</a>
 </div></div><div class="meta-row">
-<div class="flex-row" id="post-meta"><span class="text created">更新于：<time datetime="2026-12-17T14:27:49.144Z">2026-12-17</time></span></div>
+<div class="flex-row" id="post-meta"><span class="text created">更新于：<time datetime="2026-12-26T13:14:21.408Z">2026-12-26</time></span></div>
 </div></div>
     
     <div class="bottom only-title">
       
       <div class="text-area">
-        <h1 class="text title"><span>(UI/) 代码解析</span></h1>
+        <h1 class="text title"><span>UI 界面代码解析</span></h1>
         
       </div>
     </div>
@@ -403,9 +401,9 @@
 </li>
 </ul>
 <h3 id="工作流程"><a href="#工作流程" class="headerlink" title="工作流程"></a>工作流程</h3><ol>
-<li>在 <code>main.c</code> 中，首先调用 <code>ui_init(&amp;ui)</code> 来创建和初始化所有 UI 元素。</li>
-<li>在 <code>obj/control.c</code> 中，通过 <code>extern</code> 关键字引用 <code>ui.h</code> 中声明的 UI 控件句柄。</li>
-<li>当需要更新界面时（例如更新速度值），<code>control.c</code> 会直接调用 LVGL 的 API 函数来操作这些句柄，例如 <code>lv_bar_set_value(ui_BarSpeed, new_speed)</code>。</li>
+<li>在 <code>main.c</code> 中调用 <code>ui_init()</code> 创建并初始化所有 UI 元素。</li>
+<li>在 <code>obj/control.c</code> 中通过 <code>extern</code> 引用 <code>ui.h</code> 声明的控件句柄。</li>
+<li>需要更新界面时（例如更新速度），<code>control.c</code> 会直接调用 LVGL 接口操作对应句柄，比如进度条用 <code>lv_bar_set_value(ui_BarSpeed, new_speed, LV_ANIM_ON)</code>，指针图片用 <code>lv_img_set_angle()</code>。</li>
 </ol>
 
 
@@ -421,7 +419,7 @@
 </div>
     </section></div>
 
-<div class="related-wrap slide-up" id="read-next"><section class="body"><div class="item" id="prev"><div class="note"><svg class="icon" viewBox="0 0 1 1" data-icon="default:arrow-left" aria-hidden="true"></svg> 回顾上一篇</div><a href="/wiki/LVGL-CarDashboard/usage/">代码架构与实现详解</a></div><div class="item" id="next"><div class="note">接下来阅读 <svg class="icon" viewBox="0 0 1 1" data-icon="default:arrow-right" aria-hidden="true"></svg></div><a href="/wiki/LVGL-CarDashboard/usage-obj/">(obj&#x2F;) 代码解析</a></div></section></div>
+<div class="related-wrap slide-up" id="read-next"><section class="body"><div class="item" id="prev"><div class="note"><svg class="icon" viewBox="0 0 1 1" data-icon="default:arrow-left" aria-hidden="true"></svg> 回顾上一篇</div><a href="/wiki/LVGL-CarDashboard/usage/">代码架构与实现详解</a></div><div class="item" id="next"><div class="note">接下来阅读 <svg class="icon" viewBox="0 0 1 1" data-icon="default:arrow-right" aria-hidden="true"></svg></div><a href="/wiki/LVGL-CarDashboard/usage-obj/">obj 核心逻辑代码解析</a></div></section></div>
 
 
   <div class="related-wrap md-text slide-up" id="comments">
@@ -528,7 +526,7 @@
 
 
 
-<script data-stellar-script="core" type="application/json" id="stellar-runtime-config">{"version":1,"root":"/","policy":{"cache":{"enabled":true,"defaultTtl":3600,"ttl":{"giscus":600,"waline":600,"artalk":600,"memos":600,"memos-user":86400,"sites":86400,"friends":86400,"friends_and_posts":86400,"siteinfo":86400},"maxEntries":200},"request":{"retries":2,"timeoutMs":5000,"idleTimeoutMs":3000,"maxCacheEntryBytes":204800},"features":{"codeCopyToastMs":2500},"providers":{"linkPrefetch":"flying_pages","lightbox":"fancybox","diagrams":"mermaid"}},"extensions":[{"id":"pin-slider","module":"/js/runtime/extensions/pin-slider.js","scope":"region","when":{"selector":".pin-slider"},"config":{}},{"id":"page-controls","module":"/js/runtime/extensions/page-controls.js","scope":"region","when":{"always":true},"config":{"highlight":"/js/search/highlight.js","tagtree":"/js/tagtree.js"}},{"id":"partial-navigation","module":"/js/runtime/extensions/partial-navigation.js","scope":"document","when":{"always":true},"config":{}},{"id":"color-scheme-switch","module":"/js/runtime/extensions/color-scheme-switch.js","scope":"document","when":{"always":true},"config":{"messages":{"light":"切换到浅色模式","dark":"切换到深色模式","auto":"切换到跟随系统配色"}}},{"id":"search","module":"/js/runtime/extensions/search.js","scope":"document","when":{"selector":".search-input"},"config":{"provider":"local","options":{"scope":"all","includeContent":true,"cacheTtlSeconds":86400},"assets":{"client":null,"provider":"/js/search/local-search.js","shortcut":"/js/search/shortcut.js"}}},{"id":"hero-parallax","module":"/js/runtime/extensions/hero-parallax.js","scope":"region","when":{"selector":".wiki-hero"},"config":{}},{"id":"hero-effect","module":"/js/runtime/extensions/hero-effect.js","scope":"region","when":{"selector":"canvas[data-hero-effect]"},"config":{}},{"id":"lazy-loading","module":"/js/runtime/extensions/lazy-loading.js","scope":"document","when":{"always":true},"config":{"asset":"/js/lazyload.min.js"}},{"id":"deferred-icons","module":"/js/runtime/extensions/deferred-icons.js","scope":"region","when":{"selector":"svg.icon[data-icon]"},"config":{}},{"id":"dropdown","module":"/js/runtime/extensions/dropdown.js","scope":"region","when":{"selector":"details.dropdown"},"config":{}},{"id":"services","module":"/js/runtime/extensions/services.js","scope":"region","when":{"selector":"#artalk_container, #twikoo_container, #waline_container, .data-service, [class*='ds-'], a[cardlink], a[data-md-link][data-siteinfo-api], .site-card [data-siteinfo-api], .voice\u003eaudio, .video\u003evideo, .chat-file"},"config":{"marked":"https://gcore.jsdelivr.net/npm/marked@13.0/lib/marked.umd.min.js"}},{"id":"comments","module":"/js/runtime/extensions/comments.js","scope":"region","when":{"selector":"#comments"},"config":{"provider":"giscus","options":{"data-repo":"zhangwei43721/zhangwei43721.github.io","data-repo-id":"R_kgDOOC101w","data-category":"Announcements","data-category-id":"DIC_kwDOOC10184Cv2Lm","data-mapping":"pathname","data-strict":0,"data-reactions-enabled":1,"data-emit-metadata":0,"data-input-position":"top","data-theme":"preferred_color_scheme","data-lang":"zh-CN","data-loading":"lazy","crossorigin":"anonymous"},"pageTitle":"(UI/) 代码解析","assets":{"js":"https://giscus.app/client.js"}}},{"id":"settings","module":"/js/runtime/extensions/settings.js","scope":"region","when":{"selector":".settings-page"},"config":{}},{"id":"lightbox","module":"/js/runtime/extensions/lightbox.js","scope":"region","when":{"selector":"[data-fancybox]:not(.error), .with-fancybox, .ds-memos, .md-text img:not(.md-link-icon img):not([class*=\"emo\"]):not([alt=\"icon\"]):not([alt=\"cover\"]), .timenode p\u003eimg"},"config":{"enabled":true,"selector":".md-text img:not(.md-link-icon img):not([class*=\"emo\"]):not([alt=\"icon\"]):not([alt=\"cover\"]), .timenode p\u003eimg","assets":{"localCss":"/css/plugins/fancybox.css","js":"https://cdn.jsdmirror.com/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js","css":"https://cdn.jsdmirror.com/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css"}}},{"id":"reveal","module":"/js/runtime/extensions/reveal.js","scope":"region","when":{"selector":".slide-up"},"config":{"enabled":true,"duration":300,"interval":100,"distance":8,"blur":4}},{"id":"diagrams","module":"/js/runtime/extensions/diagrams.js","scope":"region","when":{"selector":".mermaid"},"config":{"theme":"neutral","provider":"mermaid","assets":{"js":"https://gcore.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"},"colorScheme":"auto"}},{"id":"code-copy","module":"/js/runtime/extensions/code-copy.js","scope":"region","when":{"selector":".code"},"config":{"assets":{"js":"/js/plugins/copycode.js"},"messages":{"label":"复制","copied":"复制成功","denied":"未获得剪贴板权限","unsupported":"当前浏览器不支持剪贴板或页面不是 HTTPS"}}},{"id":"adaptive-text","module":"/js/runtime/extensions/adaptive-text.js","scope":"region","when":{"selector":"[data-text-adaptive]"},"config":{"assets":{"colorJs":"/js/color.js","js":"/js/plugins/adaptive-text.js"}}},{"id":"card-hover","module":"/js/runtime/extensions/card-hover.js","scope":"region","when":{"selector":".card-hover"},"config":{"spotlight":true,"tilt":true,"assets":{"js":"/js/plugins/card-hover.js"}}},{"id":"swiper","module":"/js/runtime/extensions/swiper.js","scope":"region","when":{"selector":"#swiper-api"},"config":{"assets":{"localCss":"/css/plugins/swiper.css","js":"https://gcore.jsdelivr.net/npm/swiper@10.3/swiper-bundle.min.js","css":"https://gcore.jsdelivr.net/npm/swiper@10.3/swiper-bundle.min.css"}}}]}</script>
+<script data-stellar-script="core" type="application/json" id="stellar-runtime-config">{"version":1,"root":"/","policy":{"cache":{"enabled":true,"defaultTtl":3600,"ttl":{"giscus":600,"waline":600,"artalk":600,"memos":600,"memos-user":86400,"sites":86400,"friends":86400,"friends_and_posts":86400,"siteinfo":86400},"maxEntries":200},"request":{"retries":2,"timeoutMs":5000,"idleTimeoutMs":3000,"maxCacheEntryBytes":204800},"features":{"codeCopyToastMs":2500},"providers":{"linkPrefetch":"flying_pages","lightbox":"fancybox","diagrams":"mermaid"}},"extensions":[{"id":"pin-slider","module":"/js/runtime/extensions/pin-slider.js","scope":"region","when":{"selector":".pin-slider"},"config":{}},{"id":"page-controls","module":"/js/runtime/extensions/page-controls.js","scope":"region","when":{"always":true},"config":{"highlight":"/js/search/highlight.js","tagtree":"/js/tagtree.js"}},{"id":"partial-navigation","module":"/js/runtime/extensions/partial-navigation.js","scope":"document","when":{"always":true},"config":{}},{"id":"color-scheme-switch","module":"/js/runtime/extensions/color-scheme-switch.js","scope":"document","when":{"always":true},"config":{"messages":{"light":"切换到浅色模式","dark":"切换到深色模式","auto":"切换到跟随系统配色"}}},{"id":"search","module":"/js/runtime/extensions/search.js","scope":"document","when":{"selector":".search-input"},"config":{"provider":"local","options":{"scope":"all","includeContent":true,"cacheTtlSeconds":86400},"assets":{"client":null,"provider":"/js/search/local-search.js","shortcut":"/js/search/shortcut.js"}}},{"id":"hero-parallax","module":"/js/runtime/extensions/hero-parallax.js","scope":"region","when":{"selector":".wiki-hero"},"config":{}},{"id":"hero-effect","module":"/js/runtime/extensions/hero-effect.js","scope":"region","when":{"selector":"canvas[data-hero-effect]"},"config":{}},{"id":"lazy-loading","module":"/js/runtime/extensions/lazy-loading.js","scope":"document","when":{"always":true},"config":{"asset":"/js/lazyload.min.js"}},{"id":"deferred-icons","module":"/js/runtime/extensions/deferred-icons.js","scope":"region","when":{"selector":"svg.icon[data-icon]"},"config":{}},{"id":"dropdown","module":"/js/runtime/extensions/dropdown.js","scope":"region","when":{"selector":"details.dropdown"},"config":{}},{"id":"services","module":"/js/runtime/extensions/services.js","scope":"region","when":{"selector":"#artalk_container, #twikoo_container, #waline_container, .data-service, [class*='ds-'], a[cardlink], a[data-md-link][data-siteinfo-api], .site-card [data-siteinfo-api], .voice\u003eaudio, .video\u003evideo, .chat-file"},"config":{"marked":"https://gcore.jsdelivr.net/npm/marked@13.0/lib/marked.umd.min.js"}},{"id":"comments","module":"/js/runtime/extensions/comments.js","scope":"region","when":{"selector":"#comments"},"config":{"provider":"giscus","options":{"data-repo":"zhangwei43721/zhangwei43721.github.io","data-repo-id":"R_kgDOOC101w","data-category":"Announcements","data-category-id":"DIC_kwDOOC10184Cv2Lm","data-mapping":"pathname","data-strict":0,"data-reactions-enabled":1,"data-emit-metadata":0,"data-input-position":"top","data-theme":"preferred_color_scheme","data-lang":"zh-CN","data-loading":"lazy","crossorigin":"anonymous"},"pageTitle":"UI 界面代码解析","assets":{"js":"https://giscus.app/client.js"}}},{"id":"settings","module":"/js/runtime/extensions/settings.js","scope":"region","when":{"selector":".settings-page"},"config":{}},{"id":"lightbox","module":"/js/runtime/extensions/lightbox.js","scope":"region","when":{"selector":"[data-fancybox]:not(.error), .with-fancybox, .ds-memos, .md-text img:not(.md-link-icon img):not([class*=\"emo\"]):not([alt=\"icon\"]):not([alt=\"cover\"]), .timenode p\u003eimg"},"config":{"enabled":true,"selector":".md-text img:not(.md-link-icon img):not([class*=\"emo\"]):not([alt=\"icon\"]):not([alt=\"cover\"]), .timenode p\u003eimg","assets":{"localCss":"/css/plugins/fancybox.css","js":"https://cdn.jsdmirror.com/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js","css":"https://cdn.jsdmirror.com/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css"}}},{"id":"reveal","module":"/js/runtime/extensions/reveal.js","scope":"region","when":{"selector":".slide-up"},"config":{"enabled":true,"duration":300,"interval":100,"distance":8,"blur":4}},{"id":"diagrams","module":"/js/runtime/extensions/diagrams.js","scope":"region","when":{"selector":".mermaid"},"config":{"theme":"neutral","provider":"mermaid","assets":{"js":"https://gcore.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"},"colorScheme":"auto"}},{"id":"code-copy","module":"/js/runtime/extensions/code-copy.js","scope":"region","when":{"selector":".code"},"config":{"assets":{"js":"/js/plugins/copycode.js"},"messages":{"label":"复制","copied":"复制成功","denied":"未获得剪贴板权限","unsupported":"当前浏览器不支持剪贴板或页面不是 HTTPS"}}},{"id":"adaptive-text","module":"/js/runtime/extensions/adaptive-text.js","scope":"region","when":{"selector":"[data-text-adaptive]"},"config":{"assets":{"colorJs":"/js/color.js","js":"/js/plugins/adaptive-text.js"}}},{"id":"card-hover","module":"/js/runtime/extensions/card-hover.js","scope":"region","when":{"selector":".card-hover"},"config":{"spotlight":true,"tilt":true,"assets":{"js":"/js/plugins/card-hover.js"}}},{"id":"swiper","module":"/js/runtime/extensions/swiper.js","scope":"region","when":{"selector":"#swiper-api"},"config":{"assets":{"localCss":"/css/plugins/swiper.css","js":"https://gcore.jsdelivr.net/npm/swiper@10.3/swiper-bundle.min.js","css":"https://gcore.jsdelivr.net/npm/swiper@10.3/swiper-bundle.min.css"}}}]}</script>
 <script data-stellar-script="core" type="module" src="/js/runtime/index.js?v=2.0.0&runtime=1"></script>
 
 

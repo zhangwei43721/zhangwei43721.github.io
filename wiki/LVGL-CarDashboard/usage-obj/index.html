@@ -19,7 +19,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000">
   <meta name="theme-color" content="#f9fafb">
-  <title data-stellar-page-meta>车载仪表盘：(obj/) 代码解析 - Sky Blog</title>
+  <title data-stellar-page-meta>车载仪表盘：obj 核心逻辑代码解析 - Sky Blog</title>
   <script data-stellar-script="core">
     (function () {
       var key = 'stellar:v2:leftbar-state';
@@ -35,13 +35,13 @@
 
   <meta name="description" content="基于 LVGL v8.3 构建的高仿真度车载仪表盘，支持一次编码、多端运行与实时交互控制" data-stellar-page-meta="">
 <meta property="og:type" content="website" data-stellar-page-meta="">
-<meta property="og:title" content="(obj/) 代码解析" data-stellar-page-meta="">
+<meta property="og:title" content="obj 核心逻辑代码解析" data-stellar-page-meta="">
 <meta property="og:url" content="https://blog.skyforever.top/wiki/LVGL-CarDashboard/usage-obj/" data-stellar-page-meta="">
 <meta property="og:site_name" content="Sky Blog" data-stellar-page-meta="">
 <meta property="og:description" content="基于 LVGL v8.3 构建的高仿真度车载仪表盘，支持一次编码、多端运行与实时交互控制" data-stellar-page-meta="">
 <meta property="og:locale" content="zh_CN" data-stellar-page-meta="">
 <meta property="article:author" content="Skyforever" data-stellar-page-meta="">
-<meta name="twitter:card" content="summary" data-stellar-page-meta=""><meta name="twitter:title" content="(obj/) 代码解析" data-stellar-page-meta="">
+<meta name="twitter:card" content="summary" data-stellar-page-meta=""><meta name="twitter:title" content="obj 核心逻辑代码解析" data-stellar-page-meta="">
   
   
   
@@ -68,7 +68,7 @@
 
   
 
-  <script type="application/ld+json" data-stellar-page-meta="">{"@context":"https://schema.org","@type":"WebPage","@id":"https://blog.skyforever.top/wiki/LVGL-CarDashboard/usage-obj/","name":"(obj/) 代码解析","description":"基于 LVGL v8.3 构建的高仿真度车载仪表盘，支持一次编码、多端运行与实时交互控制","url":"https://blog.skyforever.top/wiki/LVGL-CarDashboard/usage-obj/","isPartOf":{"@type":"WebSite","name":"Sky Blog","url":"https://blog.skyforever.top"}}</script>
+  <script type="application/ld+json" data-stellar-page-meta="">{"@context":"https://schema.org","@type":"WebPage","@id":"https://blog.skyforever.top/wiki/LVGL-CarDashboard/usage-obj/","name":"obj 核心逻辑代码解析","description":"基于 LVGL v8.3 构建的高仿真度车载仪表盘，支持一次编码、多端运行与实时交互控制","url":"https://blog.skyforever.top/wiki/LVGL-CarDashboard/usage-obj/","isPartOf":{"@type":"WebSite","name":"Sky Blog","url":"https://blog.skyforever.top"}}</script>
   <!-- 修正主题写死的 viewport 缩放限制：移除 maximum-scale=1，允许双指缩放 -->
 <script>
 (function () {
@@ -184,7 +184,7 @@
 </a>
 
   
-</div></section><section class="widget-section"><div class="widget-header dis-select"><span class="name">使用说明</span></div><div class="ui-collection" data-layout="list" data-variant="nav" data-density="compact">
+</div></section><section class="widget-section"><div class="widget-header dis-select"><span class="name">代码详解</span></div><div class="ui-collection" data-layout="list" data-variant="nav" data-density="compact">
   
     
 <a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;wiki&#x2F;LVGL-CarDashboard&#x2F;usage&#x2F;" title="代码架构与实现详解">
@@ -204,17 +204,15 @@
 </a>
 
   
-</div></section><section class="widget-section"><div class="widget-header dis-select"><span class="name">代码详解</span></div><div class="ui-collection" data-layout="list" data-variant="nav" data-density="compact">
-  
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;wiki&#x2F;LVGL-CarDashboard&#x2F;usage-ui&#x2F;" title="(UI&#x2F;) 代码解析">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;wiki&#x2F;LVGL-CarDashboard&#x2F;usage-ui&#x2F;" title="UI 界面代码解析">
   
   
-  <span class="ui-collection__initial" aria-hidden="true">(</span>
+  <span class="ui-collection__initial" aria-hidden="true">U</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">(UI/) 代码解析</span>
+      <span class="ui-collection__title">UI 界面代码解析</span>
       
       
     </span>
@@ -225,14 +223,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight is-active" href="&#x2F;wiki&#x2F;LVGL-CarDashboard&#x2F;usage-obj&#x2F;" title="(obj&#x2F;) 代码解析" aria-current="page">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight is-active" href="&#x2F;wiki&#x2F;LVGL-CarDashboard&#x2F;usage-obj&#x2F;" title="obj 核心逻辑代码解析" aria-current="page">
   
   
-  <span class="ui-collection__initial" aria-hidden="true">(</span>
+  <span class="ui-collection__initial" aria-hidden="true">O</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">(obj/) 代码解析</span>
+      <span class="ui-collection__title">obj 核心逻辑代码解析</span>
       
       
     </span>
@@ -243,14 +241,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;wiki&#x2F;LVGL-CarDashboard&#x2F;usage-main&#x2F;" title="主程序入口 (main.c) 解析">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;wiki&#x2F;LVGL-CarDashboard&#x2F;usage-main&#x2F;" title="主程序入口 main.c 解析">
   
   
   <span class="ui-collection__initial" aria-hidden="true">主</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">主程序入口 (main.c) 解析</span>
+      <span class="ui-collection__title">主程序入口 main.c 解析</span>
       
       
     </span>
@@ -261,14 +259,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;wiki&#x2F;LVGL-CarDashboard&#x2F;usage-cmake&#x2F;" title="构建系统 (CMake) 解析">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;wiki&#x2F;LVGL-CarDashboard&#x2F;usage-cmake&#x2F;" title="构建系统 CMake 解析">
   
   
   <span class="ui-collection__initial" aria-hidden="true">构</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">构建系统 (CMake) 解析</span>
+      <span class="ui-collection__title">构建系统 CMake 解析</span>
       
       
     </span>
@@ -374,13 +372,13 @@
     <div class="top bread-nav footnote"><div class="top-row"><div class="left" id="breadcrumb"><a class="cap breadcrumb" href="/">主页</a>
 <span class="sep"></span><a class="cap breadcrumb" id="menu" href="/wiki/">文档</a><span class="sep"></span><a class="cap breadcrumb" id="proj" href="/wiki/LVGL-CarDashboard/">车载仪表盘</a>
 </div></div><div class="meta-row">
-<div class="flex-row" id="post-meta"><span class="text created">更新于：<time datetime="2026-12-17T14:27:49.143Z">2026-12-17</time></span></div>
+<div class="flex-row" id="post-meta"><span class="text created">更新于：<time datetime="2026-12-26T13:14:21.366Z">2026-12-26</time></span></div>
 </div></div>
     
     <div class="bottom only-title">
       
       <div class="text-area">
-        <h1 class="text title"><span>(obj/) 代码解析</span></h1>
+        <h1 class="text title"><span>obj 核心逻辑代码解析</span></h1>
         
       </div>
     </div>
@@ -393,18 +391,24 @@
 <li><strong>输入与状态更新</strong> <code>callback.c</code>：接收外部指令（如控制台输入），并更新内部的车辆状态数据模型。</li>
 <li><strong>状态渲染</strong> <code>control.c</code>：根据数据模型的当前值，周期性地更新 UI 界面，包括指针、数字、报警灯等。</li>
 </ol>
-<h3 id="文件功能详解"><a href="#文件功能详解" class="headerlink" title="文件功能详解"></a>文件功能详解</h3><h4 id="head-h-公共接口与数据模型"><a href="#head-h-公共接口与数据模型" class="headerlink" title="head.h (公共接口与数据模型)"></a><code>head.h</code> (公共接口与数据模型)</h4><p>这个头文件是 <code>obj</code> 模块的“公共 API”，它定义了整个模块的数据核心和对外暴露的接口。</p>
+<h3 id="文件功能详解"><a href="#文件功能详解" class="headerlink" title="文件功能详解"></a>文件功能详解</h3><h4 id="head-h"><a href="#head-h" class="headerlink" title="head.h"></a><code>head.h</code></h4><p>这个头文件是 <code>obj</code> 模块的公共接口，定义了核心数据结构和对外暴露的函数。</p>
 <ul>
 <li><strong><code>VehicleState</code> 结构体</strong>: 这是项目中最核心的数据结构，定义了车辆的所有状态，如速度、转速、水温、油量、胎压和里程等。它是整个仪表盘状态的<strong>唯一真实来源 (Single Source of Truth)</strong>。</li>
 <li><strong><code>g_vehicle_state</code> 全局变量</strong>: <code>VehicleState</code> 结构体的一个全局实例，在 <code>control.c</code> 中定义，并在 <code>head.h</code> 中通过 <code>extern</code> 声明，使其可以在整个项目中被访问。</li>
 <li><strong>常量定义</strong>: 定义了各种报警阈值，如水温报警 (<code>WATER_TEMP_WARN</code>)、低油量 (<code>FUEL_LOW</code>) 等，方便集中管理和调整。</li>
 <li><strong>函数原型</strong>: 声明了需要被 <code>main.c</code> 调用的主要函数，如 <code>handle_console_input()</code>, <code>update_ui_from_state()</code>, 以及各种初始化函数。</li>
 </ul>
-<h4 id="control-c-状态-UI-渲染器"><a href="#control-c-状态-UI-渲染器" class="headerlink" title="control.c (状态-UI 渲染器)"></a><code>control.c</code> (状态-UI 渲染器)</h4><p>该文件负责将 <code>g_vehicle_state</code> 结构体中的数据“渲染”到 UI 界面上，是连接数据和视觉的桥梁。</p>
+<h4 id="control-c"><a href="#control-c" class="headerlink" title="control.c"></a><code>control.c</code></h4><p>该文件负责将 <code>g_vehicle_state</code> 结构体中的数据渲染到 UI 界面上。</p>
 <ul>
-<li><strong><code>update_ui_from_state(lv_timer_t* timer)</code></strong>: 这是<strong>渲染循环的核心</strong>。这个函数使用<a target="_blank" rel="noopener" href="https://docs.lvgl.io/latest/en/html/details/integration/overview/threading.html" data-md-link=""><span class="md-link-icon ui-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="currentColor"><g opacity=".5"><path d="M19.7388 4.26118C17.0572 1.57961 12.7095 1.57961 10.0279 4.26118L9.30707 4.98203C9.01418 5.27492 9.01418 5.7498 9.30707 6.04269C9.59997 6.33558 10.0748 6.33558 10.3677 6.04269L11.0886 5.32184C13.1844 3.22605 16.5823 3.22605 18.6781 5.32184C20.7739 7.41763 20.7739 10.8156 18.6781 12.9114L17.9573 13.6322C17.6644 13.9251 17.6644 14.4 17.9573 14.6929C18.2502 14.9858 18.725 14.9858 19.0179 14.6929L19.7388 13.972C22.4203 11.2905 22.4203 6.94276 19.7388 4.26118Z"></path><path d="M6.04269 9.30707C6.33558 9.59997 6.33558 10.0748 6.04269 10.3677L5.32184 11.0886C3.22605 13.1844 3.22605 16.5823 5.32184 18.6781C7.41763 20.7739 10.8156 20.7739 12.9114 18.6781L13.6322 17.9573C13.9251 17.6644 14.4 17.6644 14.6929 17.9573C14.9858 18.2501 14.9858 18.725 14.6929 19.0179L13.972 19.7388C11.2905 22.4203 6.94276 22.4203 4.26118 19.7388C1.57961 17.0572 1.57961 12.7095 4.26118 10.0279L4.98203 9.30707C5.27492 9.01418 5.7498 9.01418 6.04269 9.30707Z"></path></g><path d="M14.6933 9.30707C14.9862 9.59997 14.9862 10.0748 14.6933 10.3677L10.3682 14.6928C10.0753 14.9857 9.60045 14.9857 9.30756 14.6928C9.01467 14.3999 9.01467 13.9251 9.30756 13.6322L13.6327 9.30707C13.9255 9.01418 14.4004 9.01418 14.6933 9.30707Z"></path></g></svg></span>lvgl 官方</a>建议使用的 <code>lv_timer</code> 的回调函数，由 <code>main.c</code> 周期性调用来实现类似多线程的效果。<br>将以下函数注册到一个定时器中，每隔 50 毫秒执行一次，确保 UI 界面与仪表盘结构体保持同步<br>它调用的函数如下： 1. <strong>更新指针</strong>: 调用 <code>update_all_pointers_from_state()</code>。此函数内部使用 <code>map_value_to_angle()</code> 将速度、转速等物理值映射为指针的旋转角度，然后通过 <code>animate_img_angle_to()</code> 平滑地将指针以动画形式转到目标角度。 2. <strong>更新胎压</strong>: 调用 <code>update_tire_pressure_display()</code>，更新四个轮胎的压力读数。如果压力异常，它还会将对应标签的颜色变为红色。 3. <strong>更新里程</strong>: 调用 <code>update_mileage_labels()</code>，根据当前车速和定时器周期计算并累加行驶里程。 4. <strong>更新报警</strong>: 调用 <code>check_and_update_warnings()</code>，检查水温、油量等是否达到报警阈值，并相应地显示或隐藏报警图标。</li>
+<li><code>update_ui_from_state(lv_timer_t* timer)</code> 是渲染循环的核心，使用 <a target="_blank" rel="noopener" href="https://docs.lvgl.io/latest/en/html/details/integration/overview/threading.html" data-md-link=""><span class="md-link-icon ui-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="currentColor"><g opacity=".5"><path d="M19.7388 4.26118C17.0572 1.57961 12.7095 1.57961 10.0279 4.26118L9.30707 4.98203C9.01418 5.27492 9.01418 5.7498 9.30707 6.04269C9.59997 6.33558 10.0748 6.33558 10.3677 6.04269L11.0886 5.32184C13.1844 3.22605 16.5823 3.22605 18.6781 5.32184C20.7739 7.41763 20.7739 10.8156 18.6781 12.9114L17.9573 13.6322C17.6644 13.9251 17.6644 14.4 17.9573 14.6929C18.2502 14.9858 18.725 14.9858 19.0179 14.6929L19.7388 13.972C22.4203 11.2905 22.4203 6.94276 19.7388 4.26118Z"></path><path d="M6.04269 9.30707C6.33558 9.59997 6.33558 10.0748 6.04269 10.3677L5.32184 11.0886C3.22605 13.1844 3.22605 16.5823 5.32184 18.6781C7.41763 20.7739 10.8156 20.7739 12.9114 18.6781L13.6322 17.9573C13.9251 17.6644 14.4 17.6644 14.6929 17.9573C14.9858 18.2501 14.9858 18.725 14.6929 19.0179L13.972 19.7388C11.2905 22.4203 6.94276 22.4203 4.26118 19.7388C1.57961 17.0572 1.57961 12.7095 4.26118 10.0279L4.98203 9.30707C5.27492 9.01418 5.7498 9.01418 6.04269 9.30707Z"></path></g><path d="M14.6933 9.30707C14.9862 9.59997 14.9862 10.0748 14.6933 10.3677L10.3682 14.6928C10.0753 14.9857 9.60045 14.9857 9.30756 14.6928C9.01467 14.3999 9.01467 13.9251 9.30756 13.6322L13.6327 9.30707C13.9255 9.01418 14.4004 9.01418 14.6933 9.30707Z"></path></g></svg></span>LVGL 官方</a> 建议的 <code>lv_timer</code> 回调，由 <code>main.c</code> 每隔 100 毫秒调用一次（与 <code>main.c</code> 中的 <code>lv_timer_create(..., 100, NULL)</code> 一致），确保 UI 与状态结构体同步：<ol>
+<li>更新指针：调用 <code>update_all_pointers_from_state()</code>，内部通过 <code>map_value_to_angle()</code> 把速度、转速等值映射为角度，再由 <code>animate_img_angle_to()</code> 平滑旋转指针。</li>
+<li>更新胎压：调用 <code>update_tire_pressure_display()</code> 刷新四轮胎压读数，异常时将标签标红。</li>
+<li>更新里程：调用 <code>update_mileage_labels()</code> 按车速和定时器周期累加里程。</li>
+<li>更新报警：调用 <code>check_and_update_warnings()</code> 检查水温、油量阈值并显示或隐藏报警图标。</li>
+</ol>
+</li>
 </ul>
-<h4 id="callback-c-输入处理与事件回调"><a href="#callback-c-输入处理与事件回调" class="headerlink" title="callback.c (输入处理与事件回调)"></a><code>callback.c</code> (输入处理与事件回调)</h4><p>该文件负责处理所有的外部输入和异步事件，并根据这些输入来修改 <code>g_vehicle_state</code> 结构体。</p>
+<h4 id="callback-c"><a href="#callback-c" class="headerlink" title="callback.c"></a><code>callback.c</code></h4><p>该文件负责处理所有的外部输入和异步事件，并根据这些输入来修改 <code>g_vehicle_state</code> 结构体。</p>
 <ul>
 <li><p><strong>控制台输入处理</strong>:</p>
 <ul>
@@ -452,7 +456,7 @@
 </div>
     </section></div>
 
-<div class="related-wrap slide-up" id="read-next"><section class="body"><div class="item" id="prev"><div class="note"><svg class="icon" viewBox="0 0 1 1" data-icon="default:arrow-left" aria-hidden="true"></svg> 回顾上一篇</div><a href="/wiki/LVGL-CarDashboard/usage-ui/">(UI&#x2F;) 代码解析</a></div><div class="item" id="next"><div class="note">接下来阅读 <svg class="icon" viewBox="0 0 1 1" data-icon="default:arrow-right" aria-hidden="true"></svg></div><a href="/wiki/LVGL-CarDashboard/usage-main/">主程序入口 (main.c) 解析</a></div></section></div>
+<div class="related-wrap slide-up" id="read-next"><section class="body"><div class="item" id="prev"><div class="note"><svg class="icon" viewBox="0 0 1 1" data-icon="default:arrow-left" aria-hidden="true"></svg> 回顾上一篇</div><a href="/wiki/LVGL-CarDashboard/usage-ui/">UI 界面代码解析</a></div><div class="item" id="next"><div class="note">接下来阅读 <svg class="icon" viewBox="0 0 1 1" data-icon="default:arrow-right" aria-hidden="true"></svg></div><a href="/wiki/LVGL-CarDashboard/usage-main/">主程序入口 main.c 解析</a></div></section></div>
 
 
   <div class="related-wrap md-text slide-up" id="comments">
@@ -490,7 +494,7 @@
       <button type="button" class="cap-action ui-interactive card-hover card-hover--spotlight" data-shell-action="toggle-toc" aria-label="Toggle table of contents" aria-pressed="false"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6h11m-11 6h11m-11 6h11M4 6h1v4m-1 0h2m0 8H4c0-1 2-2 2-3s-1-1.5-2-1"/></svg></span></button>
     </div>
   
-  <div class="widget-body"><ol class="toc ui-collection-adapter"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E6%96%87%E4%BB%B6%E5%8A%9F%E8%83%BD%E8%AF%A6%E8%A7%A3"><span class="toc-text">文件功能详解</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#head-h-%E5%85%AC%E5%85%B1%E6%8E%A5%E5%8F%A3%E4%B8%8E%E6%95%B0%E6%8D%AE%E6%A8%A1%E5%9E%8B"><span class="toc-text">head.h (公共接口与数据模型)</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#control-c-%E7%8A%B6%E6%80%81-UI-%E6%B8%B2%E6%9F%93%E5%99%A8"><span class="toc-text">control.c (状态-UI 渲染器)</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#callback-c-%E8%BE%93%E5%85%A5%E5%A4%84%E7%90%86%E4%B8%8E%E4%BA%8B%E4%BB%B6%E5%9B%9E%E8%B0%83"><span class="toc-text">callback.c (输入处理与事件回调)</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E6%A0%B8%E5%BF%83%E6%95%B0%E6%8D%AE%E6%B5%81"><span class="toc-text">核心数据流</span></a></li></ol></div>
+  <div class="widget-body"><ol class="toc ui-collection-adapter"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E6%96%87%E4%BB%B6%E5%8A%9F%E8%83%BD%E8%AF%A6%E8%A7%A3"><span class="toc-text">文件功能详解</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#head-h"><span class="toc-text">head.h</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#control-c"><span class="toc-text">control.c</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#callback-c"><span class="toc-text">callback.c</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E6%A0%B8%E5%BF%83%E6%95%B0%E6%8D%AE%E6%B5%81"><span class="toc-text">核心数据流</span></a></li></ol></div>
   <div class="widget-footer"><a class="top ui-interactive" onclick="util.scrollTop()"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" d="M20.536 3.464C22 4.93 22 7.286 22 12s0 7.071-1.465 8.535C19.072 22 16.714 22 12 22s-7.071 0-8.536-1.465C2 19.072 2 16.714 2 12s0-7.071 1.464-8.536C4.93 2 7.286 2 12 2s7.071 0 8.535 1.464" opacity=".5"/><path fill="currentColor" d="M9.53 12.03a.75.75 0 0 1-1.06-1.06l3-3a.75.75 0 0 1 1.06 0l3 3a.75.75 0 1 1-1.06 1.06L12 9.56z"/><path fill="currentColor" d="M9.53 16.03a.75.75 0 0 1-1.06-1.06l3-3a.75.75 0 0 1 1.06 0l3 3a.75.75 0 1 1-1.06 1.06L12 13.56z"/></svg></span><span>回到顶部</span></a><a class="buttom ui-interactive" onclick="util.scrollComment()"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" d="m13.629 20.472l-.542.916c-.483.816-1.69.816-2.174 0l-.542-.916c-.42-.71-.63-1.066-.968-1.262c-.338-.197-.763-.204-1.613-.219c-1.256-.021-2.043-.098-2.703-.372a5 5 0 0 1-2.706-2.706C2 14.995 2 13.83 2 11.5v-1c0-3.273 0-4.91.737-6.112a5 5 0 0 1 1.65-1.651C5.59 2 7.228 2 10.5 2h3c3.273 0 4.91 0 6.113.737a5 5 0 0 1 1.65 1.65C22 5.59 22 7.228 22 10.5v1c0 2.33 0 3.495-.38 4.413a5 5 0 0 1-2.707 2.706c-.66.274-1.447.35-2.703.372c-.85.015-1.275.022-1.613.219c-.338.196-.548.551-.968 1.262" opacity=".5"/><path fill="currentColor" d="M7.25 9A.75.75 0 0 1 8 8.25h8a.75.75 0 0 1 0 1.5H8A.75.75 0 0 1 7.25 9m0 3.5a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 0 1.5H8a.75.75 0 0 1-.75-.75"/></svg></span><span>参与讨论</span></a></div>
 </widget>
 
@@ -559,7 +563,7 @@
 
 
 
-<script data-stellar-script="core" type="application/json" id="stellar-runtime-config">{"version":1,"root":"/","policy":{"cache":{"enabled":true,"defaultTtl":3600,"ttl":{"giscus":600,"waline":600,"artalk":600,"memos":600,"memos-user":86400,"sites":86400,"friends":86400,"friends_and_posts":86400,"siteinfo":86400},"maxEntries":200},"request":{"retries":2,"timeoutMs":5000,"idleTimeoutMs":3000,"maxCacheEntryBytes":204800},"features":{"codeCopyToastMs":2500},"providers":{"linkPrefetch":"flying_pages","lightbox":"fancybox","diagrams":"mermaid"}},"extensions":[{"id":"pin-slider","module":"/js/runtime/extensions/pin-slider.js","scope":"region","when":{"selector":".pin-slider"},"config":{}},{"id":"page-controls","module":"/js/runtime/extensions/page-controls.js","scope":"region","when":{"always":true},"config":{"highlight":"/js/search/highlight.js","tagtree":"/js/tagtree.js"}},{"id":"partial-navigation","module":"/js/runtime/extensions/partial-navigation.js","scope":"document","when":{"always":true},"config":{}},{"id":"color-scheme-switch","module":"/js/runtime/extensions/color-scheme-switch.js","scope":"document","when":{"always":true},"config":{"messages":{"light":"切换到浅色模式","dark":"切换到深色模式","auto":"切换到跟随系统配色"}}},{"id":"search","module":"/js/runtime/extensions/search.js","scope":"document","when":{"selector":".search-input"},"config":{"provider":"local","options":{"scope":"all","includeContent":true,"cacheTtlSeconds":86400},"assets":{"client":null,"provider":"/js/search/local-search.js","shortcut":"/js/search/shortcut.js"}}},{"id":"hero-parallax","module":"/js/runtime/extensions/hero-parallax.js","scope":"region","when":{"selector":".wiki-hero"},"config":{}},{"id":"hero-effect","module":"/js/runtime/extensions/hero-effect.js","scope":"region","when":{"selector":"canvas[data-hero-effect]"},"config":{}},{"id":"lazy-loading","module":"/js/runtime/extensions/lazy-loading.js","scope":"document","when":{"always":true},"config":{"asset":"/js/lazyload.min.js"}},{"id":"deferred-icons","module":"/js/runtime/extensions/deferred-icons.js","scope":"region","when":{"selector":"svg.icon[data-icon]"},"config":{}},{"id":"dropdown","module":"/js/runtime/extensions/dropdown.js","scope":"region","when":{"selector":"details.dropdown"},"config":{}},{"id":"services","module":"/js/runtime/extensions/services.js","scope":"region","when":{"selector":"#artalk_container, #twikoo_container, #waline_container, .data-service, [class*='ds-'], a[cardlink], a[data-md-link][data-siteinfo-api], .site-card [data-siteinfo-api], .voice\u003eaudio, .video\u003evideo, .chat-file"},"config":{"marked":"https://gcore.jsdelivr.net/npm/marked@13.0/lib/marked.umd.min.js"}},{"id":"comments","module":"/js/runtime/extensions/comments.js","scope":"region","when":{"selector":"#comments"},"config":{"provider":"giscus","options":{"data-repo":"zhangwei43721/zhangwei43721.github.io","data-repo-id":"R_kgDOOC101w","data-category":"Announcements","data-category-id":"DIC_kwDOOC10184Cv2Lm","data-mapping":"pathname","data-strict":0,"data-reactions-enabled":1,"data-emit-metadata":0,"data-input-position":"top","data-theme":"preferred_color_scheme","data-lang":"zh-CN","data-loading":"lazy","crossorigin":"anonymous"},"pageTitle":"(obj/) 代码解析","assets":{"js":"https://giscus.app/client.js"}}},{"id":"settings","module":"/js/runtime/extensions/settings.js","scope":"region","when":{"selector":".settings-page"},"config":{}},{"id":"lightbox","module":"/js/runtime/extensions/lightbox.js","scope":"region","when":{"selector":"[data-fancybox]:not(.error), .with-fancybox, .ds-memos, .md-text img:not(.md-link-icon img):not([class*=\"emo\"]):not([alt=\"icon\"]):not([alt=\"cover\"]), .timenode p\u003eimg"},"config":{"enabled":true,"selector":".md-text img:not(.md-link-icon img):not([class*=\"emo\"]):not([alt=\"icon\"]):not([alt=\"cover\"]), .timenode p\u003eimg","assets":{"localCss":"/css/plugins/fancybox.css","js":"https://cdn.jsdmirror.com/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js","css":"https://cdn.jsdmirror.com/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css"}}},{"id":"reveal","module":"/js/runtime/extensions/reveal.js","scope":"region","when":{"selector":".slide-up"},"config":{"enabled":true,"duration":300,"interval":100,"distance":8,"blur":4}},{"id":"diagrams","module":"/js/runtime/extensions/diagrams.js","scope":"region","when":{"selector":".mermaid"},"config":{"theme":"neutral","provider":"mermaid","assets":{"js":"https://gcore.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"},"colorScheme":"auto"}},{"id":"code-copy","module":"/js/runtime/extensions/code-copy.js","scope":"region","when":{"selector":".code"},"config":{"assets":{"js":"/js/plugins/copycode.js"},"messages":{"label":"复制","copied":"复制成功","denied":"未获得剪贴板权限","unsupported":"当前浏览器不支持剪贴板或页面不是 HTTPS"}}},{"id":"adaptive-text","module":"/js/runtime/extensions/adaptive-text.js","scope":"region","when":{"selector":"[data-text-adaptive]"},"config":{"assets":{"colorJs":"/js/color.js","js":"/js/plugins/adaptive-text.js"}}},{"id":"card-hover","module":"/js/runtime/extensions/card-hover.js","scope":"region","when":{"selector":".card-hover"},"config":{"spotlight":true,"tilt":true,"assets":{"js":"/js/plugins/card-hover.js"}}},{"id":"swiper","module":"/js/runtime/extensions/swiper.js","scope":"region","when":{"selector":"#swiper-api"},"config":{"assets":{"localCss":"/css/plugins/swiper.css","js":"https://gcore.jsdelivr.net/npm/swiper@10.3/swiper-bundle.min.js","css":"https://gcore.jsdelivr.net/npm/swiper@10.3/swiper-bundle.min.css"}}}]}</script>
+<script data-stellar-script="core" type="application/json" id="stellar-runtime-config">{"version":1,"root":"/","policy":{"cache":{"enabled":true,"defaultTtl":3600,"ttl":{"giscus":600,"waline":600,"artalk":600,"memos":600,"memos-user":86400,"sites":86400,"friends":86400,"friends_and_posts":86400,"siteinfo":86400},"maxEntries":200},"request":{"retries":2,"timeoutMs":5000,"idleTimeoutMs":3000,"maxCacheEntryBytes":204800},"features":{"codeCopyToastMs":2500},"providers":{"linkPrefetch":"flying_pages","lightbox":"fancybox","diagrams":"mermaid"}},"extensions":[{"id":"pin-slider","module":"/js/runtime/extensions/pin-slider.js","scope":"region","when":{"selector":".pin-slider"},"config":{}},{"id":"page-controls","module":"/js/runtime/extensions/page-controls.js","scope":"region","when":{"always":true},"config":{"highlight":"/js/search/highlight.js","tagtree":"/js/tagtree.js"}},{"id":"partial-navigation","module":"/js/runtime/extensions/partial-navigation.js","scope":"document","when":{"always":true},"config":{}},{"id":"color-scheme-switch","module":"/js/runtime/extensions/color-scheme-switch.js","scope":"document","when":{"always":true},"config":{"messages":{"light":"切换到浅色模式","dark":"切换到深色模式","auto":"切换到跟随系统配色"}}},{"id":"search","module":"/js/runtime/extensions/search.js","scope":"document","when":{"selector":".search-input"},"config":{"provider":"local","options":{"scope":"all","includeContent":true,"cacheTtlSeconds":86400},"assets":{"client":null,"provider":"/js/search/local-search.js","shortcut":"/js/search/shortcut.js"}}},{"id":"hero-parallax","module":"/js/runtime/extensions/hero-parallax.js","scope":"region","when":{"selector":".wiki-hero"},"config":{}},{"id":"hero-effect","module":"/js/runtime/extensions/hero-effect.js","scope":"region","when":{"selector":"canvas[data-hero-effect]"},"config":{}},{"id":"lazy-loading","module":"/js/runtime/extensions/lazy-loading.js","scope":"document","when":{"always":true},"config":{"asset":"/js/lazyload.min.js"}},{"id":"deferred-icons","module":"/js/runtime/extensions/deferred-icons.js","scope":"region","when":{"selector":"svg.icon[data-icon]"},"config":{}},{"id":"dropdown","module":"/js/runtime/extensions/dropdown.js","scope":"region","when":{"selector":"details.dropdown"},"config":{}},{"id":"services","module":"/js/runtime/extensions/services.js","scope":"region","when":{"selector":"#artalk_container, #twikoo_container, #waline_container, .data-service, [class*='ds-'], a[cardlink], a[data-md-link][data-siteinfo-api], .site-card [data-siteinfo-api], .voice\u003eaudio, .video\u003evideo, .chat-file"},"config":{"marked":"https://gcore.jsdelivr.net/npm/marked@13.0/lib/marked.umd.min.js"}},{"id":"comments","module":"/js/runtime/extensions/comments.js","scope":"region","when":{"selector":"#comments"},"config":{"provider":"giscus","options":{"data-repo":"zhangwei43721/zhangwei43721.github.io","data-repo-id":"R_kgDOOC101w","data-category":"Announcements","data-category-id":"DIC_kwDOOC10184Cv2Lm","data-mapping":"pathname","data-strict":0,"data-reactions-enabled":1,"data-emit-metadata":0,"data-input-position":"top","data-theme":"preferred_color_scheme","data-lang":"zh-CN","data-loading":"lazy","crossorigin":"anonymous"},"pageTitle":"obj 核心逻辑代码解析","assets":{"js":"https://giscus.app/client.js"}}},{"id":"settings","module":"/js/runtime/extensions/settings.js","scope":"region","when":{"selector":".settings-page"},"config":{}},{"id":"lightbox","module":"/js/runtime/extensions/lightbox.js","scope":"region","when":{"selector":"[data-fancybox]:not(.error), .with-fancybox, .ds-memos, .md-text img:not(.md-link-icon img):not([class*=\"emo\"]):not([alt=\"icon\"]):not([alt=\"cover\"]), .timenode p\u003eimg"},"config":{"enabled":true,"selector":".md-text img:not(.md-link-icon img):not([class*=\"emo\"]):not([alt=\"icon\"]):not([alt=\"cover\"]), .timenode p\u003eimg","assets":{"localCss":"/css/plugins/fancybox.css","js":"https://cdn.jsdmirror.com/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js","css":"https://cdn.jsdmirror.com/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css"}}},{"id":"reveal","module":"/js/runtime/extensions/reveal.js","scope":"region","when":{"selector":".slide-up"},"config":{"enabled":true,"duration":300,"interval":100,"distance":8,"blur":4}},{"id":"diagrams","module":"/js/runtime/extensions/diagrams.js","scope":"region","when":{"selector":".mermaid"},"config":{"theme":"neutral","provider":"mermaid","assets":{"js":"https://gcore.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"},"colorScheme":"auto"}},{"id":"code-copy","module":"/js/runtime/extensions/code-copy.js","scope":"region","when":{"selector":".code"},"config":{"assets":{"js":"/js/plugins/copycode.js"},"messages":{"label":"复制","copied":"复制成功","denied":"未获得剪贴板权限","unsupported":"当前浏览器不支持剪贴板或页面不是 HTTPS"}}},{"id":"adaptive-text","module":"/js/runtime/extensions/adaptive-text.js","scope":"region","when":{"selector":"[data-text-adaptive]"},"config":{"assets":{"colorJs":"/js/color.js","js":"/js/plugins/adaptive-text.js"}}},{"id":"card-hover","module":"/js/runtime/extensions/card-hover.js","scope":"region","when":{"selector":".card-hover"},"config":{"spotlight":true,"tilt":true,"assets":{"js":"/js/plugins/card-hover.js"}}},{"id":"swiper","module":"/js/runtime/extensions/swiper.js","scope":"region","when":{"selector":"#swiper-api"},"config":{"assets":{"localCss":"/css/plugins/swiper.css","js":"https://gcore.jsdelivr.net/npm/swiper@10.3/swiper-bundle.min.js","css":"https://gcore.jsdelivr.net/npm/swiper@10.3/swiper-bundle.min.css"}}}]}</script>
 <script data-stellar-script="core" type="module" src="/js/runtime/index.js?v=2.0.0&runtime=1"></script>
 
 

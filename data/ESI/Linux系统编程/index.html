@@ -334,22 +334,6 @@
   
   
 </a>
-</div><div class="tag-subtree is-leaf is-expanded" data-tag="整理方法">
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight tag-tree__link" href="&#x2F;note&#x2F;ESI&#x2F;tags&#x2F;%E6%95%B4%E7%90%86%E6%96%B9%E6%B3%95&#x2F;" title="整理方法">
-  
-  
-  <span class="ui-collection__initial" aria-hidden="true">整</span>
-  
-    <span class="ui-collection__content">
-      
-      <span class="ui-collection__title">整理方法</span>
-      
-      
-    </span>
-  
-  
-  
-</a>
 </div><div class="tag-subtree is-leaf is-expanded" data-tag="文件io">
 <a class="ui-collection__item ui-interactive card-hover card-hover--spotlight tag-tree__link" href="&#x2F;note&#x2F;ESI&#x2F;tags&#x2F;%E6%96%87%E4%BB%B6io&#x2F;" title="文件IO">
   
@@ -417,14 +401,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;Linux%20%E5%9F%BA%E7%A1%80&#x2F;" title="Linux基础面试题整理">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;Linux%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B&#x2F;" title="Linux系统编程面试题整理">
   
   
   <span class="ui-collection__initial" aria-hidden="true">L</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">Linux基础面试题整理</span>
+      <span class="ui-collection__title">Linux系统编程面试题整理</span>
       
       
     </span>
@@ -453,14 +437,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;Linux%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B&#x2F;" title="Linux系统编程面试题整理">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;Linux%20%E5%9F%BA%E7%A1%80&#x2F;" title="Linux基础面试题整理">
   
   
   <span class="ui-collection__initial" aria-hidden="true">L</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">Linux系统编程面试题整理</span>
+      <span class="ui-collection__title">Linux基础面试题整理</span>
       
       
     </span>
@@ -507,14 +491,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;%E6%95%B4%E7%90%86%E9%9D%A2%E8%AF%95%E9%A2%98%E7%AC%94%E8%AE%B0%E6%8F%90%E7%A4%BA%E8%AF%8D&#x2F;" title="整理面试题用的提示词">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;%E6%A8%A1%E7%94%B5%E6%95%B0%E7%94%B5%E4%B8%8E%E7%A1%AC%E4%BB%B6&#x2F;" title="模电数电与硬件面试题整理">
   
   
-  <span class="ui-collection__initial" aria-hidden="true">整</span>
+  <span class="ui-collection__initial" aria-hidden="true">模</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">整理面试题用的提示词</span>
+      <span class="ui-collection__title">模电数电与硬件面试题整理</span>
       
       
     </span>
@@ -533,24 +517,6 @@
     <span class="ui-collection__content">
       
       <span class="ui-collection__title">文件IO面试题整理</span>
-      
-      
-    </span>
-  
-  
-  
-</a>
-
-  
-    
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;%E6%A8%A1%E7%94%B5%E6%95%B0%E7%94%B5%E4%B8%8E%E7%A1%AC%E4%BB%B6&#x2F;" title="模电数电与硬件面试题整理">
-  
-  
-  <span class="ui-collection__initial" aria-hidden="true">模</span>
-  
-    <span class="ui-collection__content">
-      
-      <span class="ui-collection__title">模电数电与硬件面试题整理</span>
       
       
     </span>
@@ -680,7 +646,7 @@
 <tr>
 <td align="left"><strong>fork() 与 vfork() 的区别</strong></td>
 <td align="left">重点</td>
-<td align="left"><strong>fork()</strong>：创建子进程，子进程<strong>复制</strong>父进程的地址空间 (写时复制)。<br><strong>vfork()</strong>：创建子进程，子进程与父进程<strong>共享</strong>地址空间。子进程必须先调用 <code>exec</code> 或 <code>exit</code>，否则父进程无法运行。效率高但危险。</td>
+<td align="left"><strong>fork()</strong>：创建子进程，子进程<strong>复制</strong>父进程的地址空间 (写时复制)。<br><strong>vfork()</strong>：创建子进程，子进程与父进程<strong>共享</strong>地址空间。子进程必须先调用 <code>exec</code> 或 <code>_exit()</code>（注意不能调标准库 <code>exit()</code>，否则会刷新并破坏父进程共享的 stdio 缓冲区）。效率高但危险。</td>
 </tr>
 <tr>
 <td align="left"><strong>system 和 exec 函数族</strong></td>
@@ -726,7 +692,7 @@
 <tr>
 <td align="left"><strong>管道通信机制 (Pipe vs FIFO)</strong></td>
 <td align="left"><strong>必问</strong></td>
-<td align="left"><strong>本质</strong>：内核中的缓冲区。<br><strong>无名管道</strong> (<code>pipe</code>)：无文件名，通过文件描述符操作。读端 <code>fd[0]</code>，写端 <code>fd[1]</code>。读空管道阻塞，写满管道阻塞。<br><strong>有名管道</strong> (<code>mkfifo</code>)：有文件名，可用于<u>任意进程</u>。若文件已存在会报错 <code>File exists</code>，需先判断再打开。</td>
+<td align="left"><strong>本质</strong>：内核中的缓冲区。<br><strong>无名管道</strong> (<code>pipe</code>)：无文件名，通过文件描述符操作。读端 <code>fd[0]</code>，写端 <code>fd[1]</code>。读空管道阻塞，写满管道阻塞。<br><strong>有名管道</strong> (<code>mkfifo</code>)：有文件名，可用于任意进程。若文件已存在会报错 <code>File exists</code>，需先判断再打开。</td>
 </tr>
 <tr>
 <td align="left"><strong>信号机制</strong></td>
@@ -854,7 +820,16 @@
 <td align="left">实战</td>
 <td align="left">● <strong>互斥锁</strong>：简单保护独占资源。<br>● <strong>信号量</strong>：生产者-消费者模型，控制资源数量。<br>● <strong>条件变量</strong>：等待某个事件发生 (如队列非空)。</td>
 </tr>
+</tbody></table></div>
+<h3 id="附加板块：嵌入式常见延伸"><a href="#附加板块：嵌入式常见延伸" class="headerlink" title="附加板块：嵌入式常见延伸"></a>附加板块：嵌入式常见延伸</h3><div class="md-table-scroll"><table>
+<thead>
 <tr>
+<th align="left">问题</th>
+<th align="left">级别</th>
+<th align="left">详细解答</th>
+</tr>
+</thead>
+<tbody><tr>
 <td align="left"><strong>内核链表 (kernel list)</strong></td>
 <td align="left"></td>
 <td align="left"><strong>定义</strong>：Linux 内核专用双向循环链表。<br><strong>特点</strong>：<br>1. 指针封装在 <code>struct list_head</code> 中。<br>2. <strong>数据与链表分离</strong>：链表节点嵌入在用户数据结构中，通过 <code>container_of</code> 宏反推数据地址。<br>3. 提供丰富宏操作：<code>list_add</code>, <code>list_del</code>, <code>list_for_each_entry</code>。</td>
@@ -927,7 +902,7 @@
       <button type="button" class="cap-action ui-interactive card-hover card-hover--spotlight" data-shell-action="toggle-toc" aria-label="Toggle table of contents" aria-pressed="false"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6h11m-11 6h11m-11 6h11M4 6h1v4m-1 0h2m0 8H4c0-1 2-2 2-3s-1-1.5-2-1"/></svg></span></button>
     </div>
   
-  <div class="widget-body"><ol class="toc ui-collection-adapter"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%B8%80%E6%9D%BF%E5%9D%97%EF%BC%9A%E8%BF%9B%E7%A8%8B%E7%AE%A1%E7%90%86"><span class="toc-text">第一板块：进程管理</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%BA%8C%E6%9D%BF%E5%9D%97%EF%BC%9A%E8%BF%9B%E7%A8%8B%E9%97%B4%E9%80%9A%E4%BF%A1"><span class="toc-text">第二板块：进程间通信</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%B8%89%E6%9D%BF%E5%9D%97%EF%BC%9A%E5%A4%9A%E7%BA%BF%E7%A8%8B%E7%BC%96%E7%A8%8B"><span class="toc-text">第三板块：多线程编程</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E5%9B%9B%E6%9D%BF%E5%9D%97%EF%BC%9A%E5%90%8C%E6%AD%A5%E4%B8%8E%E4%BA%92%E6%96%A5"><span class="toc-text">第四板块：同步与互斥</span></a></li></ol></div>
+  <div class="widget-body"><ol class="toc ui-collection-adapter"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%B8%80%E6%9D%BF%E5%9D%97%EF%BC%9A%E8%BF%9B%E7%A8%8B%E7%AE%A1%E7%90%86"><span class="toc-text">第一板块：进程管理</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%BA%8C%E6%9D%BF%E5%9D%97%EF%BC%9A%E8%BF%9B%E7%A8%8B%E9%97%B4%E9%80%9A%E4%BF%A1"><span class="toc-text">第二板块：进程间通信</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%B8%89%E6%9D%BF%E5%9D%97%EF%BC%9A%E5%A4%9A%E7%BA%BF%E7%A8%8B%E7%BC%96%E7%A8%8B"><span class="toc-text">第三板块：多线程编程</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E5%9B%9B%E6%9D%BF%E5%9D%97%EF%BC%9A%E5%90%8C%E6%AD%A5%E4%B8%8E%E4%BA%92%E6%96%A5"><span class="toc-text">第四板块：同步与互斥</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E9%99%84%E5%8A%A0%E6%9D%BF%E5%9D%97%EF%BC%9A%E5%B5%8C%E5%85%A5%E5%BC%8F%E5%B8%B8%E8%A7%81%E5%BB%B6%E4%BC%B8"><span class="toc-text">附加板块：嵌入式常见延伸</span></a></li></ol></div>
   <div class="widget-footer"><a class="top ui-interactive" onclick="util.scrollTop()"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" d="M20.536 3.464C22 4.93 22 7.286 22 12s0 7.071-1.465 8.535C19.072 22 16.714 22 12 22s-7.071 0-8.536-1.465C2 19.072 2 16.714 2 12s0-7.071 1.464-8.536C4.93 2 7.286 2 12 2s7.071 0 8.535 1.464" opacity=".5"/><path fill="currentColor" d="M9.53 12.03a.75.75 0 0 1-1.06-1.06l3-3a.75.75 0 0 1 1.06 0l3 3a.75.75 0 1 1-1.06 1.06L12 9.56z"/><path fill="currentColor" d="M9.53 16.03a.75.75 0 0 1-1.06-1.06l3-3a.75.75 0 0 1 1.06 0l3 3a.75.75 0 1 1-1.06 1.06L12 13.56z"/></svg></span><span>回到顶部</span></a><a class="buttom ui-interactive" onclick="util.scrollComment()"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" d="m13.629 20.472l-.542.916c-.483.816-1.69.816-2.174 0l-.542-.916c-.42-.71-.63-1.066-.968-1.262c-.338-.197-.763-.204-1.613-.219c-1.256-.021-2.043-.098-2.703-.372a5 5 0 0 1-2.706-2.706C2 14.995 2 13.83 2 11.5v-1c0-3.273 0-4.91.737-6.112a5 5 0 0 1 1.65-1.651C5.59 2 7.228 2 10.5 2h3c3.273 0 4.91 0 6.113.737a5 5 0 0 1 1.65 1.65C22 5.59 22 7.228 22 10.5v1c0 2.33 0 3.495-.38 4.413a5 5 0 0 1-2.707 2.706c-.66.274-1.447.35-2.703.372c-.85.015-1.275.022-1.613.219c-.338.196-.548.551-.968 1.262" opacity=".5"/><path fill="currentColor" d="M7.25 9A.75.75 0 0 1 8 8.25h8a.75.75 0 0 1 0 1.5H8A.75.75 0 0 1 7.25 9m0 3.5a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 0 1.5H8a.75.75 0 0 1-.75-.75"/></svg></span><span>参与讨论</span></a></div>
 </widget>
 

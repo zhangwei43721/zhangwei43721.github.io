@@ -334,22 +334,6 @@
   
   
 </a>
-</div><div class="tag-subtree is-leaf is-expanded" data-tag="整理方法">
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight tag-tree__link" href="&#x2F;note&#x2F;ESI&#x2F;tags&#x2F;%E6%95%B4%E7%90%86%E6%96%B9%E6%B3%95&#x2F;" title="整理方法">
-  
-  
-  <span class="ui-collection__initial" aria-hidden="true">整</span>
-  
-    <span class="ui-collection__content">
-      
-      <span class="ui-collection__title">整理方法</span>
-      
-      
-    </span>
-  
-  
-  
-</a>
 </div><div class="tag-subtree is-leaf is-expanded" data-tag="文件io">
 <a class="ui-collection__item ui-interactive card-hover card-hover--spotlight tag-tree__link" href="&#x2F;note&#x2F;ESI&#x2F;tags&#x2F;%E6%96%87%E4%BB%B6io&#x2F;" title="文件IO">
   
@@ -417,14 +401,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;Linux%20%E5%9F%BA%E7%A1%80&#x2F;" title="Linux基础面试题整理">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;Linux%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B&#x2F;" title="Linux系统编程面试题整理">
   
   
   <span class="ui-collection__initial" aria-hidden="true">L</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">Linux基础面试题整理</span>
+      <span class="ui-collection__title">Linux系统编程面试题整理</span>
       
       
     </span>
@@ -453,14 +437,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;Linux%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B&#x2F;" title="Linux系统编程面试题整理">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;Linux%20%E5%9F%BA%E7%A1%80&#x2F;" title="Linux基础面试题整理">
   
   
   <span class="ui-collection__initial" aria-hidden="true">L</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">Linux系统编程面试题整理</span>
+      <span class="ui-collection__title">Linux基础面试题整理</span>
       
       
     </span>
@@ -507,14 +491,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;%E6%95%B4%E7%90%86%E9%9D%A2%E8%AF%95%E9%A2%98%E7%AC%94%E8%AE%B0%E6%8F%90%E7%A4%BA%E8%AF%8D&#x2F;" title="整理面试题用的提示词">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;%E6%A8%A1%E7%94%B5%E6%95%B0%E7%94%B5%E4%B8%8E%E7%A1%AC%E4%BB%B6&#x2F;" title="模电数电与硬件面试题整理">
   
   
-  <span class="ui-collection__initial" aria-hidden="true">整</span>
+  <span class="ui-collection__initial" aria-hidden="true">模</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">整理面试题用的提示词</span>
+      <span class="ui-collection__title">模电数电与硬件面试题整理</span>
       
       
     </span>
@@ -533,24 +517,6 @@
     <span class="ui-collection__content">
       
       <span class="ui-collection__title">文件IO面试题整理</span>
-      
-      
-    </span>
-  
-  
-  
-</a>
-
-  
-    
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;%E6%A8%A1%E7%94%B5%E6%95%B0%E7%94%B5%E4%B8%8E%E7%A1%AC%E4%BB%B6&#x2F;" title="模电数电与硬件面试题整理">
-  
-  
-  <span class="ui-collection__initial" aria-hidden="true">模</span>
-  
-    <span class="ui-collection__content">
-      
-      <span class="ui-collection__title">模电数电与硬件面试题整理</span>
       
       
     </span>
@@ -679,7 +645,7 @@
 <tr>
 <td align="left"><strong>访问 <code>www.baidu.com</code>，在以太网中的第一个数据包</strong></td>
 <td align="left">了解</td>
-<td align="left"><strong>ARP请求包</strong>。<br>请求发生在数据链路层和网络层之间<br>电脑要把数据发出去，需要先知道网关（路由器）的 MAC 地址才能封装以太网帧，因此先广播发送 ARP 请求查询网关对应的 MAC 地址。</td>
+<td align="left">仅当本地 ARP 缓存还没有默认网关（或本地 DNS）的 MAC 地址时，第一个包才是 <strong>ARP 请求包</strong>；如果缓存里已经有了，直接发出 DNS 查询包。</td>
 </tr>
 </tbody></table></div>
 <hr>
@@ -738,7 +704,7 @@
 <td align="left">1. <strong>第一次</strong>：主动方发 <code>FIN</code>，进入 <code>FIN_WAIT_1</code>。<br>A说完了，A不会给B发任何新数据了<br><br>2. <strong>第二次</strong>：被动方回 <code>ACK</code>，进入 <code>CLOSE_WAIT</code>；主动方进 <code>FIN_WAIT_2</code>。<br>B说：ok，我知道A说完了，但我还没说完<br>（此时半关闭）<br><br>3. <strong>第三次</strong>：被动方发 <code>FIN</code>，进入 <code>LAST_ACK</code>。<br>B说：好了，现在我也说完了<br><br>4. <strong>第四次</strong>：主动方回 <code>ACK</code>，进入 <code>TIME_WAIT</code>；被动方关闭。<br>A说：好的，可以完全结束了</td>
 </tr>
 <tr>
-<td align="left"><strong>TCP结束时为什么要四次握手</strong></td>
+<td align="left"><strong>TCP结束时为什么要四次挥手</strong></td>
 <td align="left"><strong>重点</strong></td>
 <td align="left">TCP 是全双工的。主动方发 <code>FIN</code> 只是说“我不发数据了，但我还能收”。被动方收到后回 <code>ACK</code>，但可能还有数据没发完，等发完了再发自己的 <code>FIN</code>。所以中间的 <code>ACK</code> 和 <code>FIN</code> 分两次发，共四次。</td>
 </tr>
@@ -788,9 +754,9 @@
 <td align="left">被动方收不到 ACK 会重传 <code>FIN</code>。主动方在 <code>TIME_WAIT</code> 状态下收到重传的 <code>FIN</code>，会再次发送 <code>ACK</code> 并重置 2MSL 计时器。</td>
 </tr>
 <tr>
-<td align="left"><strong>TCP连接发生错误的异常处理(1004/1006)</strong></td>
+<td align="left"><strong>WebSocket 关闭码 1004 / 1006</strong></td>
 <td align="left">了解</td>
-<td align="left"><strong>1004</strong>：连接被重置或异常关闭。<br><strong>1006</strong>：WebSocket 非正常关闭。<br>处理：捕获错误，释放资源，尝试重连。</td>
+<td align="left">注意：1004 和 1006 是 <strong>WebSocket 关闭状态码（RFC 6455）</strong>，不是 TCP 协议错误码。<br><strong>1004</strong>：标准保留码（不应由端点直接发送）。<br><strong>1006</strong>：连接在未收到关闭帧时异常断开。<br>处理：捕获异常、释放资源并按退避策略重连。</td>
 </tr>
 </tbody></table></div>
 <hr>
@@ -830,7 +796,7 @@
 </tr>
 </tbody></table></div>
 <hr>
-<h3 id="第四板块：应用层协议-HTTP-MQTT-Modbus"><a href="#第四板块：应用层协议-HTTP-MQTT-Modbus" class="headerlink" title="第四板块：应用层协议 (HTTP/MQTT/Modbus)"></a>第四板块：应用层协议 (HTTP/MQTT/Modbus)</h3><p><em>应用层协议考察实际开发中的数据交互格式。</em></p>
+<h3 id="第四板块：应用层协议"><a href="#第四板块：应用层协议" class="headerlink" title="第四板块：应用层协议"></a>第四板块：应用层协议</h3><p><em>应用层协议考察实际开发中的数据交互格式。</em></p>
 <div class="md-table-scroll"><table>
 <thead>
 <tr>
@@ -983,7 +949,7 @@
       <button type="button" class="cap-action ui-interactive card-hover card-hover--spotlight" data-shell-action="toggle-toc" aria-label="Toggle table of contents" aria-pressed="false"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6h11m-11 6h11m-11 6h11M4 6h1v4m-1 0h2m0 8H4c0-1 2-2 2-3s-1-1.5-2-1"/></svg></span></button>
     </div>
   
-  <div class="widget-body"><ol class="toc ui-collection-adapter"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%B8%80%E6%9D%BF%E5%9D%97%EF%BC%9A%E7%BD%91%E7%BB%9C%E6%A8%A1%E5%9E%8B%E4%B8%8E%E5%9F%BA%E7%A1%80%E5%8D%8F%E8%AE%AE"><span class="toc-text">第一板块：网络模型与基础协议</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%BA%8C%E6%9D%BF%E5%9D%97%EF%BC%9ATCP-%E5%8D%8F%E8%AE%AE%E8%AF%A6%E8%A7%A3"><span class="toc-text">第二板块：TCP 协议详解</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%B8%89%E6%9D%BF%E5%9D%97%EF%BC%9AUDP-%E5%8D%8F%E8%AE%AE%E4%B8%8E%E5%AF%B9%E6%AF%94"><span class="toc-text">第三板块：UDP 协议与对比</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E5%9B%9B%E6%9D%BF%E5%9D%97%EF%BC%9A%E5%BA%94%E7%94%A8%E5%B1%82%E5%8D%8F%E8%AE%AE-HTTP-MQTT-Modbus"><span class="toc-text">第四板块：应用层协议 (HTTP&#x2F;MQTT&#x2F;Modbus)</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%BA%94%E6%9D%BF%E5%9D%97%EF%BC%9ASocket-%E7%BC%96%E7%A8%8B%E4%B8%8E-IO-%E6%A8%A1%E5%9E%8B"><span class="toc-text">第五板块：Socket 编程与 IO 模型</span></a></li></ol></div>
+  <div class="widget-body"><ol class="toc ui-collection-adapter"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%B8%80%E6%9D%BF%E5%9D%97%EF%BC%9A%E7%BD%91%E7%BB%9C%E6%A8%A1%E5%9E%8B%E4%B8%8E%E5%9F%BA%E7%A1%80%E5%8D%8F%E8%AE%AE"><span class="toc-text">第一板块：网络模型与基础协议</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%BA%8C%E6%9D%BF%E5%9D%97%EF%BC%9ATCP-%E5%8D%8F%E8%AE%AE%E8%AF%A6%E8%A7%A3"><span class="toc-text">第二板块：TCP 协议详解</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%B8%89%E6%9D%BF%E5%9D%97%EF%BC%9AUDP-%E5%8D%8F%E8%AE%AE%E4%B8%8E%E5%AF%B9%E6%AF%94"><span class="toc-text">第三板块：UDP 协议与对比</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E5%9B%9B%E6%9D%BF%E5%9D%97%EF%BC%9A%E5%BA%94%E7%94%A8%E5%B1%82%E5%8D%8F%E8%AE%AE"><span class="toc-text">第四板块：应用层协议</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%BA%94%E6%9D%BF%E5%9D%97%EF%BC%9ASocket-%E7%BC%96%E7%A8%8B%E4%B8%8E-IO-%E6%A8%A1%E5%9E%8B"><span class="toc-text">第五板块：Socket 编程与 IO 模型</span></a></li></ol></div>
   <div class="widget-footer"><a class="top ui-interactive" onclick="util.scrollTop()"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" d="M20.536 3.464C22 4.93 22 7.286 22 12s0 7.071-1.465 8.535C19.072 22 16.714 22 12 22s-7.071 0-8.536-1.465C2 19.072 2 16.714 2 12s0-7.071 1.464-8.536C4.93 2 7.286 2 12 2s7.071 0 8.535 1.464" opacity=".5"/><path fill="currentColor" d="M9.53 12.03a.75.75 0 0 1-1.06-1.06l3-3a.75.75 0 0 1 1.06 0l3 3a.75.75 0 1 1-1.06 1.06L12 9.56z"/><path fill="currentColor" d="M9.53 16.03a.75.75 0 0 1-1.06-1.06l3-3a.75.75 0 0 1 1.06 0l3 3a.75.75 0 1 1-1.06 1.06L12 13.56z"/></svg></span><span>回到顶部</span></a><a class="buttom ui-interactive" onclick="util.scrollComment()"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" d="m13.629 20.472l-.542.916c-.483.816-1.69.816-2.174 0l-.542-.916c-.42-.71-.63-1.066-.968-1.262c-.338-.197-.763-.204-1.613-.219c-1.256-.021-2.043-.098-2.703-.372a5 5 0 0 1-2.706-2.706C2 14.995 2 13.83 2 11.5v-1c0-3.273 0-4.91.737-6.112a5 5 0 0 1 1.65-1.651C5.59 2 7.228 2 10.5 2h3c3.273 0 4.91 0 6.113.737a5 5 0 0 1 1.65 1.65C22 5.59 22 7.228 22 10.5v1c0 2.33 0 3.495-.38 4.413a5 5 0 0 1-2.707 2.706c-.66.274-1.447.35-2.703.372c-.85.015-1.275.022-1.613.219c-.338.196-.548.551-.968 1.262" opacity=".5"/><path fill="currentColor" d="M7.25 9A.75.75 0 0 1 8 8.25h8a.75.75 0 0 1 0 1.5H8A.75.75 0 0 1 7.25 9m0 3.5a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 0 1.5H8a.75.75 0 0 1-.75-.75"/></svg></span><span>参与讨论</span></a></div>
 </widget>
 
