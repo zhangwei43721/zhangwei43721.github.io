@@ -623,7 +623,7 @@
 <li><strong>快速筛选</strong>：按 <kbd>Alt</kbd> + <kbd>下箭头</kbd> 调出筛选菜单。</li>
 </ul>
 <hr>
-<h2 id="第三部分：Excel-常用函数"><a href="#第三部分：Excel-常用函数" class="headerlink" title="第三部分：Excel 常用函数"></a>第三部分：Excel 常用函数</h2><div class="tag-plugin tabs" id="tab_66"><div class="nav-tabs"><div class="tab active"><a href="#tab_66-1">数学与统计</a></div><div class="tab"><a href="#tab_66-2">逻辑</a></div><div class="tab"><a href="#tab_66-3">文本处理</a></div><div class="tab"><a href="#tab_66-4">日期与时间</a></div><div class="tab"><a href="#tab_66-5">查找与引用</a></div><div class="tab"><a href="#tab_66-6">其他常用</a></div></div><div class="tab-content"><div class="tab-pane active" id="tab_66-1"><p><strong>1. 求和与计数</strong></p>
+<h2 id="第三部分：Excel-常用函数"><a href="#第三部分：Excel-常用函数" class="headerlink" title="第三部分：Excel 常用函数"></a>第三部分：Excel 常用函数</h2><div class="tag-plugin tabs" id="tab_73"><div class="nav-tabs"><div class="tab active"><a href="#tab_73-1">数学与统计</a></div><div class="tab"><a href="#tab_73-2">逻辑</a></div><div class="tab"><a href="#tab_73-3">文本处理</a></div><div class="tab"><a href="#tab_73-4">日期与时间</a></div><div class="tab"><a href="#tab_73-5">查找与引用</a></div><div class="tab"><a href="#tab_73-6">其他常用</a></div></div><div class="tab-content"><div class="tab-pane active" id="tab_73-1"><p><strong>1. 求和与计数</strong></p>
 <ul>
 <li><code>SUM</code>：求和，例如 <code>=SUM(A1:A10)</code></li>
 <li><code>COUNT</code>：统计包含数字的单元格数量（包含文本的非空单元格请用 <code>COUNTA</code>），例如 <code>=COUNT(A1:A10)</code></li>
@@ -649,7 +649,7 @@
 <ul>
 <li><code>RAND</code> ：生成 0 到 1 之间的随机数，例如 <code>=RAND()</code></li>
 <li><code>RANDBETWEEN</code> ：生成指定范围内的随机整数，例如 <code>=RANDBETWEEN(1, 100)</code></li>
-</ul></div><div class="tab-pane" id="tab_66-2"><p><strong>1. 条件判断</strong></p>
+</ul></div><div class="tab-pane" id="tab_73-2"><p><strong>1. 条件判断</strong></p>
 <ul>
 <li><code>IF</code> ：条件判断，例如 <code>=IF(A1&gt;10, "大于10", "小于等于10")</code></li>
 <li><code>IFERROR</code> ：错误处理，例如 <code>=IFERROR(A1/B1, "错误")</code></li>
@@ -659,7 +659,7 @@
 <li><code>AND</code> ：多个条件同时满足，例如 <code>=AND(A1&gt;10, B1&lt;20)</code></li>
 <li><code>OR</code> ：满足任意条件即可，例如 <code>=OR(A1&gt;10, B1&lt;20)</code></li>
 <li><code>NOT</code> ：取反，例如 <code>=NOT(A1&gt;10)</code></li>
-</ul></div><div class="tab-pane" id="tab_66-3"><p><strong>1. 拼接与拆分</strong></p>
+</ul></div><div class="tab-pane" id="tab_73-3"><p><strong>1. 拼接与拆分</strong></p>
 <ul>
 <li><code>CONCAT</code> ：拼接多个文本，例如 <code>=CONCAT(A1, B1)</code></li>
 <li><code>TEXTJOIN</code> ：用分隔符拼接多个文本，例如 <code>=TEXTJOIN(",", TRUE, A1:A5)</code></li>
@@ -679,7 +679,7 @@
 <li><code>TRIM</code> ：删除多余空格，例如 <code>=TRIM(A1)</code></li>
 <li><code>LEN</code> ：计算字符长度，例如 <code>=LEN(A1)</code></li>
 <li><code>TEXT</code> ：按格式显示文本，例如 <code>=TEXT(A1, "yyyy-mm-dd")</code></li>
-</ul></div><div class="tab-pane" id="tab_66-4"><p><strong>1. 日期与时间提取</strong></p>
+</ul></div><div class="tab-pane" id="tab_73-4"><p><strong>1. 日期与时间提取</strong></p>
 <ul>
 <li><code>TODAY</code> ：获取今天的日期，例如 <code>=TODAY()</code></li>
 <li><code>NOW</code> ：获取当前日期和时间，例如 <code>=NOW()</code></li>
@@ -692,7 +692,7 @@
 <li><code>DATEDIF</code> ：计算两个日期的差值，例如 <code>=DATEDIF(A1, B1, "d")</code></li>
 <li><code>EDATE</code> ：计算偏移月的日期，例如 <code>=EDATE(A1, 3)</code></li>
 <li><code>EOMONTH</code> ：获取月末日期，例如 <code>=EOMONTH(A1, 0)</code></li>
-</ul></div><div class="tab-pane" id="tab_66-5"><p><strong>1. 单值查找</strong></p>
+</ul></div><div class="tab-pane" id="tab_73-5"><p><strong>1. 单值查找</strong></p>
 <ul>
 <li><code>VLOOKUP</code> ：按列查找，例如 <code>=VLOOKUP(10, A1:C10, 2, FALSE)</code></li>
 <li><code>HLOOKUP</code> ：按行查找，例如 <code>=HLOOKUP(10, A1:C10, 2, FALSE)</code></li>
@@ -707,7 +707,7 @@
 <ul>
 <li><code>INDIRECT</code> ：动态引用单元格，例如 <code>=INDIRECT("A"&amp;B1)</code></li>
 <li><code>OFFSET</code> ：基于偏移量引用单元格，例如 <code>=OFFSET(A1, 1, 1)</code></li>
-</ul></div><div class="tab-pane" id="tab_66-6"><p><strong>1. 信息函数</strong></p>
+</ul></div><div class="tab-pane" id="tab_73-6"><p><strong>1. 信息函数</strong></p>
 <ul>
 <li><code>ISNUMBER</code> ：判断是否为数字，例如 <code>=ISNUMBER(A1)</code></li>
 <li><code>ISTEXT</code> ：判断是否为文本，例如 <code>=ISTEXT(A1)</code></li>
