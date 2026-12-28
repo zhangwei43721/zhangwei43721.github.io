@@ -372,7 +372,7 @@
     <div class="top bread-nav footnote"><div class="top-row"><div class="left" id="breadcrumb"><a class="cap breadcrumb" href="/">主页</a>
 <span class="sep"></span><a class="cap breadcrumb" id="menu" href="/wiki/">文档</a><span class="sep"></span><a class="cap breadcrumb" id="proj" href="/wiki/LVGL-CarDashboard/">车载仪表盘</a>
 </div></div><div class="meta-row">
-<div class="flex-row" id="post-meta"><span class="text created">更新于：<time datetime="2026-12-26T13:14:21.325Z">2026-12-26</time></span></div>
+<div class="flex-row" id="post-meta"><span class="text created">更新于：<time datetime="2026-12-27T16:58:41.493Z">2026-12-28</time></span></div>
 </div></div>
     
     <div class="bottom only-title">
@@ -427,7 +427,7 @@
 </li>
 </ol>
 <h3 id="hal-init-函数：平台抽象的核心"><a href="#hal-init-函数：平台抽象的核心" class="headerlink" title="hal_init() 函数：平台抽象的核心"></a><code>hal_init()</code> 函数：平台抽象的核心</h3><p>这个静态函数是实现跨平台的关键。它内部完全根据 <code>USE_SDL</code> 宏分成了两个独立的世界。</p>
-<div class="md-table-scroll"><table>
+<div class="tag-plugin table table-wrap"><table>
 <thead>
 <tr>
 <th align="left">功能</th>
@@ -465,8 +465,10 @@
 <td align="left">额外注册了键盘 (<code>sdl_keyboard_read</code>) 和鼠标滚轮 (<code>sdl_mousewheel_read</code>)</td>
 <td align="left">通常只有一个 <code>evdev</code> 设备</td>
 </tr>
-</tbody></table></div>
-<h3 id="custom-tick-get-函数：嵌入式平台的“时钟”"><a href="#custom-tick-get-函数：嵌入式平台的“时钟”" class="headerlink" title="custom_tick_get() 函数：嵌入式平台的“时钟”"></a><code>custom_tick_get()</code> 函数：嵌入式平台的“时钟”</h3><div class="md-table-scroll"><table>
+</tbody></table>
+</div>
+
+<h3 id="custom-tick-get-函数：嵌入式平台的“时钟”"><a href="#custom-tick-get-函数：嵌入式平台的“时钟”" class="headerlink" title="custom_tick_get() 函数：嵌入式平台的“时钟”"></a><code>custom_tick_get()</code> 函数：嵌入式平台的“时钟”</h3><div class="tag-plugin table table-wrap"><table>
 <thead>
 <tr>
 <th align="left"></th>
@@ -484,7 +486,9 @@
 <td align="left">无需额外代码。</td>
 <td align="left">当 <code>CMakeLists.txt</code> 检测到交叉编译时，它会自动在 <code>lv_conf.h</code> 中启用 <code>#define LV_TICK_CUSTOM 1</code>。这会告诉 LVGL 去调用一个名为 <code>custom_tick_get()</code> 的函数来获取时间。<code>main.c</code> 中的这个函数使用 <code>gettimeofday()</code> 系统调用来计算从程序启动开始经过的毫秒数，从而为 LVGL 提供了必需的“时钟”。</td>
 </tr>
-</tbody></table></div>
+</tbody></table>
+</div>
+
 <p>通过这种精巧的设计，<code>main.c</code> 成功地将平台相关的底层代码与平台无关的上层应用代码（UI 和业务逻辑）清晰地分离开来，是整个项目可移植性的基石。</p>
 
 

@@ -401,24 +401,6 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;Linux%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B&#x2F;" title="Linux系统编程面试题整理">
-  
-  
-  <span class="ui-collection__initial" aria-hidden="true">L</span>
-  
-    <span class="ui-collection__content">
-      
-      <span class="ui-collection__title">Linux系统编程面试题整理</span>
-      
-      
-    </span>
-  
-  
-  
-</a>
-
-  
-    
 <a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;C%E8%AF%AD%E8%A8%80%E6%95%B4%E7%90%86&#x2F;" title="C语言面试题整理">
   
   
@@ -473,6 +455,24 @@
 
   
     
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;Linux%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B&#x2F;" title="Linux系统编程面试题整理">
+  
+  
+  <span class="ui-collection__initial" aria-hidden="true">L</span>
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">Linux系统编程面试题整理</span>
+      
+      
+    </span>
+  
+  
+  
+</a>
+
+  
+    
 <a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84&#x2F;" title="数据结构面试题整理">
   
   
@@ -491,14 +491,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;%E6%A8%A1%E7%94%B5%E6%95%B0%E7%94%B5%E4%B8%8E%E7%A1%AC%E4%BB%B6&#x2F;" title="模电数电与硬件面试题整理">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;%E6%96%87%E4%BB%B6IO&#x2F;" title="文件IO面试题整理">
   
   
-  <span class="ui-collection__initial" aria-hidden="true">模</span>
+  <span class="ui-collection__initial" aria-hidden="true">文</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">模电数电与硬件面试题整理</span>
+      <span class="ui-collection__title">文件IO面试题整理</span>
       
       
     </span>
@@ -509,14 +509,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;%E6%96%87%E4%BB%B6IO&#x2F;" title="文件IO面试题整理">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;%E6%A8%A1%E7%94%B5%E6%95%B0%E7%94%B5%E4%B8%8E%E7%A1%AC%E4%BB%B6&#x2F;" title="模电数电与硬件面试题整理">
   
   
-  <span class="ui-collection__initial" aria-hidden="true">文</span>
+  <span class="ui-collection__initial" aria-hidden="true">模</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">文件IO面试题整理</span>
+      <span class="ui-collection__title">模电数电与硬件面试题整理</span>
       
       
     </span>
@@ -592,196 +592,73 @@
   
 
 <h3 id="第一板块：系统架构与内核原理"><a href="#第一板块：系统架构与内核原理" class="headerlink" title="第一板块：系统架构与内核原理"></a>第一板块：系统架构与内核原理</h3><p>这部分考察你对操作系统底层设计的理解，是区分初级和中级工程师的分水岭。</p>
-<div class="md-table-scroll"><table>
-<thead>
-<tr>
-<th align="left">问题</th>
-<th align="left">级别</th>
-<th align="left">核心考点与精简回答</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><strong>Linux系统的组成</strong></td>
-<td align="left">了解</td>
-<td align="left">四大支柱：<strong>内核</strong> (核心硬件管理)、<strong>Shell</strong> (交互接口)、<strong>文件系统</strong> (数据存储)、<strong>应用程序</strong>。</td>
-</tr>
-<tr>
-<td align="left"><strong>用户空间 vs 内核空间</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>目的</strong>：为了安全和稳定，隔离用户程序与核心资源。<br><strong>用户空间 (User Space)</strong>：受限模式，不能直接访问硬件。<br><strong>内核空间 (Kernel Space)</strong>：特权模式，可以访问所有资源 (内存/IO/外设)。</td>
-</tr>
-<tr>
-<td align="left"><strong>用户态切换到内核态的三种方式</strong></td>
-<td align="left">重点</td>
-<td align="left"><strong>1. 系统调用 (Syscall)</strong>：用户程序主动发起（如 open, fork）。<br><strong>2. 异常 (Exception)</strong>：程序运行出错（如缺页异常、除零错误）。<br><strong>3. 外设中断 (Interrupt)</strong>：硬件信号触发（如键盘输入、网卡数据到达）。</td>
-</tr>
-<tr>
-<td align="left"><strong>进程与线程的区别</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>1. 进程</strong>：资源分配的最小单位（独立的内存空间）。<br><strong>2. 线程</strong>：CPU调度的最小单位（共享进程的内存，开销小）。</td>
-</tr>
-<tr>
-<td align="left"><strong>虚拟地址的好处</strong></td>
-<td align="left">重点</td>
-<td align="left"><strong>1. 安全</strong>：进程间内存隔离，互不干扰。<br><strong>2. 节省</strong>：共享库代码在物理内存只需存一份，多进程映射使用。<br><strong>3. 连续性</strong>：逻辑上连续的虚拟地址，物理上可以是碎片的。</td>
-</tr>
-<tr>
-<td align="left"><strong>Linux中断机制 (上半部/下半部)</strong></td>
-<td align="left"><strong>难点</strong></td>
-<td align="left"><strong>为什么要分？</strong> 为了兼顾响应速度和处理能力。<br><strong>上半部 (Top Half)</strong>：关中断执行，只处理最紧急的硬件交互，速度要极快。<br><strong>下半部 (Bottom Half)</strong>：开中断执行，处理耗时任务。<br><strong>下半部实现</strong>：<br>1.<strong>Tasklet</strong>：运行在软中断上下文，<strong>不可睡眠</strong>。<br>2.<strong>Workqueue</strong>：运行在进程上下文，<strong>可以睡眠</strong>。</td>
-</tr>
-<tr>
-<td align="left">WSL 是什么？</td>
-<td align="left">了解</td>
-<td align="left">WSL是“Windows Subsystem for Linux”的缩写，顾名思义，WSL就是Windows系统的Linux子系统，其作为Windows组件搭载在Windows10周年更新（1607）后的Windows系统中。</td>
-</tr>
-<tr>
-<td align="left">常见的linux系统有哪些</td>
-<td align="left">了解</td>
-<td align="left">ubuntu，centOS，Red Hat 等</td>
-</tr>
-</tbody></table></div>
+<div class="tag-plugin colorful folders"><details class="folder" index="0"><summary><p>[了解] Linux系统的组成</p>
+</summary><div class="body"><p>四大支柱：<strong>内核</strong> (核心硬件管理)、<strong>Shell</strong> (交互接口)、<strong>文件系统</strong> (数据存储)、<strong>应用程序</strong>。</p></div></details><details class="folder" index="1"><summary><p>[必问] 用户空间 vs 内核空间</p>
+</summary><div class="body"><p><strong>目的</strong>：为了安全和稳定，隔离用户程序与核心资源。<br><strong>用户空间 (User Space)</strong>：受限模式，不能直接访问硬件。<br><strong>内核空间 (Kernel Space)</strong>：特权模式，可以访问所有资源 (内存/IO/外设)。</p></div></details><details class="folder" index="2"><summary><p>[重点] 用户态切换到内核态的三种方式</p>
+</summary><div class="body"><p><strong>1. 系统调用 (Syscall)</strong>：用户程序主动发起（如 open, fork）。<br><strong>2. 异常 (Exception)</strong>：程序运行出错（如缺页异常、除零错误）。<br><strong>3. 外设中断 (Interrupt)</strong>：硬件信号触发（如键盘输入、网卡数据到达）。</p></div></details><details class="folder" index="3"><summary><p>[必问] 进程与线程的区别</p>
+</summary><div class="body"><p><strong>1. 进程</strong>：资源分配的最小单位（独立的内存空间）。<br><strong>2. 线程</strong>：CPU调度的最小单位（共享进程的内存，开销小）。</p></div></details><details class="folder" index="4"><summary><p>[重点] 虚拟地址的好处</p>
+</summary><div class="body"><p><strong>1. 安全</strong>：进程间内存隔离，互不干扰。<br><strong>2. 节省</strong>：共享库代码在物理内存只需存一份，多进程映射使用。<br><strong>3. 连续性</strong>：逻辑上连续的虚拟地址，物理上可以是碎片的。</p></div></details><details class="folder" index="5"><summary><p>[难点] Linux中断机制 (上半部/下半部)</p>
+</summary><div class="body"><p><strong>为什么要分？</strong> 为了兼顾响应速度和处理能力。<br><strong>上半部 (Top Half)</strong>：关中断执行，只处理最紧急的硬件交互，速度要极快。<br><strong>下半部 (Bottom Half)</strong>：开中断执行，处理耗时任务。<br><strong>下半部实现</strong>：<br>1.<strong>Tasklet</strong>：运行在软中断上下文，<strong>不可睡眠</strong>。<br>2.<strong>Workqueue</strong>：运行在进程上下文，<strong>可以睡眠</strong>。</p></div></details><details class="folder" index="6"><summary><p>[了解] WSL 是什么？</p>
+</summary><div class="body"><p>WSL是“Windows Subsystem for Linux”的缩写，顾名思义，WSL就是Windows系统的Linux子系统，其作为Windows组件搭载在Windows10周年更新（1607）后的Windows系统中。</p></div></details><details class="folder" index="7"><summary><p>[了解] 常见的linux系统有哪些</p>
+</summary><div class="body"><p>ubuntu，centOS，Red Hat 等</p></div></details></div>
+
 <hr>
 <h3 id="第二板块：编译与构建体系"><a href="#第二板块：编译与构建体系" class="headerlink" title="第二板块：编译与构建体系"></a>第二板块：编译与构建体系</h3><p>这部分是 C/C++ 开发者的必修课，考察对代码如何变成可执行程序的理解。</p>
-<div class="md-table-scroll"><table>
-<thead>
-<tr>
-<th align="left">问题</th>
-<th align="left">级别</th>
-<th align="left">核心考点与精简回答</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><strong>动态库(.so)与静态库(.a)的区别</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left">0.静态库的扩展名一般为“.a”或“.lib”；动态库的扩展名一般为“.so”或“.dll”。<br><strong>1. 链接时机</strong>：静态库在编译时打入程序；动态库在运行时加载。<br><strong>2. 文件大小</strong>：静态编译程序大；动态编译程序小。<br><strong>3. 依赖性</strong>：静态程序可独立运行；动态程序依赖环境中的 .so 文件。<br><strong>4. 升级</strong>：动态库修bug只需替换库文件，无需重新编译程序。</td>
-</tr>
-<tr>
-<td align="left"><strong>Make与Makefile的区别</strong></td>
-<td align="left">重点</td>
-<td align="left"><strong>Makefile</strong>：是一个<strong>文件</strong>（剧本），写明了编译规则和依赖关系。<br><strong>Make</strong>：是一个<strong>命令/工具</strong>（导演），它读取 Makefile 并执行编译指令。<br><strong>核心优势</strong>：自动化编译，且利用依赖树只编译修改过的文件（增量编译），效率高。</td>
-</tr>
-<tr>
-<td align="left"><strong>什么是CMake</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>定义</strong>：高级编译配置工具。<br><strong>作用</strong>：Make 的生成器。它可以根据 <code>CMakeLists.txt</code> 自动生成不同平台所需的 Makefile (Linux) 或 Project文件 (Windows VS)。解决跨平台构建难题。</td>
-</tr>
-<tr>
-<td align="left"><strong>静态链接 vs 动态链接</strong></td>
-<td align="left">重点</td>
-<td align="left">(同第一题，强调链接过程)。<br><strong>链接优化</strong>：合理拆分源文件、使用增量链接、去除未用符号 (strip)。</td>
-</tr>
-<tr>
-<td align="left"><strong>在Linux C中，ls命令怎么被执行的</strong></td>
-<td align="left">经典</td>
-<td align="left"><strong>三步走</strong>：<br>1.<strong>fork()</strong>：父进程创建子进程。<br>2.<strong>exec()</strong>：子进程调用 <code>exec</code> 系列函数加载 <code>/bin/ls</code> 程序替换当前进程镜像。<br>3.<strong>wait()</strong>：父进程等待子进程结束。</td>
-</tr>
-</tbody></table></div>
+<div class="tag-plugin colorful folders"><details class="folder" index="0"><summary><p>[必问] 动态库(.so)与静态库(.a)的区别</p>
+</summary><div class="body"><p>0.静态库的扩展名一般为“.a”或“.lib”；动态库的扩展名一般为“.so”或“.dll”。<br><strong>1. 链接时机</strong>：静态库在编译时打入程序；动态库在运行时加载。<br><strong>2. 文件大小</strong>：静态编译程序大；动态编译程序小。<br><strong>3. 依赖性</strong>：静态程序可独立运行；动态程序依赖环境中的 .so 文件。<br><strong>4. 升级</strong>：动态库修bug只需替换库文件，无需重新编译程序。</p></div></details><details class="folder" index="1"><summary><p>[重点] Make与Makefile的区别</p>
+</summary><div class="body"><p><strong>Makefile</strong>：是一个<strong>文件</strong>（剧本），写明了编译规则和依赖关系。<br><strong>Make</strong>：是一个<strong>命令/工具</strong>（导演），它读取 Makefile 并执行编译指令。<br><strong>核心优势</strong>：自动化编译，且利用依赖树只编译修改过的文件（增量编译），效率高。</p></div></details><details class="folder" index="2"><summary><p>[必问] 什么是CMake</p>
+</summary><div class="body"><p><strong>定义</strong>：高级编译配置工具。<br><strong>作用</strong>：Make 的生成器。它可以根据 <code>CMakeLists.txt</code> 自动生成不同平台所需的 Makefile (Linux) 或 Project文件 (Windows VS)。解决跨平台构建难题。</p></div></details><details class="folder" index="3"><summary><p>[重点] 静态链接 vs 动态链接</p>
+</summary><div class="body"><p>(同第一题，强调链接过程)。<br><strong>链接优化</strong>：合理拆分源文件、使用增量链接、去除未用符号 (strip)。</p></div></details><details class="folder" index="4"><summary><p>[经典] 在Linux C中，ls命令怎么被执行的</p>
+</summary><div class="body"><p><strong>三步走</strong>：<br>1.<strong>fork()</strong>：父进程创建子进程。<br>2.<strong>exec()</strong>：子进程调用 <code>exec</code> 系列函数加载 <code>/bin/ls</code> 程序替换当前进程镜像。<br>3.<strong>wait()</strong>：父进程等待子进程结束。</p></div></details></div>
+
 <hr>
-<h3 id="第三板块：常用命令与文件管理"><a href="#第三板块：常用命令与文件管理" class="headerlink" title="第三板块：常用命令与文件管理"></a>第三板块：常用命令与文件管理</h3><div class="md-table-scroll"><table>
-<thead>
-<tr>
-<th align="left">问题</th>
-<th align="left">级别</th>
-<th align="left">核心考点与精简回答</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><strong>Linux文件类型与标志</strong></td>
-<td align="left">重点</td>
-<td align="left">1.<strong>-</strong>：普通文件。<br>2.<strong>d</strong>：目录。<br>3.<strong>l</strong>：符号链接 (软链)。<br>4.<strong>b</strong>：块设备 (硬盘)。<br>5.<strong>c</strong>：字符设备 (串口/LED)。<br>6.<strong>p</strong>：管道。<br>7.<strong>s</strong>：套接字 (Socket)。<br>场景快记：<br>我桌面的<strong>普通文件</strong>(-)太多，就建了个<strong>目录</strong>(d)，又怕找不到，就创建了个<strong>链接</strong>(l)。<br>电脑连着<strong>块</strong>(b)设备硬盘和<strong>字符</strong>(c)设备键盘。上网靠<strong>套接字</strong>(s)，数据传输用<strong>管道</strong>(p)</td>
-</tr>
-<tr>
-<td align="left"><strong>修改权限用哪个命令</strong></td>
-<td align="left">基础</td>
-<td align="left"><strong>chmod</strong> (Change Mode)。例如 <code>chmod 777 file</code>。</td>
-</tr>
-<tr>
-<td align="left"><strong>32位机器的指针是多少位</strong></td>
-<td align="left">了解</td>
-<td align="left">32位 = 4字节。指针的位数取决于 CPU 的寻址宽度（地址总线）。</td>
-</tr>
-<tr>
-<td align="left"><strong>Shell脚本如何定义数组</strong></td>
-<td align="left">了解</td>
-<td align="left"><code>arr=(1 2 3)</code> 或 <code>arr[0]=1</code>。</td>
-</tr>
-</tbody></table></div>
+<h3 id="第三板块：常用命令与文件管理"><a href="#第三板块：常用命令与文件管理" class="headerlink" title="第三板块：常用命令与文件管理"></a>第三板块：常用命令与文件管理</h3><div class="tag-plugin colorful folders"><details class="folder" index="0"><summary><p>[重点] Linux文件类型与标志</p>
+</summary><div class="body"><p>1.<strong>-</strong>：普通文件。<br>2.<strong>d</strong>：目录。<br>3.<strong>l</strong>：符号链接 (软链)。<br>4.<strong>b</strong>：块设备 (硬盘)。<br>5.<strong>c</strong>：字符设备 (串口/LED)。<br>6.<strong>p</strong>：管道。<br>7.<strong>s</strong>：套接字 (Socket)。<br>场景快记：<br>我桌面的<strong>普通文件</strong>(-)太多，就建了个<strong>目录</strong>(d)，又怕找不到，就创建了个<strong>链接</strong>(l)。<br>电脑连着<strong>块</strong>(b)设备硬盘和<strong>字符</strong>(c)设备键盘。上网靠<strong>套接字</strong>(s)，数据传输用<strong>管道</strong>(p)</p></div></details><details class="folder" index="1"><summary><p>[基础] 修改权限用哪个命令</p>
+</summary><div class="body"><p><strong>chmod</strong> (Change Mode)。例如 <code>chmod 777 file</code>。</p></div></details><details class="folder" index="2"><summary><p>[了解] 32位机器的指针是多少位</p>
+</summary><div class="body"><p>32位 = 4字节。指针的位数取决于 CPU 的寻址宽度（地址总线）。</p></div></details><details class="folder" index="3"><summary><p>[了解] Shell脚本如何定义数组</p>
+</summary><div class="body"><p><code>arr=(1 2 3)</code> 或 <code>arr[0]=1</code>。</p></div></details></div>
+
 <hr>
 <h3 id="第四板块：嵌入式Linux特有"><a href="#第四板块：嵌入式Linux特有" class="headerlink" title="第四板块：嵌入式Linux特有"></a>第四板块：嵌入式Linux特有</h3><p>这是嵌入式/驱动岗位的核心考区。</p>
-<div class="md-table-scroll"><table>
-<thead>
-<tr>
-<th align="left">问题</th>
-<th align="left">级别</th>
-<th align="left">核心考点与精简回答</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><strong>嵌入式Linux启动流程</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>四个阶段</strong>：<br>1.<strong>ROM Code</strong>：CPU上电，执行固化代码。<br>2.<strong>Bootloader (U-Boot)</strong>：初始化基础硬件(时钟/内存)，加载内核。<br>3.<strong>Kernel</strong>：挂载根文件系统，初始化驱动。<br>4.<strong>RootFS (init/systemd)</strong>：启动用户空间服务和应用。<br><a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1AN411R7Be/" data-md-link=""><span class="md-link-icon ui-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="currentColor"><g opacity=".5"><path d="M19.7388 4.26118C17.0572 1.57961 12.7095 1.57961 10.0279 4.26118L9.30707 4.98203C9.01418 5.27492 9.01418 5.7498 9.30707 6.04269C9.59997 6.33558 10.0748 6.33558 10.3677 6.04269L11.0886 5.32184C13.1844 3.22605 16.5823 3.22605 18.6781 5.32184C20.7739 7.41763 20.7739 10.8156 18.6781 12.9114L17.9573 13.6322C17.6644 13.9251 17.6644 14.4 17.9573 14.6929C18.2502 14.9858 18.725 14.9858 19.0179 14.6929L19.7388 13.972C22.4203 11.2905 22.4203 6.94276 19.7388 4.26118Z"></path><path d="M6.04269 9.30707C6.33558 9.59997 6.33558 10.0748 6.04269 10.3677L5.32184 11.0886C3.22605 13.1844 3.22605 16.5823 5.32184 18.6781C7.41763 20.7739 10.8156 20.7739 12.9114 18.6781L13.6322 17.9573C13.9251 17.6644 14.4 17.6644 14.6929 17.9573C14.9858 18.2501 14.9858 18.725 14.6929 19.0179L13.972 19.7388C11.2905 22.4203 6.94276 22.4203 4.26118 19.7388C1.57961 17.0572 1.57961 12.7095 4.26118 10.0279L4.98203 9.30707C5.27492 9.01418 5.7498 9.01418 6.04269 9.30707Z"></path></g><path d="M14.6933 9.30707C14.9862 9.59997 14.9862 10.0748 14.6933 10.3677L10.3682 14.6928C10.0753 14.9857 9.60045 14.9857 9.30756 14.6928C9.01467 14.3999 9.01467 13.9251 9.30756 13.6322L13.6327 9.30707C13.9255 9.01418 14.4004 9.01418 14.6933 9.30707Z"></path></g></svg></span>嵌入式芯片启动过程全解析，彻底理解bootloader</a></td>
-</tr>
-<tr>
-<td align="left"><strong>U-Boot的作用</strong></td>
-<td align="left">了解</td>
-<td align="left"><strong>核心任务</strong>：从 Flash 读出内核 → 放入内存 → 启动内核。<br>它是一个裸机程序，负责硬件的早期初始化。</td>
-</tr>
-<tr>
-<td align="left"><strong>字符设备 vs 块设备</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left"><strong>字符设备 (Char Device)</strong>：<br>1. 按字节流读写 (顺序访问)。<br>2. 无缓存。<br>3. 例子：键盘、串口、LED。<br><strong>块设备 (Block Device)</strong>：<br>1. 按块(512B/4K)读写 (随机访问)。<br>2. 有缓存 (Buffer Cache)。<br>3. 例子：硬盘、SD卡。</td>
-</tr>
-<tr>
-<td align="left"><strong>主设备号与次设备号</strong></td>
-<td align="left">了解</td>
-<td align="left"><strong>主设备号</strong>：标识驱动程序（我是谁？是硬盘驱动还是网卡驱动）。<br><strong>次设备号</strong>：标识具体设备（是第几个硬盘？sda1还是sda2）。</td>
-</tr>
-</tbody></table></div>
-<h3 id="实战排查：上电后串口无输出"><a href="#实战排查：上电后串口无输出" class="headerlink" title="实战排查：上电后串口无输出"></a>实战排查：上电后串口无输出</h3><p><strong>一、硬件层面检查（由表及里）</strong><br>这是系统运行的生理基础，硬件不行软件必挂。</p>
+<div class="tag-plugin colorful folders"><details class="folder" index="0"><summary><p>[必问] 嵌入式Linux启动流程</p>
+</summary><div class="body"><p><strong>四个阶段</strong>：<br>1.<strong>ROM Code</strong>：CPU上电，执行固化代码。<br>2.<strong>Bootloader (U-Boot)</strong>：初始化基础硬件(时钟/内存)，加载内核。<br>3.<strong>Kernel</strong>：挂载根文件系统，初始化驱动。<br>4.<strong>RootFS (init/systemd)</strong>：启动用户空间服务和应用。<br><a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1AN411R7Be/" data-md-link=""><span class="md-link-icon ui-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="currentColor"><g opacity=".5"><path d="M19.7388 4.26118C17.0572 1.57961 12.7095 1.57961 10.0279 4.26118L9.30707 4.98203C9.01418 5.27492 9.01418 5.7498 9.30707 6.04269C9.59997 6.33558 10.0748 6.33558 10.3677 6.04269L11.0886 5.32184C13.1844 3.22605 16.5823 3.22605 18.6781 5.32184C20.7739 7.41763 20.7739 10.8156 18.6781 12.9114L17.9573 13.6322C17.6644 13.9251 17.6644 14.4 17.9573 14.6929C18.2502 14.9858 18.725 14.9858 19.0179 14.6929L19.7388 13.972C22.4203 11.2905 22.4203 6.94276 19.7388 4.26118Z"></path><path d="M6.04269 9.30707C6.33558 9.59997 6.33558 10.0748 6.04269 10.3677L5.32184 11.0886C3.22605 13.1844 3.22605 16.5823 5.32184 18.6781C7.41763 20.7739 10.8156 20.7739 12.9114 18.6781L13.6322 17.9573C13.9251 17.6644 14.4 17.6644 14.6929 17.9573C14.9858 18.2501 14.9858 18.725 14.6929 19.0179L13.972 19.7388C11.2905 22.4203 6.94276 22.4203 4.26118 19.7388C1.57961 17.0572 1.57961 12.7095 4.26118 10.0279L4.98203 9.30707C5.27492 9.01418 5.7498 9.01418 6.04269 9.30707Z"></path></g><path d="M14.6933 9.30707C14.9862 9.59997 14.9862 10.0748 14.6933 10.3677L10.3682 14.6928C10.0753 14.9857 9.60045 14.9857 9.30756 14.6928C9.01467 14.3999 9.01467 13.9251 9.30756 13.6322L13.6327 9.30707C13.9255 9.01418 14.4004 9.01418 14.6933 9.30707Z"></path></g></svg></span>嵌入式芯片启动过程全解析，彻底理解bootloader</a></p></div></details><details class="folder" index="1"><summary><p>[了解] U-Boot的作用</p>
+</summary><div class="body"><p><strong>核心任务</strong>：从 Flash 读出内核 → 放入内存 → 启动内核。<br>它是一个裸机程序，负责硬件的早期初始化。</p></div></details><details class="folder" index="2"><summary><p>[重点] 字符设备 vs 块设备</p>
+</summary><div class="body"><p><strong>字符设备 (Char Device)</strong>：</p><ol><li>按字节流读写 (顺序访问)。</li><li>无缓存。</li><li>例子：键盘、串口、LED。<br><strong>块设备 (Block Device)</strong>：</li><li>按块(512B/4K)读写 (随机访问)。</li><li>有缓存 (Buffer Cache)。</li><li>例子：硬盘、SD卡。</li></ol></div></details><details class="folder" index="3"><summary><p>[了解] 主设备号与次设备号</p>
+</summary><div class="body"><p><strong>主设备号</strong>：标识驱动程序（我是谁？是硬盘驱动还是网卡驱动）。<br><strong>次设备号</strong>：标识具体设备（是第几个硬盘？sda1还是sda2）。</p></div></details></div>
+
+<h3 id="实战排查：上电后串口无输出"><a href="#实战排查：上电后串口无输出" class="headerlink" title="实战排查：上电后串口无输出"></a>实战排查：上电后串口无输出</h3><div class="tag-plugin tabs" id="tab_41"><div class="nav-tabs"><div class="tab active"><a href="#tab_41-1">硬件层面检查</a></div><div class="tab"><a href="#tab_41-2">软件层面检查</a></div></div><div class="tab-content"><div class="tab-pane active" id="tab_41-1"><p>这是系统运行的生理基础，硬件不行软件必挂。</p>
 <p><strong>1. 电源 (Power)</strong>：<br>检查核心板和底板的供电电压是否稳定（如 5V/3.3V/1.8V/1.2V 核心电压）。<strong>电流</strong>是否正常？（电流过大可能有短路，电流过小可能CPU未工作）。</p>
 <p><strong>2. 时钟 (Clock)</strong>：<br>这是 CPU 的心跳。必须用示波器测量晶振引脚，确认是否起振，频率是否准确。</p>
 <p><strong>3. 复位 (Reset)</strong>：<br>检查复位电路。测量复位引脚电平，确认 CPU 是否一直处于被复位状态（Reset脚被拉低/拉高）。</p>
-<p><strong>4. 串口连接 (Connection)</strong>：<br>●<strong>线序</strong>：TX 接 RX，RX 接 TX，不能直连。<br>●<strong>共地</strong>：板子 GND 和 串口模块 GND 必须连在一起。<br>●<strong>电平</strong>：确认是 TTL 电平（3.3V）还是 RS232 电平，是否匹配。</p>
+<p><strong>4. 串口连接 (Connection)</strong>：</p>
+<ul>
+<li><strong>线序</strong>：TX 接 RX，RX 接 TX，不能直连。</li>
+<li><strong>共地</strong>：板子 GND 和 串口模块 GND 必须连在一起。</li>
+<li><strong>电平</strong>：确认是 TTL 电平（3.3V）还是 RS232 电平，是否匹配。</li>
+</ul>
 <p><strong>5. 启动模式 (Boot Straps)</strong>：<br>检查 CPU 的启动引脚（Boot引脚）电平配置。确保 CPU 被配置为从你烧录的介质（如 SD卡、EMMC、NAND Flash）启动，而不是进入了 USB 下载模式或 JTAG 模式。</p>
-<p><strong>6. JTAG/SWD 接口</strong>：<br>如果以上都无法定位，尝试连接仿真器。如果 JTAG 能读到 CPU ID，说明 CPU 核心电路基本活着；如果连不上，大概率是硬件虚焊或损坏。</p>
-<hr>
-<p><strong>二、软件层面检查（由外及内）</strong><br>硬件没问题后，检查代码逻辑和配置。</p>
+<p><strong>6. JTAG/SWD 接口</strong>：<br>如果以上都无法定位，尝试连接仿真器。如果 JTAG 能读到 CPU ID，说明 CPU 核心电路基本活着；如果连不上，大概率是硬件虚焊或损坏。</p></div><div class="tab-pane" id="tab_41-2"><p>硬件没问题后，检查代码逻辑和配置。</p>
 <p><strong>1. 镜像匹配</strong>：<br>Bootloader 是否专为<strong>当前这块板子</strong>编译的？CPU 型号、DDR 容量/型号、Flash 型号哪怕有一点差异，都可能导致启动失败。</p>
 <p><strong>2. 烧录地址</strong>：<br>检查烧录工具的配置。Bootloader 必须烧录到存储介质的<strong>特定起始地址</strong>（不同 CPU 要求不同，有的在 0x0，有的在特定偏移量）。</p>
 <ol start="3">
 <li><p>交叉编译器：<br>使用的编译器架构（ARMv7/ARMv8/MIPS等）和版本是否正确？</p>
 </li>
-<li><p>源码配置 ：<br>这是最容易出错的地方：<br>●<strong>串口配置</strong>：代码中初始化的串口（UART0/1/2）引脚，是否与原理图上的调试串口一致？波特率是否对上了？<br>●<strong>时钟配置 (PLL)</strong>：PLL 初始化代码是否正确？如果倍频系数错了，CPU 或总线频率异常，串口无法工作。<br>●<strong>DDR 初始化</strong>：Bootloader 第一阶段（SPL）通常需要初始化 DDR。如果 DDR 时序或参数配置错误，程序在尝试读写内存时会直接死机，导致没有任何输出。</p>
+<li><p>源码配置 ：<br>这是最容易出错的地方：</p>
 </li>
 </ol>
+<ul>
+<li><strong>串口配置</strong>：代码中初始化的串口（UART0/1/2）引脚，是否与原理图上的调试串口一致？波特率是否对上了？</li>
+<li><strong>时钟配置 (PLL)</strong>：PLL 初始化代码是否正确？如果倍频系数错了，CPU 或总线频率异常，串口无法工作。</li>
+<li><strong>DDR 初始化</strong>：Bootloader 第一阶段（SPL）通常需要初始化 DDR。如果 DDR 时序或参数配置错误，程序在尝试读写内存时会直接死机，导致没有任何输出。</li>
+</ul></div></div></div>
+
 <hr>
 <h3 id="第五板块：软件开发概念"><a href="#第五板块：软件开发概念" class="headerlink" title="第五板块：软件开发概念"></a>第五板块：软件开发概念</h3><p>这是软件开发中两个容易混淆的概念，面试中常用来考察基础认知。</p>
-<div class="md-table-scroll"><table>
-<thead>
-<tr>
-<th align="left">问题</th>
-<th align="left">级别</th>
-<th align="left">详细解释</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><strong>API 与 SDK 的区别</strong></td>
-<td align="left"><strong>基础</strong></td>
-<td align="left"><strong>1. 定义不同</strong>：<br>●<strong>API (Application Programming Interface)</strong>：应用程序接口。它是一组定义好的函数、协议或工具，告诉开发者“你可以调用什么功能”。<br>●<strong>SDK (Software Development Kit)</strong>：软件开发工具包。它是一个大礼包，通常包含 API、库文件、文档、示例代码、开发工具（编译器/调试器）等。<br><br><strong>2. 包含关系</strong>：<br>SDK 通常<strong>包含</strong>了 API。API 是 SDK 的一部分。<br><br><strong>3. 形象比喻</strong>：<br>●<strong>API 就像菜单</strong>：告诉你有什么菜（功能）可以点，你只需要照着菜单点，不需要知道厨房怎么做。<br>●<strong>SDK 就像“预制菜料理包”+“锅碗瓢盆”</strong>：不仅给了你菜单（API），还给了你半成品食材（库）、烹饪说明书（文档）和厨具（工具），让你能做出一顿完整的饭（开发出完整的应用）。</td>
-</tr>
-</tbody></table></div>
-<h3 id="建议"><a href="#建议" class="headerlink" title="建议"></a>建议</h3><ol>
-<li><strong>流程图记忆法</strong>：对于 <strong>“ls怎么执行的”</strong> 和 <strong>“Linux启动流程”</strong>，脑子里要有一张流程图，不要死记硬背文字。</li>
-<li><strong>对比记忆法</strong>：<ul>
-<li>Make vs CMake</li>
-<li>静态库 vs 动态库</li>
-<li>上半部 vs 下半部</li>
-<li>进程 vs 线程</li>
-</ul>
-</li>
-<li><strong>实战准备</strong>：如果面试嵌入式，<strong>“串口无输出怎么调试”</strong> 这道题非常加分，它能体现你是否有真实的板卡调试经验。</li>
-</ol>
+<details class="tag-plugin colorful folding"><summary><p>[基础] API 与 SDK 的区别</p>
+</summary><div class="body"><p><strong>1. 定义不同</strong>：</p> <ul> <li><strong>API (Application Programming Interface)</strong>：应用程序接口。它是一组定义好的函数、协议或工具，告诉开发者“你可以调用什么功能”。</li> <li><strong>SDK (Software Development Kit)</strong>：软件开发工具包。它是一个大礼包，通常包含 API、库文件、文档、示例代码、开发工具（编译器/调试器）等。</li> </ul> <p><strong>2. 包含关系</strong>：<br>SDK 通常<strong>包含</strong>了 API。API 是 SDK 的一部分。</p> <p><strong>3. 形象比喻</strong>：</p> <ul> <li><strong>API 就像菜单</strong>：告诉你有什么菜（功能）可以点，你只需要照着菜单点，不需要知道厨房怎么做。</li> <li><strong>SDK 就像“预制菜料理包”+“锅碗瓢盆”</strong>：不仅给了你菜单（API），还给了你半成品食材（库）、烹饪说明书（文档）和厨具（工具），让你能做出一顿完整的饭（开发出完整的应用）。</li> </ul> </div></details>
+
+<div class="tag-plugin colorful note" color="blue"><div class="title"><strong><p>备考建议</p>
+</strong></div><div class="body"><ol><li><strong>流程图记忆法</strong>：对于 <strong>“ls 怎么执行的”</strong> 和 <strong>“Linux 启动流程”</strong>，脑子里要有一张流程图，不要死记硬背文字。</li><li><strong>对比记忆法</strong>：<ul><li>Make vs CMake</li><li>静态库 vs 动态库</li><li>上半部 vs 下半部</li><li>进程 vs 线程</li></ul></li><li><strong>实战准备</strong>：如果面试嵌入式，<strong>“串口无输出怎么调试”</strong> 这道题非常加分，它能体现你是否有真实的板卡调试经验。</li></ol></div></div>
 
 
 
@@ -844,7 +721,7 @@
       <button type="button" class="cap-action ui-interactive card-hover card-hover--spotlight" data-shell-action="toggle-toc" aria-label="Toggle table of contents" aria-pressed="false"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6h11m-11 6h11m-11 6h11M4 6h1v4m-1 0h2m0 8H4c0-1 2-2 2-3s-1-1.5-2-1"/></svg></span></button>
     </div>
   
-  <div class="widget-body"><ol class="toc ui-collection-adapter"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%B8%80%E6%9D%BF%E5%9D%97%EF%BC%9A%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%86%85%E6%A0%B8%E5%8E%9F%E7%90%86"><span class="toc-text">第一板块：系统架构与内核原理</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%BA%8C%E6%9D%BF%E5%9D%97%EF%BC%9A%E7%BC%96%E8%AF%91%E4%B8%8E%E6%9E%84%E5%BB%BA%E4%BD%93%E7%B3%BB"><span class="toc-text">第二板块：编译与构建体系</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%B8%89%E6%9D%BF%E5%9D%97%EF%BC%9A%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4%E4%B8%8E%E6%96%87%E4%BB%B6%E7%AE%A1%E7%90%86"><span class="toc-text">第三板块：常用命令与文件管理</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E5%9B%9B%E6%9D%BF%E5%9D%97%EF%BC%9A%E5%B5%8C%E5%85%A5%E5%BC%8FLinux%E7%89%B9%E6%9C%89"><span class="toc-text">第四板块：嵌入式Linux特有</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E5%AE%9E%E6%88%98%E6%8E%92%E6%9F%A5%EF%BC%9A%E4%B8%8A%E7%94%B5%E5%90%8E%E4%B8%B2%E5%8F%A3%E6%97%A0%E8%BE%93%E5%87%BA"><span class="toc-text">实战排查：上电后串口无输出</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%BA%94%E6%9D%BF%E5%9D%97%EF%BC%9A%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E6%A6%82%E5%BF%B5"><span class="toc-text">第五板块：软件开发概念</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E5%BB%BA%E8%AE%AE"><span class="toc-text">建议</span></a></li></ol></div>
+  <div class="widget-body"><ol class="toc ui-collection-adapter"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%B8%80%E6%9D%BF%E5%9D%97%EF%BC%9A%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%86%85%E6%A0%B8%E5%8E%9F%E7%90%86"><span class="toc-text">第一板块：系统架构与内核原理</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%BA%8C%E6%9D%BF%E5%9D%97%EF%BC%9A%E7%BC%96%E8%AF%91%E4%B8%8E%E6%9E%84%E5%BB%BA%E4%BD%93%E7%B3%BB"><span class="toc-text">第二板块：编译与构建体系</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%B8%89%E6%9D%BF%E5%9D%97%EF%BC%9A%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4%E4%B8%8E%E6%96%87%E4%BB%B6%E7%AE%A1%E7%90%86"><span class="toc-text">第三板块：常用命令与文件管理</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E5%9B%9B%E6%9D%BF%E5%9D%97%EF%BC%9A%E5%B5%8C%E5%85%A5%E5%BC%8FLinux%E7%89%B9%E6%9C%89"><span class="toc-text">第四板块：嵌入式Linux特有</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E5%AE%9E%E6%88%98%E6%8E%92%E6%9F%A5%EF%BC%9A%E4%B8%8A%E7%94%B5%E5%90%8E%E4%B8%B2%E5%8F%A3%E6%97%A0%E8%BE%93%E5%87%BA"><span class="toc-text">实战排查：上电后串口无输出</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%BA%94%E6%9D%BF%E5%9D%97%EF%BC%9A%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E6%A6%82%E5%BF%B5"><span class="toc-text">第五板块：软件开发概念</span></a></li></ol></div>
   <div class="widget-footer"><a class="top ui-interactive" onclick="util.scrollTop()"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" d="M20.536 3.464C22 4.93 22 7.286 22 12s0 7.071-1.465 8.535C19.072 22 16.714 22 12 22s-7.071 0-8.536-1.465C2 19.072 2 16.714 2 12s0-7.071 1.464-8.536C4.93 2 7.286 2 12 2s7.071 0 8.535 1.464" opacity=".5"/><path fill="currentColor" d="M9.53 12.03a.75.75 0 0 1-1.06-1.06l3-3a.75.75 0 0 1 1.06 0l3 3a.75.75 0 1 1-1.06 1.06L12 9.56z"/><path fill="currentColor" d="M9.53 16.03a.75.75 0 0 1-1.06-1.06l3-3a.75.75 0 0 1 1.06 0l3 3a.75.75 0 1 1-1.06 1.06L12 13.56z"/></svg></span><span>回到顶部</span></a><a class="buttom ui-interactive" onclick="util.scrollComment()"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" d="m13.629 20.472l-.542.916c-.483.816-1.69.816-2.174 0l-.542-.916c-.42-.71-.63-1.066-.968-1.262c-.338-.197-.763-.204-1.613-.219c-1.256-.021-2.043-.098-2.703-.372a5 5 0 0 1-2.706-2.706C2 14.995 2 13.83 2 11.5v-1c0-3.273 0-4.91.737-6.112a5 5 0 0 1 1.65-1.651C5.59 2 7.228 2 10.5 2h3c3.273 0 4.91 0 6.113.737a5 5 0 0 1 1.65 1.65C22 5.59 22 7.228 22 10.5v1c0 2.33 0 3.495-.38 4.413a5 5 0 0 1-2.707 2.706c-.66.274-1.447.35-2.703.372c-.85.015-1.275.022-1.613.219c-.338.196-.548.551-.968 1.262" opacity=".5"/><path fill="currentColor" d="M7.25 9A.75.75 0 0 1 8 8.25h8a.75.75 0 0 1 0 1.5H8A.75.75 0 0 1 7.25 9m0 3.5a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 0 1.5H8a.75.75 0 0 1-.75-.75"/></svg></span><span>参与讨论</span></a></div>
 </widget>
 

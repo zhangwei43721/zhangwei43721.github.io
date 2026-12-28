@@ -264,14 +264,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;58575&#x2F;" title="IOS小火箭教程">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;15440&#x2F;" title="Linux命令速查手册">
   
   
-  <span class="ui-collection__initial" aria-hidden="true">I</span>
+  <span class="ui-collection__initial" aria-hidden="true">L</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">IOS小火箭教程</span>
+      <span class="ui-collection__title">Linux命令速查手册</span>
       
       
     </span>
@@ -290,6 +290,42 @@
     <span class="ui-collection__content">
       
       <span class="ui-collection__title">用ai批量生成课设报告</span>
+      
+      
+    </span>
+  
+  
+  
+</a>
+
+  
+    
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;58575&#x2F;" title="IOS小火箭教程">
+  
+  
+  <span class="ui-collection__initial" aria-hidden="true">I</span>
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">IOS小火箭教程</span>
+      
+      
+    </span>
+  
+  
+  
+</a>
+
+  
+    
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;3106&#x2F;" title="Vim技巧整理">
+  
+  
+  <span class="ui-collection__initial" aria-hidden="true">V</span>
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">Vim技巧整理</span>
       
       
     </span>
@@ -336,24 +372,6 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;3106&#x2F;" title="Vim技巧整理">
-  
-  
-  <span class="ui-collection__initial" aria-hidden="true">V</span>
-  
-    <span class="ui-collection__content">
-      
-      <span class="ui-collection__title">Vim技巧整理</span>
-      
-      
-    </span>
-  
-  
-  
-</a>
-
-  
-    
 <a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;114521&#x2F;" title="为博客搭建免费图床">
   
   
@@ -380,24 +398,6 @@
     <span class="ui-collection__content">
       
       <span class="ui-collection__title">嘉立创EDA 核心快捷键与实用技巧速查</span>
-      
-      
-    </span>
-  
-  
-  
-</a>
-
-  
-    
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;11721&#x2F;" title="图形化Git使用指南">
-  
-  
-  <span class="ui-collection__initial" aria-hidden="true">图</span>
-  
-    <span class="ui-collection__content">
-      
-      <span class="ui-collection__title">图形化Git使用指南</span>
       
       
     </span>
@@ -457,7 +457,7 @@
 <p>我以前还觉得 BLE 传输速率太低传不了数据。BLE 4.2 的实际有效吞吐通常在每秒几 KB 到几十 KB，上报温湿度绰绰有余，但用来做固件升级就比较吃力，所以做 BLE OTA 必须专门设计 Flash 擦写时序和流控。</p>
 <p>还有个问题是以为 BLE 连上就能直接收发数据。实际上能不能读某个数据、能不能收到主动推送，取决于设备端有没有暴露对应服务，以及手机客户端有没有往特征值的 <code>CCC</code> 描述符（<code>0x2902</code>）里写值打开通知开关。手机 App 连上设备却收不到数据，九成是没开这个通知开关。</p>
 <h2 id="协议栈分层"><a href="#协议栈分层" class="headerlink" title="协议栈分层"></a>协议栈分层</h2><p>BLE 协议栈自上而下可以分为六层，和常见的网络协议对比着记更容易理解：</p>
-<div class="md-table-scroll"><table>
+<div class="tag-plugin table table-wrap"><table>
 <thead>
 <tr>
 <th align="left">层级</th>
@@ -495,7 +495,9 @@
 <td align="left">2.4 GHz 频段，划分 40 个信道（3 个广播 + 37 个数据）</td>
 <td align="left">物理层</td>
 </tr>
-</tbody></table></div>
+</tbody></table>
+</div>
+
 <p>GAP（Generic Access Profile）负责管连接过程，决定设备是发广播的外围设备（Peripheral）还是主动扫描的中心设备（Central），定义广播包里带什么名字、服务 UUID、能不能被连接，以及连上之后用多长的间隔通信。</p>
 <p>GATT（Generic Attribute Profile）是写应用代码打交道最多的一层。设备端把所有数据组织成一棵树，客户端连上后按这棵树的结构来读写：</p>
 <pre class="mermaid">graph TD
@@ -569,7 +571,7 @@
 <li>BLE 链路层加密只保护空中无线电这一段，数据进了手机操作系统就是明文。如果要传敏感业务配置或密钥，最好在应用层载荷里再套一层对称加密或签名。</li>
 </ul>
 <h2 id="硬件集成方案选型"><a href="#硬件集成方案选型" class="headerlink" title="硬件集成方案选型"></a>硬件集成方案选型</h2><p>往产品里加 BLE 功能主要有三种硬件形态：</p>
-<div class="md-table-scroll"><table>
+<div class="tag-plugin table table-wrap"><table>
 <thead>
 <tr>
 <th align="left">方案</th>
@@ -596,7 +598,9 @@
 <td align="left">物料成本最低，外围器件最精简</td>
 <td align="left">业务代码不能阻塞蓝牙底层协议栈时序</td>
 </tr>
-</tbody></table></div>
+</tbody></table>
+</div>
+
 <p>如果只是给现有的成熟单片机产品加个手机近场配参功能，外挂串口 AT 模块最省事，不用动原来的工程架构，通过串口发几条指令就能透传数据：</p>
 <figure class="highlight c"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// MCU 通过串口初始化 BLE 透传模块的典型流程</span></span><br><span class="line"><span class="comment">// 1. 查询模块固件版本</span></span><br><span class="line">at_send(<span class="string">"AT+VER?\r\n"</span>);</span><br><span class="line"></span><br><span class="line"><span class="comment">// 2. 配置广播名称与广播间隔（单位 ms）</span></span><br><span class="line">at_send(<span class="string">"AT+NAME=ESS-GW01\r\n"</span>);</span><br><span class="line">at_send(<span class="string">"AT+ADVINT=400\r\n"</span>);</span><br><span class="line"></span><br><span class="line"><span class="comment">// 3. 配置自定义服务 UUID（具体指令视模块厂家固件而定）</span></span><br><span class="line">at_send(<span class="string">"AT+SERVUUID=0xFFF0\r\n"</span>);</span><br><span class="line"></span><br><span class="line"><span class="comment">// 4. 进入透传模式，周期性向中心设备推送传感器数据</span></span><br><span class="line">at_send(<span class="string">"AT+SEND=10,23.5,45.2\r\n"</span>);</span><br></pre></td></tr></tbody></table></figure>
 

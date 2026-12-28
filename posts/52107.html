@@ -271,14 +271,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;58575&#x2F;" title="IOS小火箭教程">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;15440&#x2F;" title="Linux命令速查手册">
   
   
-  <span class="ui-collection__initial" aria-hidden="true">I</span>
+  <span class="ui-collection__initial" aria-hidden="true">L</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">IOS小火箭教程</span>
+      <span class="ui-collection__title">Linux命令速查手册</span>
       
       
     </span>
@@ -297,6 +297,42 @@
     <span class="ui-collection__content">
       
       <span class="ui-collection__title">用ai批量生成课设报告</span>
+      
+      
+    </span>
+  
+  
+  
+</a>
+
+  
+    
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;58575&#x2F;" title="IOS小火箭教程">
+  
+  
+  <span class="ui-collection__initial" aria-hidden="true">I</span>
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">IOS小火箭教程</span>
+      
+      
+    </span>
+  
+  
+  
+</a>
+
+  
+    
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;3106&#x2F;" title="Vim技巧整理">
+  
+  
+  <span class="ui-collection__initial" aria-hidden="true">V</span>
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">Vim技巧整理</span>
       
       
     </span>
@@ -343,24 +379,6 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;3106&#x2F;" title="Vim技巧整理">
-  
-  
-  <span class="ui-collection__initial" aria-hidden="true">V</span>
-  
-    <span class="ui-collection__content">
-      
-      <span class="ui-collection__title">Vim技巧整理</span>
-      
-      
-    </span>
-  
-  
-  
-</a>
-
-  
-    
 <a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;114521&#x2F;" title="为博客搭建免费图床">
   
   
@@ -387,24 +405,6 @@
     <span class="ui-collection__content">
       
       <span class="ui-collection__title">嘉立创EDA 核心快捷键与实用技巧速查</span>
-      
-      
-    </span>
-  
-  
-  
-</a>
-
-  
-    
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;11721&#x2F;" title="图形化Git使用指南">
-  
-  
-  <span class="ui-collection__initial" aria-hidden="true">图</span>
-  
-    <span class="ui-collection__content">
-      
-      <span class="ui-collection__title">图形化Git使用指南</span>
       
       
     </span>
@@ -516,44 +516,20 @@
 <li>JavaScript 轮询 <code>GET /status</code> 获取连接状态</li>
 </ul>
 <p>连接状态由 <code>wifi_switch_task</code> 后台任务维护，通过全局变量 <code>g_captive_status</code> 暴露给 HTTP 服务。</p>
-<h3 id="3-7-WiFi-模式切换"><a href="#3-7-WiFi-模式切换" class="headerlink" title="3.7 WiFi 模式切换"></a>3.7 WiFi 模式切换</h3><p>当手机完成网页操作，开发板通过 <code>POST /config</code> 收到 SSID 和密码后，应先给 HTTP 请求回复 <code>200 OK</code>（如提示“正在连接”）并短暂延时，再由后台任务切换网络，避免直接阻塞 HTTP 服务。另外注意一旦调用 <code>wifi_softap_disable()</code> 关掉 AP，手机就会与 <code>192.168.1.1</code> 断开连接，因此 3.6 节的 <code>/status</code> 轮询仅在关闭 AP 之前或连接失败回退到 AP 后可用；如果确实需要全程实时看连接进度，需改为 AP+STA 共存模式。</p>
+<h3 id="3-7-WiFi-模式切换"><a href="#3-7-WiFi-模式切换" class="headerlink" title="3.7 WiFi 模式切换"></a>3.7 WiFi 模式切换</h3><p>当手机完成网页操作，开发板通过 <code>POST /config</code> 收到 SSID 和密码后，应先给 HTTP 请求回复 <code>200 OK</code>（如提示“正在连接”）并短暂延时，再由后台任务切换网络，避免直接阻塞 HTTP 服务。</p>
+<div class="tag-plugin colorful note" color="amber"><div class="title"><strong><p>模式切换与状态轮询注意点</p>
+</strong></div><div class="body"><p>一旦调用 <code>wifi_softap_disable()</code> 关掉 AP，手机就会与 <code>192.168.1.1</code> 断开连接，因此 3.6 节的 <code>/status</code> 轮询仅在关闭 AP 之前或连接失败回退到 AP 后可用；如果确实需要全程实时看连接进度，需改为 AP+STA 共存模式。</p></div></div>
+
 <figure class="highlight c"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br></pre></td><td class="code"><pre><span class="line"><span class="type">static</span> <span class="type">void</span> <span class="title function_">wifi_switch_task</span><span class="params">(<span class="type">void</span>* arg)</span> {</span><br><span class="line">    <span class="comment">// 1. 关闭 AP 热点和 DHCP</span></span><br><span class="line">    wifi_softap_disable();</span><br><span class="line">    <span class="class"><span class="keyword">struct</span> <span class="title">netif</span>* <span class="title">ap</span> =</span> netifapi_netif_find(<span class="string">"ap0"</span>);</span><br><span class="line">    <span class="keyword">if</span> (ap) netifapi_dhcps_stop(ap);</span><br><span class="line"></span><br><span class="line">    <span class="comment">// 2. 启用 STA 模式</span></span><br><span class="line">    <span class="keyword">if</span> (wifi_sta_enable() != ERRCODE_SUCC) {</span><br><span class="line">        <span class="comment">// 回退到 AP 模式</span></span><br><span class="line">        bsp_wifi_smart_init();</span><br><span class="line">        <span class="keyword">return</span>;</span><br><span class="line">    }</span><br><span class="line"></span><br><span class="line">    <span class="comment">// 3. 连接目标 WiFi</span></span><br><span class="line">    <span class="keyword">if</span> (bsp_wifi_start_sta_with_timeout(ssid, password, <span class="number">15000</span>) != <span class="number">0</span>) {</span><br><span class="line">        wifi_sta_disable();</span><br><span class="line">        bsp_wifi_smart_init();  <span class="comment">// 失败回退</span></span><br><span class="line">        <span class="keyword">return</span>;</span><br><span class="line">    }</span><br><span class="line">    <span class="comment">// 连接成功，状态更新为 CONNECTED</span></span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
 
 <hr>
-<h2 id="4-遇到的问题及解决方案"><a href="#4-遇到的问题及解决方案" class="headerlink" title="4. 遇到的问题及解决方案"></a>4. 遇到的问题及解决方案</h2><h3 id="问题-1：返回-HTTP-200，地址栏不跳转"><a href="#问题-1：返回-HTTP-200，地址栏不跳转" class="headerlink" title="问题 1：返回 HTTP 200，地址栏不跳转"></a>问题 1：返回 HTTP 200，地址栏不跳转</h3><p><strong>现象</strong>：手机访问 <code>baidu.com</code>，小车返回了 HTML 内容（HTTP 200），但地址栏仍显示 <code>baidu.com</code>，没有弹窗。</p>
-<p><strong>原因</strong>：浏览器以为收到的 HTML 就是 <code>baidu.com</code> 的网页内容，自然不会跳转。</p>
-<p><strong>解决</strong>：必须返回 <strong>302 Found</strong>，让浏览器主动跳转到小车的 IP 地址：</p>
-<figure class="highlight plaintext"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">HTTP/1.1 302 Found</span><br><span class="line">Location: http://192.168.1.1/</span><br></pre></td></tr></tbody></table></figure>
+<h2 id="4-遇到的问题及解决方案"><a href="#4-遇到的问题及解决方案" class="headerlink" title="4. 遇到的问题及解决方案"></a>4. 遇到的问题及解决方案</h2><div class="tag-plugin colorful folders"><details class="folder" index="0"><summary><p>问题 1：返回 HTTP 200，地址栏不跳转</p>
+</summary><div class="body"><p><strong>现象</strong>：手机访问 <code>baidu.com</code>，小车返回了 HTML 内容（HTTP 200），但地址栏仍显示 <code>baidu.com</code>，没有弹窗。</p><p><strong>原因</strong>：浏览器以为收到的 HTML 就是 <code>baidu.com</code> 的网页内容，自然不会跳转。</p><p><strong>解决</strong>：必须返回 <strong>302 Found</strong>，让浏览器主动跳转到小车的 IP 地址：</p><figure class="highlight plaintext"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">HTTP/1.1 302 Found</span><br><span class="line">Location: http://192.168.1.1/</span><br></pre></td></tr></tbody></table></figure></div></details><details class="folder" index="1"><summary><p>问题 2：DNS 劫持后，连直接访问 192.168.1.1 也被 302</p>
+</summary><div class="body"><p><strong>现象</strong>：加了全局 302 后，用户在浏览器地址栏输入 <code>192.168.1.1</code> 也会触发重定向，页面无法显示。</p><p><strong>原因</strong>：没有区分”DNS 劫持过来的流量”和”用户直接访问小车 IP 的流量”。</p><p><strong>解决</strong>：检查 HTTP 请求头中的 <code>Host</code> 字段。只有当 <code>Host</code> 是小车 IP 时，才走正常路由：</p><figure class="highlight c"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">if</span> (<span class="built_in">strstr</span>(buf, <span class="string">"Host: 192.168.1.1"</span>) == <span class="literal">NULL</span>) {</span><br><span class="line">    <span class="comment">// 这是 DNS 劫持流量 → 302 重定向</span></span><br><span class="line">} <span class="keyword">else</span> {</span><br><span class="line">    <span class="comment">// 这是直接访问 → 正常处理</span></span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure></div></details><details class="folder" index="2"><summary><p>问题 3：DHCP 没有下发网关（最隐蔽）</p>
+</summary><div class="body"><p><strong>现象</strong>：手机 WiFi 详情里”路由器/网关”显示 <code>0.0.0.0</code>，系统完全不发起 Captive Portal 探测。串口日志中没有 DNS 查询和 HTTP 请求。</p><p><strong>根因分析</strong>：</p><p>手机连接 WiFi 后，操作系统会检查：</p><ol><li>是否拿到了 IP 地址？</li><li>是否拿到了**网关（Router）**和 <strong>DNS</strong>？</li></ol><p>如果网关是 <code>0.0.0.0</code>，系统认为这是一个”没有互联网能力的局域网设备”，直接静默处理，<strong>绝不弹窗</strong>。</p><p>lwIP 的 DHCP 服务器默认<strong>不下发网关</strong>（<code>LWIP_DHCPS_GW</code> 默认为 0），导致 DHCP Offer/ACK 报文中没有 Router 选项。</p><p><strong>排查曲折</strong>：</p><ul><li><p>第一次：在 <code>bsp_wifi.c</code> 里加 <code>#define CONFIG_DHCPS_GW 1</code> → <strong>无效</strong><br>原因：C 宏只在定义它的 <code>.c</code> 编译单元内有效，<code>dhcps.c</code> 编译时看不到。</p></li><li><p>第二次：改到 <code>lwipopts.h</code> → <strong>仍无效</strong><br>原因：CMake 中 <code>LWIP_CONFIG_FILE</code> 被硬编码为 <code>"lwip/lwipopts_default.h"</code>，<code>lwipopts.h</code> 根本没被 lwIP 源文件包含。</p></li><li><p><strong>最终解决</strong>：在 <code>lwipopts_default.h</code> 中直接定义 <code>#define CONFIG_DHCPS_GW 1</code>（不同 SDK 版本目录略有差异，可用 <code>find . -name lwipopts_default.h</code> 快速定位）。<br>这个文件是实际被 <code>LWIP_CONFIG_FILE</code> 指定的配置文件，所有 lwIP 源文件都能看到。</p></li></ul><p><strong><code>lwipopts_default.h</code> 中的关键逻辑</strong>：</p><figure class="highlight c"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">#<span class="keyword">if</span> defined (CONFIG_DHCPS_GW)</span></span><br><span class="line"><span class="meta">#<span class="keyword">ifndef</span> LWIP_DHCPS_GW</span></span><br><span class="line"><span class="meta">#<span class="keyword">define</span> LWIP_DHCPS_GW 1    <span class="comment">// 下发网关</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">endif</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">else</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">ifndef</span> LWIP_DHCPS_GW</span></span><br><span class="line"><span class="meta">#<span class="keyword">define</span> LWIP_DHCPS_GW 0    <span class="comment">// 默认关闭</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">endif</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">endif</span></span></span><br></pre></td></tr></tbody></table></figure><p>当 <code>LWIP_DHCPS_GW = 1</code> 后，<code>dhcps.c</code> 在构造 DHCP Offer/ACK 时就会加入 Router 选项（Option 3），地址为 AP 接口的 IP（<code>192.168.1.1</code>）。同时 <code>LWIP_DHCPS_DNS_OPTION</code> 会确保 DNS 服务器也下发为 <code>192.168.1.1</code>。</p></div></details></div>
 
-<h3 id="问题-2：DNS-劫持后，连直接访问-192-168-1-1-也被-302"><a href="#问题-2：DNS-劫持后，连直接访问-192-168-1-1-也被-302" class="headerlink" title="问题 2：DNS 劫持后，连直接访问 192.168.1.1 也被 302"></a>问题 2：DNS 劫持后，连直接访问 192.168.1.1 也被 302</h3><p><strong>现象</strong>：加了全局 302 后，用户在浏览器地址栏输入 <code>192.168.1.1</code> 也会触发重定向，页面无法显示。</p>
-<p><strong>原因</strong>：没有区分”DNS 劫持过来的流量”和”用户直接访问小车 IP 的流量”。</p>
-<p><strong>解决</strong>：检查 HTTP 请求头中的 <code>Host</code> 字段。只有当 <code>Host</code> 是小车 IP 时，才走正常路由：</p>
-<figure class="highlight c"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">if</span> (<span class="built_in">strstr</span>(buf, <span class="string">"Host: 192.168.1.1"</span>) == <span class="literal">NULL</span>) {</span><br><span class="line">    <span class="comment">// 这是 DNS 劫持流量 → 302 重定向</span></span><br><span class="line">} <span class="keyword">else</span> {</span><br><span class="line">    <span class="comment">// 这是直接访问 → 正常处理</span></span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
-
-<h3 id="问题-3：DHCP-没有下发网关（最隐蔽）"><a href="#问题-3：DHCP-没有下发网关（最隐蔽）" class="headerlink" title="问题 3：DHCP 没有下发网关（最隐蔽）"></a>问题 3：DHCP 没有下发网关（最隐蔽）</h3><p><strong>现象</strong>：手机 WiFi 详情里”路由器/网关”显示 <code>0.0.0.0</code>，系统完全不发起 Captive Portal 探测。串口日志中没有 DNS 查询和 HTTP 请求。</p>
-<p><strong>根因分析</strong>：</p>
-<p>手机连接 WiFi 后，操作系统会检查：</p>
-<ol>
-<li>是否拿到了 IP 地址？</li>
-<li>是否拿到了**网关（Router）**和 <strong>DNS</strong>？</li>
-</ol>
-<p>如果网关是 <code>0.0.0.0</code>，系统认为这是一个”没有互联网能力的局域网设备”，直接静默处理，<strong>绝不弹窗</strong>。</p>
-<p>lwIP 的 DHCP 服务器默认<strong>不下发网关</strong>（<code>LWIP_DHCPS_GW</code> 默认为 0），导致 DHCP Offer/ACK 报文中没有 Router 选项。</p>
-<p><strong>排查曲折</strong>：</p>
-<ul>
-<li><p>第一次：在 <code>bsp_wifi.c</code> 里加 <code>#define CONFIG_DHCPS_GW 1</code> → <strong>无效</strong><br>原因：C 宏只在定义它的 <code>.c</code> 编译单元内有效，<code>dhcps.c</code> 编译时看不到。</p>
-</li>
-<li><p>第二次：改到 <code>lwipopts.h</code> → <strong>仍无效</strong><br>原因：CMake 中 <code>LWIP_CONFIG_FILE</code> 被硬编码为 <code>"lwip/lwipopts_default.h"</code>，<code>lwipopts.h</code> 根本没被 lwIP 源文件包含。</p>
-</li>
-<li><p><strong>最终解决</strong>：在 <code>lwipopts_default.h</code> 中直接定义 <code>#define CONFIG_DHCPS_GW 1</code>（不同 SDK 版本目录略有差异，可用 <code>find . -name lwipopts_default.h</code> 快速定位）。<br>这个文件是实际被 <code>LWIP_CONFIG_FILE</code> 指定的配置文件，所有 lwIP 源文件都能看到。</p>
-</li>
-</ul>
-<p><strong><code>lwipopts_default.h</code> 中的关键逻辑</strong>：</p>
-<figure class="highlight c"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">#<span class="keyword">if</span> defined (CONFIG_DHCPS_GW)</span></span><br><span class="line"><span class="meta">#<span class="keyword">ifndef</span> LWIP_DHCPS_GW</span></span><br><span class="line"><span class="meta">#<span class="keyword">define</span> LWIP_DHCPS_GW 1    <span class="comment">// 下发网关</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">endif</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">else</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">ifndef</span> LWIP_DHCPS_GW</span></span><br><span class="line"><span class="meta">#<span class="keyword">define</span> LWIP_DHCPS_GW 0    <span class="comment">// 默认关闭</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">endif</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">endif</span></span></span><br></pre></td></tr></tbody></table></figure>
-
-<p>当 <code>LWIP_DHCPS_GW = 1</code> 后，<code>dhcps.c</code> 在构造 DHCP Offer/ACK 时就会加入 Router 选项（Option 3），地址为 AP 接口的 IP（<code>192.168.1.1</code>）。同时 <code>LWIP_DHCPS_DNS_OPTION</code> 会确保 DNS 服务器也下发为 <code>192.168.1.1</code>。</p>
 <hr>
-<h2 id="5-关键配置项汇总"><a href="#5-关键配置项汇总" class="headerlink" title="5. 关键配置项汇总"></a>5. 关键配置项汇总</h2><div class="md-table-scroll"><table>
+<h2 id="5-关键配置项汇总"><a href="#5-关键配置项汇总" class="headerlink" title="5. 关键配置项汇总"></a>5. 关键配置项汇总</h2><div class="tag-plugin table table-wrap"><table>
 <thead>
 <tr>
 <th>配置项</th>
@@ -601,7 +577,9 @@
 <td><code>2</code></td>
 <td>客户端 IP 从 <code>192.168.1.2</code> 开始分配</td>
 </tr>
-</tbody></table></div>
+</tbody></table>
+</div>
+
 <hr>
 <h2 id="6-调试技巧"><a href="#6-调试技巧" class="headerlink" title="6. 调试技巧"></a>6. 调试技巧</h2><h3 id="查看手机是否拿到网关"><a href="#查看手机是否拿到网关" class="headerlink" title="查看手机是否拿到网关"></a>查看手机是否拿到网关</h3><p>手机连接 <code>WS63_Robot</code> 后，在 WiFi 详情中查看：</p>
 <ul>
@@ -625,13 +603,13 @@
 <li><strong>302 重定向</strong>：把劫持流量引导到配置页面</li>
 <li><strong>DHCP 网关下发</strong>：这是最容易被忽略的一点——手机必须拿到网关和 DNS，系统才会发起探测</li>
 </ol>
-<p>如果只做了前两点而第三点缺失，结果就是：手机静默连接，没有任何弹窗，用户必须手动打开浏览器输入 IP 才能配网——体验大打折扣。</p>
+<div class="tag-plugin colorful note" color="warning"><div class="title">核心避坑</div><div class="body"><p>如果只做了前两点而第三点缺失，手机只会静默连接，不会自动弹出配网页面，用户必须手动打开浏览器输入 IP 才能配网。</p></div></div>
 
 
 
 
 </article>
-<div class="article-tags slide-up"><a class="tag" href="/tags/%E7%89%A9%E8%81%94%E7%BD%91/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>物联网</a><a class="tag" href="/tags/Hi3863/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>Hi3863</a><a class="tag" href="/tags/WS63/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>WS63</a><a class="tag" href="/tags/WiFi/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>WiFi</a><a class="tag" href="/tags/AP/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>AP</a><a class="tag" href="/tags/%E9%85%8D%E7%BD%91/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>配网</a><a class="tag" href="/tags/Captive-Portal/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>Captive Portal</a><a class="tag" href="/tags/%E5%BC%BA%E5%88%B6%E9%97%A8%E6%88%B7/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>强制门户</a><a class="tag" href="/tags/LiteOS/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>LiteOS</a><a class="tag" href="/tags/lwIP/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>lwIP</a></div>
+<div class="article-tags slide-up"><a class="tag" href="/tags/%E7%89%A9%E8%81%94%E7%BD%91/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>物联网</a><a class="tag" href="/tags/Hi3863/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>Hi3863</a><a class="tag" href="/tags/WS63/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>WS63</a><a class="tag" href="/tags/LiteOS/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>LiteOS</a><a class="tag" href="/tags/WiFi/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>WiFi</a><a class="tag" href="/tags/AP/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>AP</a><a class="tag" href="/tags/%E9%85%8D%E7%BD%91/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>配网</a><a class="tag" href="/tags/Captive-Portal/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>Captive Portal</a><a class="tag" href="/tags/%E5%BC%BA%E5%88%B6%E9%97%A8%E6%88%B7/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>强制门户</a><a class="tag" href="/tags/lwIP/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>lwIP</a></div>
 
 
   <div class="article-share slide-up" id="share">
@@ -686,7 +664,7 @@
       <button type="button" class="cap-action ui-interactive card-hover card-hover--spotlight" data-shell-action="toggle-toc" aria-label="Toggle table of contents" aria-pressed="false"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6h11m-11 6h11m-11 6h11M4 6h1v4m-1 0h2m0 8H4c0-1 2-2 2-3s-1-1.5-2-1"/></svg></span></button>
     </div>
   
-  <div class="widget-body"><ol class="toc ui-collection-adapter"><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#1-%E4%BB%80%E4%B9%88%E6%98%AF%E5%BC%BA%E5%88%B6%E9%97%A8%E6%88%B7"><span class="toc-text">1. 什么是强制门户</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#2-%E6%95%B4%E4%BD%93%E6%9E%B6%E6%9E%84"><span class="toc-text">2. 整体架构</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#3-%E4%BB%A3%E7%A0%81%E5%AE%9E%E7%8E%B0"><span class="toc-text">3. 代码实现</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#3-1-%E5%BC%BA%E5%88%B6%E5%90%AF%E5%8A%A8-AP-%E6%A8%A1%E5%BC%8F"><span class="toc-text">3.1 强制启动 AP 模式</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#3-2-AP-%E7%BD%91%E7%BB%9C%E6%8E%A5%E5%8F%A3%E9%85%8D%E7%BD%AE"><span class="toc-text">3.2 AP 网络接口配置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#3-3-Captive-Portal-%E6%9C%8D%E5%8A%A1%E5%88%9D%E5%A7%8B%E5%8C%96"><span class="toc-text">3.3 Captive Portal 服务初始化</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#3-4-DNS-%E5%8A%AB%E6%8C%81"><span class="toc-text">3.4 DNS 劫持</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#3-5-HTTP-%E8%B7%AF%E7%94%B1%E4%B8%8E-302-%E9%87%8D%E5%AE%9A%E5%90%91"><span class="toc-text">3.5 HTTP 路由与 302 重定向</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9AHost-%E5%A4%B4%E6%A3%80%E6%9F%A5"><span class="toc-text">第一步：Host 头检查</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%BA%8C%E6%AD%A5%EF%BC%9A%E8%AF%B7%E6%B1%82%E5%88%86%E5%8F%91"><span class="toc-text">第二步：请求分发</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#3-6-%E9%85%8D%E7%BD%91%E9%A1%B5%E9%9D%A2%E4%B8%8E%E7%8A%B6%E6%80%81%E8%BD%AE%E8%AF%A2"><span class="toc-text">3.6 配网页面与状态轮询</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#3-7-WiFi-%E6%A8%A1%E5%BC%8F%E5%88%87%E6%8D%A2"><span class="toc-text">3.7 WiFi 模式切换</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#4-%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98%E5%8F%8A%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88"><span class="toc-text">4. 遇到的问题及解决方案</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E9%97%AE%E9%A2%98-1%EF%BC%9A%E8%BF%94%E5%9B%9E-HTTP-200%EF%BC%8C%E5%9C%B0%E5%9D%80%E6%A0%8F%E4%B8%8D%E8%B7%B3%E8%BD%AC"><span class="toc-text">问题 1：返回 HTTP 200，地址栏不跳转</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E9%97%AE%E9%A2%98-2%EF%BC%9ADNS-%E5%8A%AB%E6%8C%81%E5%90%8E%EF%BC%8C%E8%BF%9E%E7%9B%B4%E6%8E%A5%E8%AE%BF%E9%97%AE-192-168-1-1-%E4%B9%9F%E8%A2%AB-302"><span class="toc-text">问题 2：DNS 劫持后，连直接访问 192.168.1.1 也被 302</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E9%97%AE%E9%A2%98-3%EF%BC%9ADHCP-%E6%B2%A1%E6%9C%89%E4%B8%8B%E5%8F%91%E7%BD%91%E5%85%B3%EF%BC%88%E6%9C%80%E9%9A%90%E8%94%BD%EF%BC%89"><span class="toc-text">问题 3：DHCP 没有下发网关（最隐蔽）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#5-%E5%85%B3%E9%94%AE%E9%85%8D%E7%BD%AE%E9%A1%B9%E6%B1%87%E6%80%BB"><span class="toc-text">5. 关键配置项汇总</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#6-%E8%B0%83%E8%AF%95%E6%8A%80%E5%B7%A7"><span class="toc-text">6. 调试技巧</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E6%9F%A5%E7%9C%8B%E6%89%8B%E6%9C%BA%E6%98%AF%E5%90%A6%E6%8B%BF%E5%88%B0%E7%BD%91%E5%85%B3"><span class="toc-text">查看手机是否拿到网关</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E4%B8%B2%E5%8F%A3%E6%97%A5%E5%BF%97%E8%A7%82%E5%AF%9F%E7%82%B9"><span class="toc-text">串口日志观察点</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E6%89%8B%E5%8A%A8%E6%B5%8B%E8%AF%95"><span class="toc-text">手动测试</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#7-%E5%AE%9E%E7%8E%B0%E8%A6%81%E7%82%B9"><span class="toc-text">7. 实现要点</span></a></li></ol></div>
+  <div class="widget-body"><ol class="toc ui-collection-adapter"><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#1-%E4%BB%80%E4%B9%88%E6%98%AF%E5%BC%BA%E5%88%B6%E9%97%A8%E6%88%B7"><span class="toc-text">1. 什么是强制门户</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#2-%E6%95%B4%E4%BD%93%E6%9E%B6%E6%9E%84"><span class="toc-text">2. 整体架构</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#3-%E4%BB%A3%E7%A0%81%E5%AE%9E%E7%8E%B0"><span class="toc-text">3. 代码实现</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#3-1-%E5%BC%BA%E5%88%B6%E5%90%AF%E5%8A%A8-AP-%E6%A8%A1%E5%BC%8F"><span class="toc-text">3.1 强制启动 AP 模式</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#3-2-AP-%E7%BD%91%E7%BB%9C%E6%8E%A5%E5%8F%A3%E9%85%8D%E7%BD%AE"><span class="toc-text">3.2 AP 网络接口配置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#3-3-Captive-Portal-%E6%9C%8D%E5%8A%A1%E5%88%9D%E5%A7%8B%E5%8C%96"><span class="toc-text">3.3 Captive Portal 服务初始化</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#3-4-DNS-%E5%8A%AB%E6%8C%81"><span class="toc-text">3.4 DNS 劫持</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#3-5-HTTP-%E8%B7%AF%E7%94%B1%E4%B8%8E-302-%E9%87%8D%E5%AE%9A%E5%90%91"><span class="toc-text">3.5 HTTP 路由与 302 重定向</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9AHost-%E5%A4%B4%E6%A3%80%E6%9F%A5"><span class="toc-text">第一步：Host 头检查</span></a></li><li class="toc-item toc-level-4"><a class="toc-link ui-interactive" href="#%E7%AC%AC%E4%BA%8C%E6%AD%A5%EF%BC%9A%E8%AF%B7%E6%B1%82%E5%88%86%E5%8F%91"><span class="toc-text">第二步：请求分发</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#3-6-%E9%85%8D%E7%BD%91%E9%A1%B5%E9%9D%A2%E4%B8%8E%E7%8A%B6%E6%80%81%E8%BD%AE%E8%AF%A2"><span class="toc-text">3.6 配网页面与状态轮询</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#3-7-WiFi-%E6%A8%A1%E5%BC%8F%E5%88%87%E6%8D%A2"><span class="toc-text">3.7 WiFi 模式切换</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#4-%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98%E5%8F%8A%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88"><span class="toc-text">4. 遇到的问题及解决方案</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#5-%E5%85%B3%E9%94%AE%E9%85%8D%E7%BD%AE%E9%A1%B9%E6%B1%87%E6%80%BB"><span class="toc-text">5. 关键配置项汇总</span></a></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#6-%E8%B0%83%E8%AF%95%E6%8A%80%E5%B7%A7"><span class="toc-text">6. 调试技巧</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E6%9F%A5%E7%9C%8B%E6%89%8B%E6%9C%BA%E6%98%AF%E5%90%A6%E6%8B%BF%E5%88%B0%E7%BD%91%E5%85%B3"><span class="toc-text">查看手机是否拿到网关</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E4%B8%B2%E5%8F%A3%E6%97%A5%E5%BF%97%E8%A7%82%E5%AF%9F%E7%82%B9"><span class="toc-text">串口日志观察点</span></a></li><li class="toc-item toc-level-3"><a class="toc-link ui-interactive" href="#%E6%89%8B%E5%8A%A8%E6%B5%8B%E8%AF%95"><span class="toc-text">手动测试</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link ui-interactive" href="#7-%E5%AE%9E%E7%8E%B0%E8%A6%81%E7%82%B9"><span class="toc-text">7. 实现要点</span></a></li></ol></div>
   <div class="widget-footer"><a class="top ui-interactive" onclick="util.scrollTop()"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" d="M20.536 3.464C22 4.93 22 7.286 22 12s0 7.071-1.465 8.535C19.072 22 16.714 22 12 22s-7.071 0-8.536-1.465C2 19.072 2 16.714 2 12s0-7.071 1.464-8.536C4.93 2 7.286 2 12 2s7.071 0 8.535 1.464" opacity=".5"/><path fill="currentColor" d="M9.53 12.03a.75.75 0 0 1-1.06-1.06l3-3a.75.75 0 0 1 1.06 0l3 3a.75.75 0 1 1-1.06 1.06L12 9.56z"/><path fill="currentColor" d="M9.53 16.03a.75.75 0 0 1-1.06-1.06l3-3a.75.75 0 0 1 1.06 0l3 3a.75.75 0 1 1-1.06 1.06L12 13.56z"/></svg></span><span>回到顶部</span></a><a class="buttom ui-interactive" onclick="util.scrollComment()"><span class="ui-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --><path fill="currentColor" d="m13.629 20.472l-.542.916c-.483.816-1.69.816-2.174 0l-.542-.916c-.42-.71-.63-1.066-.968-1.262c-.338-.197-.763-.204-1.613-.219c-1.256-.021-2.043-.098-2.703-.372a5 5 0 0 1-2.706-2.706C2 14.995 2 13.83 2 11.5v-1c0-3.273 0-4.91.737-6.112a5 5 0 0 1 1.65-1.651C5.59 2 7.228 2 10.5 2h3c3.273 0 4.91 0 6.113.737a5 5 0 0 1 1.65 1.65C22 5.59 22 7.228 22 10.5v1c0 2.33 0 3.495-.38 4.413a5 5 0 0 1-2.707 2.706c-.66.274-1.447.35-2.703.372c-.85.015-1.275.022-1.613.219c-.338.196-.548.551-.968 1.262" opacity=".5"/><path fill="currentColor" d="M7.25 9A.75.75 0 0 1 8 8.25h8a.75.75 0 0 1 0 1.5H8A.75.75 0 0 1 7.25 9m0 3.5a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 0 1.5H8a.75.75 0 0 1-.75-.75"/></svg></span><span>参与讨论</span></a></div>
 </widget>
 

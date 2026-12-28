@@ -696,9 +696,8 @@
 <li>十进制：<code>10</code></li>
 <li>八进制：<code>012</code></li>
 <li>十六进制：<code>0xA</code></li>
-<li><strong>注意：C89/C99（及计算机二级考试环境）不支持二进制字面量（C23 与 GCC 扩展支持 <code>0b</code> 前缀）。</strong></li>
 </ul>
-</li>
+<div class="tag-plugin colorful note" color="warning"><div class="title">注意</div><div class="body"><p>C89/C99 及计算机二级考试环境不支持二进制字面量，C23 与 GCC 扩展支持 <code>0b</code> 前缀。</p></div></div></li>
 <li>类型：<ul>
 <li><code>int</code> (4 字节)</li>
 <li><code>short</code>（2 字节）</li>
@@ -944,7 +943,7 @@
 </li>
 </ul>
 <hr>
-<h2 id="第七章-指针"><a href="#第七章-指针" class="headerlink" title="第七章 指针"></a>第七章 指针</h2><h3 id="指针常见用法"><a href="#指针常见用法" class="headerlink" title="指针常见用法"></a>指针常见用法</h3><div class="md-table-scroll"><table>
+<h2 id="第七章-指针"><a href="#第七章-指针" class="headerlink" title="第七章 指针"></a>第七章 指针</h2><h3 id="指针常见用法"><a href="#指针常见用法" class="headerlink" title="指针常见用法"></a>指针常见用法</h3><div class="tag-plugin table table-compact"><table>
 <thead>
 <tr>
 <th><strong>声明</strong></th>
@@ -1019,7 +1018,9 @@
 <td><code>int (*p)()</code></td>
 <td>指针 p，指向函数 (形参=int, 返回=int)</td>
 </tr>
-</tbody></table></div>
+</tbody></table>
+</div>
+
 <hr>
 <h2 id="第八章-数组"><a href="#第八章-数组" class="headerlink" title="第八章 数组"></a>第八章 数组</h2><ul>
 <li><p><strong>数组定义</strong></p>
@@ -1091,15 +1092,11 @@
 <td>比较字符串</td>
 </tr>
 </tbody></table></div>
-<ul>
-<li>注意：<ul>
-<li><code>strlen()</code> 返回值是 <code>size_t</code>（无符号整型），表示字符串的长度，即字符串中字符的个数，遇到’\0’之后就不再数了，即不包括 <code>'\0'</code>。</li>
-<li><code>strcmp()</code> 返回值是 <code>int</code> 类型，表示两个字符串的比较结果，返回值小于 0 表示第一个字符串小于第二个字符串，返回值大于 0 表示第一个字符串大于第二个字符串，返回值等于 0 表示两个字符串相等。</li>
-</ul>
 </li>
 </ul>
-</li>
-</ul>
+<div class="tag-plugin colorful note" color="warning"><div class="title"><strong><p>字符串函数易错点</p>
+</strong></div><div class="body"><ul><li><code>strlen()</code> 返回值是 <code>size_t</code>（无符号整型），表示字符串的长度，即字符个数，遇到 <code>'\0'</code> 后不再计数（不包括 <code>'\0'</code>）。</li><li><code>strcmp()</code> 返回值是 <code>int</code> 类型，小于 <code>0</code> 表示前者小于后者，大于 <code>0</code> 表示前者大于后者，等于 <code>0</code> 表示两个字符串相等。</li></ul></div></div>
+
 <hr>
 <h2 id="第十章-结构体与共用体"><a href="#第十章-结构体与共用体" class="headerlink" title="第十章 结构体与共用体"></a>第十章 结构体与共用体</h2><ul>
 <li><p><strong>结构体</strong></p>

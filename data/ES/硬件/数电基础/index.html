@@ -845,30 +845,20 @@
   </div></div>
 <article class="md-text content slide-up"><h2 id="数制和码制"><a href="#数制和码制" class="headerlink" title="数制和码制"></a>数制和码制</h2><p>数制（Number System）是表示数字的规则体系，它主要由<strong>基数（Radix）<strong>和</strong>数码（Digit）<strong>两个基本要素构成。在多位数中，每个位置的数码都对应一个</strong>权（Weight）</strong>，数值的大小由各位数码与其权值的乘积之和决定。</p>
 <h3 id="1-常见数制"><a href="#1-常见数制" class="headerlink" title="1. 常见数制"></a>1. 常见数制</h3><p>为了清晰地比较，我们将各个数制的核心要素和特点进行结构化展示。</p>
-<p><strong>1. 十进制 (Decimal, D)</strong></p>
-<ul>
-<li>基数: 10</li>
-<li>数码: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9</li>
-<li>特点: 日常生活中最常用的计数系统，规则为“逢十进一”。</li>
-</ul>
-<p><strong>2. 二进制 (Binary, B)</strong></p>
-<ul>
-<li>基数: 2</li>
-<li>数码: 0, 1</li>
-<li>特点: 数字电路和计算机系统的基础。其运算规则为“逢二进一”。缺点是表示数值时位数通常很长，不便于人类读写。</li>
-</ul>
-<p><strong>3. 八进制 (Octal, O)</strong></p>
-<ul>
-<li>基数: 8 (即 2³)</li>
-<li>数码: 0, 1, 2, 3, 4, 5, 6, 7</li>
-<li>特点: 作为二进制数的一种紧凑表示形式。<strong>每一位八进制数可以精确地等效于三位二进制数</strong>（例如：(7)₈ = (111)₂），从而简化了二进制数据的书写和阅读</li>
-</ul>
-<p><strong>4. 十六进制 (Hexadecimal, H)</strong></p>
-<ul>
-<li>基数: 16 (即 2⁴)</li>
-<li>数码: 0-9 以及 A, B, C, D, E, F (分别代表10到15)</li>
-<li>特点: 计算机领域最常用的二进制紧凑表示法。<strong>每一位十六进制数可以精确地等效于四位二进制数</strong>（例如：(F)₁₆ = (1111)₂），是目前表示二进制数据最主流、最高效的方式</li>
-</ul>
+<div class="tag-plugin grid" bg="card" style="grid-template-columns: repeat(2, 1fr);"><div class="cell card-hover card-hover--spotlight card-hover--tilt" style="">
+    <p><strong>1. 十进制 (Decimal, D)</strong></p><ul><li>基数: 10</li><li>数码: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9</li><li>特点: 日常生活中最常用的计数系统，规则为“逢十进一”。</li></ul>
+    </div>
+    <div class="cell card-hover card-hover--spotlight card-hover--tilt" style="">
+    <p><strong>2. 二进制 (Binary, B)</strong></p><ul><li>基数: 2</li><li>数码: 0, 1</li><li>特点: 数字电路和计算机系统的基础。其运算规则为“逢二进一”。缺点是表示数值时位数通常很长，不便于人类读写。</li></ul>
+    </div>
+    <div class="cell card-hover card-hover--spotlight card-hover--tilt" style="">
+    <p><strong>3. 八进制 (Octal, O)</strong></p><ul><li>基数: 8 (即 2³)</li><li>数码: 0, 1, 2, 3, 4, 5, 6, 7</li><li>特点: 作为二进制数的一种紧凑表示形式。<strong>每一位八进制数可以精确地等效于三位二进制数</strong>（例如：(7)₈ = (111)₂），从而简化了二进制数据的书写和阅读。</li></ul>
+    </div>
+    <div class="cell card-hover card-hover--spotlight card-hover--tilt" style="">
+    <p><strong>4. 十六进制 (Hexadecimal, H)</strong></p><ul><li>基数: 16 (即 2⁴)</li><li>数码: 0-9 以及 A, B, C, D, E, F (分别代表10到15)</li><li>特点: 计算机领域最常用的二进制紧凑表示法。<strong>每一位十六进制数可以精确地等效于四位二进制数</strong>（例如：(F)₁₆ = (1111)₂），是目前表示二进制数据最主流、最高效的方式。</li></ul>
+    </div>
+    </div>
+
 <h3 id="2-不同数制的转换"><a href="#2-不同数制的转换" class="headerlink" title="2. 不同数制的转换"></a>2. 不同数制的转换</h3><h4 id="1-n进制-→-十进制"><a href="#1-n进制-→-十进制" class="headerlink" title="1. n进制 → 十进制"></a>1. n进制 → 十进制</h4><p>将任意进制数的每一位数值乘以其对应的权（基数的相应次幂），然后将所有乘积相加，即可得到其等值的十进制数。</p>
 <ul>
 <li><p><strong>二进制转十进制</strong><br>(11011.101)₂ = 1×2⁴ + 1×2³ + 0×2² + 1×2¹ + 1×2⁰ + 1×2⁻¹ + 0×2⁻² + 1×2⁻³ = 16 + 8 + 0 + 2 + 1 + 0.5 + 0 + 0.125 = (27.625)₁₀</p>
@@ -1128,12 +1118,13 @@
 <h2 id="门电路"><a href="#门电路" class="headerlink" title="门电路"></a>门电路</h2><p>用以实现基本逻辑运算和复合逻辑运算的单元电路称为<strong>门电路</strong></p>
 <p>将实现与逻辑运算的单元电路称为与门电路,将实现或逻辑运算的单元电路称为或门电路,将实现非逻辑运算的单元电路称为非门电路(也称为反相器)。</p>
 <h3 id="软件推荐"><a href="#软件推荐" class="headerlink" title="软件推荐"></a>软件推荐</h3><p>为了学习这些门电路，我们可以使用数字电路仿真软件，对这些门电路进行仿真加深理解。</p>
-<p>官方网站：<a target="_blank" rel="noopener" href="https://github.com/hneemann/Digital" data-md-link=""><span class="md-link-icon ui-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="currentColor"><g opacity=".5"><path d="M19.7388 4.26118C17.0572 1.57961 12.7095 1.57961 10.0279 4.26118L9.30707 4.98203C9.01418 5.27492 9.01418 5.7498 9.30707 6.04269C9.59997 6.33558 10.0748 6.33558 10.3677 6.04269L11.0886 5.32184C13.1844 3.22605 16.5823 3.22605 18.6781 5.32184C20.7739 7.41763 20.7739 10.8156 18.6781 12.9114L17.9573 13.6322C17.6644 13.9251 17.6644 14.4 17.9573 14.6929C18.2502 14.9858 18.725 14.9858 19.0179 14.6929L19.7388 13.972C22.4203 11.2905 22.4203 6.94276 19.7388 4.26118Z"></path><path d="M6.04269 9.30707C6.33558 9.59997 6.33558 10.0748 6.04269 10.3677L5.32184 11.0886C3.22605 13.1844 3.22605 16.5823 5.32184 18.6781C7.41763 20.7739 10.8156 20.7739 12.9114 18.6781L13.6322 17.9573C13.9251 17.6644 14.4 17.6644 14.6929 17.9573C14.9858 18.2501 14.9858 18.725 14.6929 19.0179L13.972 19.7388C11.2905 22.4203 6.94276 22.4203 4.26118 19.7388C1.57961 17.0572 1.57961 12.7095 4.26118 10.0279L4.98203 9.30707C5.27492 9.01418 5.7498 9.01418 6.04269 9.30707Z"></path></g><path d="M14.6933 9.30707C14.9862 9.59997 14.9862 10.0748 14.6933 10.3677L10.3682 14.6928C10.0753 14.9857 9.60045 14.9857 9.30756 14.6928C9.01467 14.3999 9.01467 13.9251 9.30756 13.6322L13.6327 9.30707C13.9255 9.01418 14.4004 9.01418 14.6933 9.30707Z"></path></g></svg></span>https://github.com/hneemann/Digital</a></p>
+<a class="tag-plugin colorful button" color="theme" title="获取 Digital 仿真软件" target="_blank" rel="noopener" href="https://github.com/hneemann/Digital"><svg class="icon" viewBox="0 0 1 1" data-icon="default:github" aria-hidden="true"></svg><span>获取 Digital 仿真软件</span></a>
+
 <p>安装完成后打开digital，看到如下页面即安装成功：</p>
 <p><img class="lazy" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAABGdBTUEAALGPC/xhBQAAADhlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAAqACAAQAAAABAAAAAaADAAQAAAABAAAAAQAAAADa6r/EAAAAC0lEQVQIHWNgAAIAAAUAAY27m/MAAAAASUVORK5CYII=" data-src="https://image.skyforever.top/blog/2025/10/1f7039e31c8250dfe82a71c02503786c.png" alt="软件界面" onerror="this.onerror&#x3D;null;this.src&#x3D;&quot;&#x2F;images&#x2F;stellar-error.491ee870f4940739.svg&quot;"></p>
 <p>门电路是实现基本逻辑运算的物理电子单元。根据其技术实现和逻辑功能，可以从不同维度进行分类</p>
 <h3 id="1-按实现技术分类"><a href="#1-按实现技术分类" class="headerlink" title="1. 按实现技术分类"></a>1. 按实现技术分类</h3><p>数字电路从早期的<strong>分立元件</strong>（如单个二极管、三极管）发展到今天的<strong>集成电路 (IC)</strong>，其中所有元件都制作在一块半导体芯片上。在集成电路技术中，主要有两种主流的逻辑门系列：</p>
-<div class="md-table-scroll"><table>
+<div class="tag-plugin table table-wrap"><table>
 <thead>
 <tr>
 <th align="left">特性</th>
@@ -1161,8 +1152,11 @@
 <td align="left">逐渐淘汰</td>
 <td align="left"><strong>当今数字集成电路的绝对主流技术</strong></td>
 </tr>
-</tbody></table></div>
-<p><strong>结论：</strong> 尽管早期的TTL电路在速度上有优势，但其高功耗的致命缺点限制了集成规模。CMOS技术凭借其<strong>极低功耗</strong>的巨大优势，实现了极高的集成度，并且随着工艺进步，其速度也得到了极大提升，最终成为现代数字电子技术的基础。</p>
+</tbody></table>
+</div>
+
+<div class="tag-plugin colorful note" color="blue"><div class="title">结论</div><div class="body"><p>尽管早期的 TTL 电路在速度上有优势，但其高功耗限制了集成规模。CMOS 凭借极低功耗实现了超高集成度，随着工艺进步速度也大幅提升，成为现代数字电子技术的基础。</p></div></div>
+
 <h3 id="2-按逻辑功能分类"><a href="#2-按逻辑功能分类" class="headerlink" title="2. 按逻辑功能分类"></a>2. 按逻辑功能分类</h3><h4 id="基础逻辑电路"><a href="#基础逻辑电路" class="headerlink" title="基础逻辑电路"></a>基础逻辑电路</h4><ul>
 <li>定义: 实现单一、基本逻辑运算的最小电路单元，是构成所有复杂数字系统的基础。</li>
 <li>特点: 功能原子性，不可再分解。</li>

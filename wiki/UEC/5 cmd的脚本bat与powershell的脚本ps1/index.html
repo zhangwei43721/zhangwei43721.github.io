@@ -510,7 +510,7 @@
 <p><strong>4. 循环语句</strong>：<code>FOR</code></p>
 <figure class="highlight bat"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">for</span> <span class="variable">%%i</span> <span class="keyword">in</span> (*.txt) <span class="keyword">do</span> (</span><br><span class="line">    <span class="built_in">echo</span> <span class="variable">%%i</span></span><br><span class="line">)</span><br></pre></td></tr></tbody></table></figure>
 
-<h4 id="常用命令"><a href="#常用命令" class="headerlink" title="常用命令"></a>常用命令</h4><div class="md-table-scroll"><table>
+<h4 id="常用命令"><a href="#常用命令" class="headerlink" title="常用命令"></a>常用命令</h4><div class="tag-plugin table table-wrap"><table>
 <thead>
 <tr>
 <th align="left">命令</th>
@@ -563,7 +563,9 @@
 <td align="left">测试网络连接</td>
 <td align="left"><code>ping www.baidu.com</code></td>
 </tr>
-</tbody></table></div>
+</tbody></table>
+</div>
+
 <h3 id="4-BAT-文件实例"><a href="#4-BAT-文件实例" class="headerlink" title="4. BAT 文件实例"></a>4. BAT 文件实例</h3><h4 id="1-创建文件并写入内容"><a href="#1-创建文件并写入内容" class="headerlink" title="1. 创建文件并写入内容"></a>1. 创建文件并写入内容</h4><figure class="highlight bat"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">echo</span> Hello, this is a BAT file. &gt; file.txt</span><br></pre></td></tr></tbody></table></figure>
 <p><strong>作用</strong>：创建 <code>file.txt</code> 并写入一行文本。</p>
 <h4 id="2-文件检查"><a href="#2-文件检查" class="headerlink" title="2. 文件检查"></a>2. 文件检查</h4><figure class="highlight bat"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">if</span> <span class="keyword">exist</span> file.txt (</span><br><span class="line">    <span class="built_in">echo</span> File exists.</span><br><span class="line">) <span class="keyword">else</span> (</span><br><span class="line">    <span class="built_in">echo</span> File does <span class="keyword">not</span> <span class="keyword">exist</span>.</span><br><span class="line">)</span><br></pre></td></tr></tbody></table></figure>
@@ -622,7 +624,7 @@
 <p><strong>4. 循环语句</strong>：<code>foreach</code></p>
 <figure class="highlight powershell"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">foreach</span> (<span class="variable">$i</span> <span class="keyword">in</span> <span class="number">1</span>..<span class="number">5</span>) {</span><br><span class="line">    <span class="built_in">Write-Output</span> <span class="string">"Iteration <span class="variable">$i</span>"</span></span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
 
-<h4 id="常用命令-1"><a href="#常用命令-1" class="headerlink" title="常用命令"></a>常用命令</h4><div class="md-table-scroll"><table>
+<h4 id="常用命令-1"><a href="#常用命令-1" class="headerlink" title="常用命令"></a>常用命令</h4><div class="tag-plugin table table-wrap"><table>
 <thead>
 <tr>
 <th align="left">命令</th>
@@ -670,7 +672,9 @@
 <td align="left">显示文件内容</td>
 <td align="left"><code>Get-Content -Path file.txt</code></td>
 </tr>
-</tbody></table></div>
+</tbody></table>
+</div>
+
 <h3 id="4-PS1-文件实例"><a href="#4-PS1-文件实例" class="headerlink" title="4. PS1 文件实例"></a>4. PS1 文件实例</h3><h4 id="1-创建文件并写入内容-1"><a href="#1-创建文件并写入内容-1" class="headerlink" title="1. 创建文件并写入内容"></a>1. 创建文件并写入内容</h4><figure class="highlight powershell"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">Set-Content</span> <span class="literal">-Path</span> file.txt <span class="literal">-Value</span> <span class="string">"This is PowerShell."</span></span><br><span class="line"><span class="built_in">Add-Content</span> <span class="literal">-Path</span> file.txt <span class="literal">-Value</span> <span class="string">"Another line."</span></span><br></pre></td></tr></tbody></table></figure>
 <p><strong>作用</strong>：创建文件并写入多行内容。</p>
 <h4 id="2-检查文件是否存在"><a href="#2-检查文件是否存在" class="headerlink" title="2. 检查文件是否存在"></a>2. 检查文件是否存在</h4><figure class="highlight powershell"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">if</span> (<span class="built_in">Test-Path</span> <span class="literal">-Path</span> file.txt) {</span><br><span class="line">    <span class="built_in">Write-Output</span> <span class="string">"file.txt exists."</span></span><br><span class="line">} <span class="keyword">else</span> {</span><br><span class="line">    <span class="built_in">Write-Output</span> <span class="string">"file.txt does not exist."</span></span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>

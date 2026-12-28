@@ -401,24 +401,6 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;Linux%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B&#x2F;" title="Linux系统编程面试题整理">
-  
-  
-  <span class="ui-collection__initial" aria-hidden="true">L</span>
-  
-    <span class="ui-collection__content">
-      
-      <span class="ui-collection__title">Linux系统编程面试题整理</span>
-      
-      
-    </span>
-  
-  
-  
-</a>
-
-  
-    
 <a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;C%E8%AF%AD%E8%A8%80%E6%95%B4%E7%90%86&#x2F;" title="C语言面试题整理">
   
   
@@ -473,6 +455,24 @@
 
   
     
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;Linux%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B&#x2F;" title="Linux系统编程面试题整理">
+  
+  
+  <span class="ui-collection__initial" aria-hidden="true">L</span>
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">Linux系统编程面试题整理</span>
+      
+      
+    </span>
+  
+  
+  
+</a>
+
+  
+    
 <a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84&#x2F;" title="数据结构面试题整理">
   
   
@@ -491,14 +491,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;%E6%A8%A1%E7%94%B5%E6%95%B0%E7%94%B5%E4%B8%8E%E7%A1%AC%E4%BB%B6&#x2F;" title="模电数电与硬件面试题整理">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;%E6%96%87%E4%BB%B6IO&#x2F;" title="文件IO面试题整理">
   
   
-  <span class="ui-collection__initial" aria-hidden="true">模</span>
+  <span class="ui-collection__initial" aria-hidden="true">文</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">模电数电与硬件面试题整理</span>
+      <span class="ui-collection__title">文件IO面试题整理</span>
       
       
     </span>
@@ -509,14 +509,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;%E6%96%87%E4%BB%B6IO&#x2F;" title="文件IO面试题整理">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;%E6%A8%A1%E7%94%B5%E6%95%B0%E7%94%B5%E4%B8%8E%E7%A1%AC%E4%BB%B6&#x2F;" title="模电数电与硬件面试题整理">
   
   
-  <span class="ui-collection__initial" aria-hidden="true">文</span>
+  <span class="ui-collection__initial" aria-hidden="true">模</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">文件IO面试题整理</span>
+      <span class="ui-collection__title">模电数电与硬件面试题整理</span>
       
       
     </span>
@@ -591,370 +591,88 @@
   
 
 <h3 id="第一部分：变量、关键字与基本语法"><a href="#第一部分：变量、关键字与基本语法" class="headerlink" title="第一部分：变量、关键字与基本语法"></a>第一部分：变量、关键字与基本语法</h3><p><em>这部分包含 C 语言的“语法地基”，重点在于关键字的精准理解。</em></p>
-<div class="md-table-scroll"><table>
-<thead>
-<tr>
-<th align="left">问题</th>
-<th align="left">级别</th>
-<th align="left">详细解答</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><strong>变量的声明和定义有什么区别</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left"><strong>声明</strong>：告诉编译器变量的类型和名字，<strong>不分配</strong>内存空间（如 <code>extern int a;</code>）。<br><strong>定义</strong>：为变量分配地址和存储空间（如 <code>int a;</code>）。<br>变量可以在多处声明，但只能在一处定义。</td>
-</tr>
-<tr>
-<td align="left"><strong>extern 有什么作用</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><code>extern</code> 用于声明一个变量或函数的定义在<strong>别的文件</strong>中。它提示编译器遇到此变量时，去其他模块寻找其定义，主要用于跨文件共享全局变量。</td>
-</tr>
-<tr>
-<td align="left"><strong>C语言中，变量的作用域</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left"><strong>1. 局部作用域</strong>：在函数内定义，仅函数内可见。生命周期随函数调用结束而结束（除非加 <code>static</code>）。<br><strong>2. 全局作用域</strong>：在所有函数外定义，整个程序可见。生命周期贯穿整个程序。<br><strong>3. Static的作用</strong>：<br> ● 修饰局部变量：生命周期延长至整个程序，但作用域仍限于函数内。<br> ● 修饰全局变量：作用域被限制在<strong>当前源文件</strong>，不可被其他文件通过 <code>extern</code> 访问。</td>
-</tr>
-<tr>
-<td align="left"><strong>局部变量能否和全局变量重名</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>能</strong>。局部变量会<strong>屏蔽</strong>全局变量。在函数内引用该变量名时，优先使用同名的局部变量。</td>
-</tr>
-<tr>
-<td align="left"><strong>const关键字的作用</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><code>const</code> 用于定义<strong>只读</strong>变量，提高程序健壮性。<br><strong>1. 定义常量</strong>：<code>const int MAX = 100;</code>。<br><strong>2. 修饰指针</strong>：<br> ● <code>const int *p</code>：<strong>指向的内容</strong>不可变。<br> ● <code>int *const p</code>：<strong>指针本身</strong>不可变。<br><strong>3. 修饰形参</strong>：防止函数内部意外修改参数（如 <code>void func(const char *str)</code>）。</td>
-</tr>
-<tr>
-<td align="left"><strong>static关键字的作用 (C vs C++)</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>C语言中</strong>：<br>1. 修饰局部变量：延长生命周期至程序结束，只初始化一次。<br>2. 修饰全局变量：限制作用域为<strong>本文件可见</strong>（内部链接属性）。<br>3. 修饰函数：限制该函数只能在<strong>本文件</strong>调用。<br><strong>C++中</strong>：<br>除了上述功能，还可修饰类的成员（静态成员变量/函数），表示属于类而非对象，所有对象共享。</td>
-</tr>
-<tr>
-<td align="left"><strong>volatile关键字作用</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left">告诉编译器<strong>不要优化</strong>该变量，每次读取都必须从内存/寄存器中直接读取最新值。<br><strong>常见场景</strong>：<br>1. 硬件寄存器（状态随时变化）。<br>2. 中断服务程序中修改的变量。<br>3. 多线程共享的变量。</td>
-</tr>
-<tr>
-<td align="left"><strong>一个参数既可以被const修饰也能被volatile修饰吗？</strong></td>
-<td align="left">了解</td>
-<td align="left"><strong>可以</strong>。例如：<strong>只读的状态寄存器</strong>。<code>volatile</code> 是因为它可能被硬件意外改变，<code>const</code> 是因为程序不应该试图去修改它。</td>
-</tr>
-<tr>
-<td align="left"><strong>简述i++和++i</strong></td>
-<td align="left">了解</td>
-<td align="left"><strong>i++ (后置)</strong>：先返回值，再自加（产生临时变量）。<br><strong>++i (前置)</strong>：先自加，再返回值（效率略高）。<br>注意：像 <code>(++i)+(++i)</code> 这类同一表达式里无序列点地多次修改同一变量的写法，属于 <strong>C 标准未定义行为（UB）</strong>，不同编译器结果不可预测，实际面试直接答未定义行为即可。</td>
-</tr>
-<tr>
-<td align="left"><strong>前置++和后置的++哪个效率高？</strong></td>
-<td align="left">了解</td>
-<td align="left"><strong>前置++</strong> 效率更高。因为前置++直接自增返回；后置++需要保存旧值、自增、返回旧值，多一次临时拷贝开销。</td>
-</tr>
-<tr>
-<td align="left"><strong>while与do…while的区别</strong></td>
-<td align="left">了解</td>
-<td align="left"><strong>while</strong>：先判断后执行，可能一次都不执行。<br><strong>do…while</strong>：先执行后判断，保证<strong>至少执行一次</strong>。</td>
-</tr>
-<tr>
-<td align="left"><strong>while与for的区别以及应用场景</strong></td>
-<td align="left">了解</td>
-<td align="left"><strong>for</strong>：适合循环次数已知的场景（初始化、条件、步进在一行，逻辑清晰）。<br><strong>while</strong>：适合循环次数未知，仅依赖某个状态条件的场景（如读文件直到EOF）。</td>
-</tr>
-<tr>
-<td align="left"><strong>实现死循环有多少种方式？</strong></td>
-<td align="left">了解</td>
-<td align="left">1. <code>while(1)</code> (最常用)<br>2. <code>for(;;)</code> (无条件，效率高)<br>3. <code>do{}while(1)</code><br>4. <code>goto</code> 跳转</td>
-</tr>
-</tbody></table></div>
+<div class="tag-plugin colorful folders"><details class="folder" index="0"><summary><p>[重点] 变量的声明和定义有什么区别</p>
+</summary><div class="body"><p><strong>声明</strong>：告诉编译器变量的类型和名字，<strong>不分配</strong>内存空间（如 <code>extern int a;</code>）。<br><strong>定义</strong>：为变量分配地址和存储空间（如 <code>int a;</code>）。<br>变量可以在多处声明，但只能在一处定义。</p></div></details><details class="folder" index="1"><summary><p>[必问] extern 有什么作用</p>
+</summary><div class="body"><p><code>extern</code> 用于声明一个变量或函数的定义在<strong>别的文件</strong>中。它提示编译器遇到此变量时，去其他模块寻找其定义，主要用于跨文件共享全局变量。</p></div></details><details class="folder" index="2"><summary><p>[重点] C语言中，变量的作用域</p>
+</summary><div class="body"><p><strong>1. 局部作用域</strong>：在函数内定义，仅函数内可见。生命周期随函数调用结束而结束（除非加 <code>static</code>）。<br><strong>2. 全局作用域</strong>：在所有函数外定义，整个程序可见。生命周期贯穿整个程序。<br><strong>3. Static的作用</strong>：</p><ul><li>修饰局部变量：生命周期延长至整个程序，但作用域仍限于函数内。</li><li>修饰全局变量：作用域被限制在<strong>当前源文件</strong>，不可被其他文件通过 <code>extern</code> 访问。</li></ul></div></details><details class="folder" index="3"><summary><p>[必问] 局部变量能否和全局变量重名</p>
+</summary><div class="body"><p><strong>能</strong>。局部变量会<strong>屏蔽</strong>全局变量。在函数内引用该变量名时，优先使用同名的局部变量。</p></div></details><details class="folder" index="4"><summary><p>[必问] const关键字的作用</p>
+</summary><div class="body"><p><code>const</code> 用于定义<strong>只读</strong>变量，提高程序健壮性。<br><strong>1. 定义常量</strong>：<code>const int MAX = 100;</code>。<br><strong>2. 修饰指针</strong>：</p><ul><li><code>const int *p</code>：<strong>指向的内容</strong>不可变。</li><li><code>int *const p</code>：<strong>指针本身</strong>不可变。<br><strong>3. 修饰形参</strong>：防止函数内部意外修改参数（如 <code>void func(const char *str)</code>）。</li></ul></div></details><details class="folder" index="5"><summary><p>[必问] static关键字的作用 (C vs C++)</p>
+</summary><div class="body"><p><strong>C语言中</strong>：</p><ol><li>修饰局部变量：延长生命周期至程序结束，只初始化一次。</li><li>修饰全局变量：限制作用域为<strong>本文件可见</strong>（内部链接属性）。</li><li>修饰函数：限制该函数只能在<strong>本文件</strong>调用。<br><strong>C++中</strong>：<br>除了上述功能，还可修饰类的成员（静态成员变量/函数），表示属于类而非对象，所有对象共享。</li></ol></div></details><details class="folder" index="6"><summary><p>[必问] volatile关键字作用</p>
+</summary><div class="body"><p>告诉编译器<strong>不要优化</strong>该变量，每次读取都必须从内存/寄存器中直接读取最新值。<br><strong>常见场景</strong>：</p><ol><li>硬件寄存器（状态随时变化）。</li><li>中断服务程序中修改的变量。</li><li>多线程共享的变量。</li></ol></div></details><details class="folder" index="7"><summary><p>[了解] 一个参数既可以被const修饰也能被volatile修饰吗？</p>
+</summary><div class="body"><p><strong>可以</strong>。例如：<strong>只读的状态寄存器</strong>。<code>volatile</code> 是因为它可能被硬件意外改变，<code>const</code> 是因为程序不应该试图去修改它。</p></div></details><details class="folder" index="8"><summary><p>[了解] 简述i++和++i</p>
+</summary><div class="body"><p><strong>i++ (后置)</strong>：先返回值，再自加（产生临时变量）。<br><strong>++i (前置)</strong>：先自加，再返回值（效率略高）。<br>注意：像 <code>(++i)+(++i)</code> 这类同一表达式里无序列点地多次修改同一变量的写法，属于 <strong>C 标准未定义行为（UB）</strong>，不同编译器结果不可预测，实际面试直接答未定义行为即可。</p></div></details><details class="folder" index="9"><summary><p>[了解] 前置++和后置的++哪个效率高？</p>
+</summary><div class="body"><p><strong>前置++</strong> 效率更高。因为前置++直接自增返回；后置++需要保存旧值、自增、返回旧值，多一次临时拷贝开销。</p></div></details><details class="folder" index="10"><summary><p>[了解] while与do…while的区别</p>
+</summary><div class="body"><p><strong>while</strong>：先判断后执行，可能一次都不执行。<br><strong>do…while</strong>：先执行后判断，保证<strong>至少执行一次</strong>。</p></div></details><details class="folder" index="11"><summary><p>[了解] while与for的区别以及应用场景</p>
+</summary><div class="body"><p><strong>for</strong>：适合循环次数已知的场景（初始化、条件、步进在一行，逻辑清晰）。<br><strong>while</strong>：适合循环次数未知，仅依赖某个状态条件的场景（如读文件直到EOF）。</p></div></details><details class="folder" index="12"><summary><p>[了解] 实现死循环有多少种方式？</p>
+</summary><div class="body"><ol><li><code>while(1)</code> (最常用)</li><li><code>for(;;)</code> (无条件，效率高)</li><li><code>do{}while(1)</code></li><li><code>goto</code> 跳转</li></ol></div></details></div>
+
 <hr>
 <h3 id="第二部分：指针与数组"><a href="#第二部分：指针与数组" class="headerlink" title="第二部分：指针与数组"></a>第二部分：指针与数组</h3><p><em>这部分涉及内存寻址和数据结构，必须分清指针的各种形态。</em></p>
-<div class="md-table-scroll"><table>
-<thead>
-<tr>
-<th align="left">问题</th>
-<th align="left">级别</th>
-<th align="left">详细解答</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><strong>指针的作用是什么,怎么落实指针</strong></td>
-<td align="left">了解</td>
-<td align="left"><strong>作用</strong>：间接访问内存、动态内存管理、提高传参效率、实现复杂数据结构。<br><strong>落实</strong>：定义 <code>int *p;</code> → 赋值 <code>p = &amp;a;</code> → 解引用 <code>*p = 10;</code>。</td>
-</tr>
-<tr>
-<td align="left"><strong>简述指针常量与常量指针区别</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>指针常量</strong> (<code>int * const p</code>)：<strong>指针本身</strong>是常量，指向的地址不能变，但内容可变。<br><strong>常量指针</strong> (<code>const int * p</code>)：<strong>指向的内容</strong>是常量，不能通过该指针修改内容，但指针指向可变。<br><em>口诀：const在*前，内容不变；const在*后，指针不变。</em></td>
-</tr>
-<tr>
-<td align="left"><strong>数组的特点</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left">1. <strong>长度固定</strong>：定义时指定，运行时不可变。<br>2. <strong>类型一致</strong>：所有元素类型相同。<br>3. <strong>内存连续</strong>：这是快速下标访问的基础。<br>4. <strong>无越界检查</strong>：C语言不检查下标越界，需程序员负责。</td>
-</tr>
-<tr>
-<td align="left"><strong>数组指针与指针数组的区别</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left"><strong>指针数组</strong> (<code>int *arr[10]</code>)：<strong>本质是数组</strong>，里面存放的是指针（<code>[]</code>优先级高）。<br><strong>数组指针</strong> (<code>int (*parr)[10]</code>)：<strong>本质是指针</strong>，指向一个数组（<code>()</code>优先级高）。</td>
-</tr>
-<tr>
-<td align="left"><strong>函数指针与指针函数的区别</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>函数指针</strong> (<code>int (*f)(int)</code>)：指向函数的<strong>指针变量</strong>，用于回调函数、动态调用。<br><strong>指针函数</strong> (<code>int* f(int)</code>)：返回值为指针的<strong>函数</strong>，常用于返回动态分配的内存地址。</td>
-</tr>
-<tr>
-<td align="left"><strong>什么是野指针，有什么危害</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left"><strong>定义</strong>：指向未知或非法内存地址的指针。<br><strong>成因</strong>：未初始化、已释放未置空（悬挂指针）、指针越界。<br><strong>危害</strong>：导致段错误（Core Dump）、数据被非法篡改、系统崩溃。<br><strong>避免</strong>：初始化置NULL、释放后置NULL。</td>
-</tr>
-<tr>
-<td align="left"><strong>C语言与C++中NULL的值是多少？</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left"><strong>C语言</strong>：<code>NULL</code> 通常被定义为 <code>(void*)0</code>，不一定是纯 0。<br><strong>C++</strong>：<code>NULL</code> 必须是 <strong>0</strong>。因为 C++ 需要支持模板和重载，强行规定指针空值为 0（或 <code>nullptr</code>）。</td>
-</tr>
-<tr>
-<td align="left"><strong>C语言中EOF的值是多少？</strong></td>
-<td align="left">了解</td>
-<td align="left"><strong>-1</strong>。用于表示文件结束符。</td>
-</tr>
-</tbody></table></div>
+<div class="tag-plugin colorful folders"><details class="folder" index="0"><summary><p>[了解] 指针的作用是什么,怎么落实指针</p>
+</summary><div class="body"><p><strong>作用</strong>：间接访问内存、动态内存管理、提高传参效率、实现复杂数据结构。<br><strong>落实</strong>：定义 <code>int *p;</code> → 赋值 <code>p = &amp;a;</code> → 解引用 <code>*p = 10;</code>。</p></div></details><details class="folder" index="1"><summary><p>[必问] 简述指针常量与常量指针区别</p>
+</summary><div class="body"><p><strong>指针常量</strong> (<code>int * const p</code>)：<strong>指针本身</strong>是常量，指向的地址不能变，但内容可变。<br><strong>常量指针</strong> (<code>const int * p</code>)：<strong>指向的内容</strong>是常量，不能通过该指针修改内容，但指针指向可变。<br><em>口诀：const在*前，内容不变；const在*后，指针不变。</em></p></div></details><details class="folder" index="2"><summary><p>[必问] 数组的特点</p>
+</summary><div class="body"><ol><li><strong>长度固定</strong>：定义时指定，运行时不可变。</li><li><strong>类型一致</strong>：所有元素类型相同。</li><li><strong>内存连续</strong>：这是快速下标访问的基础。</li><li><strong>无越界检查</strong>：C语言不检查下标越界，需程序员负责。</li></ol></div></details><details class="folder" index="3"><summary><p>[重点] 数组指针与指针数组的区别</p>
+</summary><div class="body"><p><strong>指针数组</strong> (<code>int *arr[10]</code>)：<strong>本质是数组</strong>，里面存放的是指针（<code>[]</code>优先级高）。<br><strong>数组指针</strong> (<code>int (*parr)[10]</code>)：<strong>本质是指针</strong>，指向一个数组（<code>()</code>优先级高）。</p></div></details><details class="folder" index="4"><summary><p>[必问] 函数指针与指针函数的区别</p>
+</summary><div class="body"><p><strong>函数指针</strong> (<code>int (*f)(int)</code>)：指向函数的<strong>指针变量</strong>，用于回调函数、动态调用。<br><strong>指针函数</strong> (<code>int* f(int)</code>)：返回值为指针的<strong>函数</strong>，常用于返回动态分配的内存地址。</p></div></details><details class="folder" index="5"><summary><p>[重点] 什么是野指针，有什么危害</p>
+</summary><div class="body"><p><strong>定义</strong>：指向未知或非法内存地址的指针。<br><strong>成因</strong>：未初始化、已释放未置空（悬挂指针）、指针越界。<br><strong>危害</strong>：导致段错误（Core Dump）、数据被非法篡改、系统崩溃。<br><strong>避免</strong>：初始化置NULL、释放后置NULL。</p></div></details><details class="folder" index="6"><summary><p>[重点] C语言与C++中NULL的值是多少？</p>
+</summary><div class="body"><p><strong>C语言</strong>：<code>NULL</code> 通常被定义为 <code>(void*)0</code>，不一定是纯 0。<br><strong>C++</strong>：<code>NULL</code> 必须是 <strong>0</strong>。因为 C++ 需要支持模板和重载，强行规定指针空值为 0（或 <code>nullptr</code>）。</p></div></details><details class="folder" index="7"><summary><p>[了解] C语言中EOF的值是多少？</p>
+</summary><div class="body"><p><strong>-1</strong>。用于表示文件结束符。</p></div></details></div>
+
 <hr>
 <h3 id="第三部分：内存管理与结构体"><a href="#第三部分：内存管理与结构体" class="headerlink" title="第三部分：内存管理与结构体"></a>第三部分：内存管理与结构体</h3><p><em>考察对堆栈的理解及内存操作的安全性。</em></p>
-<div class="md-table-scroll"><table>
-<thead>
-<tr>
-<th align="left">问题</th>
-<th align="left">级别</th>
-<th align="left">详细解答</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><strong>C语言内存分布</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left">程序内存通常分为 5 个区（从低地址到高地址）：<br>1. <strong>程序代码区</strong>：存放二进制机器指令。<br>2. <strong>文字常量区</strong>：存放字符串常量，只读。<br>3. <strong>全局/静态存储区</strong>：存放全局变量和静态变量。<br>4. <strong>堆 (Heap)</strong>：动态分配，由程序员手动管理。<br>5. <strong>栈 (Stack)</strong>：局部变量、函数参数，由编译器自动管理。</td>
-</tr>
-<tr>
-<td align="left"><strong>栈和堆的区别</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>1. 管理方式</strong>：栈自动分配释放；堆手动申请释放（容易泄漏）。<br><strong>2. 空间大小</strong>：栈较小（如8MB）；堆很大（受限于虚拟内存）。<br><strong>3. 生长方向</strong>：栈<strong>向下</strong>（高→低）；堆<strong>向上</strong>（低→高）。<br><strong>4. 效率</strong>：栈有硬件指令支持，效率高；堆容易产生碎片，效率低。</td>
-</tr>
-<tr>
-<td align="left"><strong>简述程序编译的内存分配</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left"><strong>静态分配</strong>：编译时确定（全局/静态变量）。<br><strong>栈分配</strong>：函数执行时创建局部变量，函数结束自动释放。<br><strong>堆分配</strong>：运行时按需 <code>malloc</code>，需手动 <code>free</code>。</td>
-</tr>
-<tr>
-<td align="left"><strong>什么是内存泄漏以及如何解决</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>定义</strong>：程序申请了内存但用完后<strong>没有释放</strong>，导致可用内存逐渐减少。<br><strong>场景</strong>：忘记 <code>free</code>、指针丢失、异常退出未清理。<br><strong>解决</strong>：成对编写 <code>malloc/free</code>、使用智能指针（C++）、使用内存检测工具（Valgrind）。</td>
-</tr>
-<tr>
-<td align="left"><strong>什么是内存访问越界</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>定义</strong>：访问了超出申请范围的内存。<br><strong>读越界</strong>：读到随机脏数据或导致崩溃。<br><strong>写越界 (缓冲区溢出)</strong>：覆盖其他变量或破坏栈帧，可能导致安全漏洞。</td>
-</tr>
-<tr>
-<td align="left"><strong>内存泄漏和堆内碎块</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>内存泄漏</strong>：内存只进不出，最终耗尽。<br><strong>堆内碎块</strong>：频繁申请释放不同大小内存，导致内存不连续，有空闲但无法分配大块内存。<br><strong>预防碎块</strong>：使用内存池、显式调整 <code>M_MMAP_THRESHOLD</code>。</td>
-</tr>
-<tr>
-<td align="left"><strong>内存碎片是什么意思</strong></td>
-<td align="left">了解</td>
-<td align="left"><strong>内部碎片</strong>：分配给进程的内存块中未被利用的部分（如申请10字节给了16字节）。<br><strong>外部碎片</strong>：未被分配但太小而无法满足新请求的空闲块。</td>
-</tr>
-<tr>
-<td align="left"><strong>内存溢出 vs 内存泄漏</strong></td>
-<td align="left">了解</td>
-<td align="left"><strong>内存溢出 (OOM)</strong>：系统没有足够的空间供你申请（需求 &gt; 剩余）。<br><strong>内存泄漏</strong>：占着茅坑不拉屎，最终导致内存溢出。</td>
-</tr>
-<tr>
-<td align="left"><strong>strcpy与memcpy的区别</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left"><strong>strcpy</strong>：专用于字符串，遇到 <code>\0</code> 结束，容易溢出。<br><strong>memcpy</strong>：可复制任意数据（结构体、数组），<strong>需要指定长度</strong>，更安全通用。</td>
-</tr>
-<tr>
-<td align="left"><strong>结构体和联合体的区别</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>结构体 (Struct)</strong>：所有成员<strong>独立存储</strong>，大小约为所有成员之和。<br><strong>联合体 (Union)</strong>：所有成员<strong>共享同一块内存</strong>（起始地址相同），大小等于最大成员的大小。</td>
-</tr>
-<tr>
-<td align="left"><strong>结构体内存大小 (内存对齐)</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left">遵循对齐规则：<br>1. 成员起始地址必须是其类型的整数倍。<br>2. <strong>结构体总大小</strong>必须是<strong>最大对齐数</strong>的整数倍。<br><em>目的：提高 CPU 访问内存的效率。</em></td>
-</tr>
-<tr>
-<td align="left"><strong>什么是地址对齐？</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left">CPU 访问内存通常以字长（如4字节）为单位。如果数据地址不是字长的倍数，CPU 可能需要多次读取拼接，甚至触发异常。<strong>对齐</strong>就是让数据存放在字长的整数倍地址上。</td>
-</tr>
-</tbody></table></div>
+<div class="tag-plugin colorful folders"><details class="folder" index="0"><summary><p>[必问] C语言内存分布</p>
+</summary><div class="body"><p>程序内存通常分为 5 个区（从低地址到高地址）：</p><ol><li><strong>程序代码区</strong>：存放二进制机器指令。</li><li><strong>文字常量区</strong>：存放字符串常量，只读。</li><li><strong>全局/静态存储区</strong>：存放全局变量和静态变量。</li><li><strong>堆 (Heap)</strong>：动态分配，由程序员手动管理。</li><li><strong>栈 (Stack)</strong>：局部变量、函数参数，由编译器自动管理。</li></ol></div></details><details class="folder" index="1"><summary><p>[必问] 栈和堆的区别</p>
+</summary><div class="body"><p><strong>1. 管理方式</strong>：栈自动分配释放；堆手动申请释放（容易泄漏）。<br><strong>2. 空间大小</strong>：栈较小（如8MB）；堆很大（受限于虚拟内存）。<br><strong>3. 生长方向</strong>：栈<strong>向下</strong>（高→低）；堆<strong>向上</strong>（低→高）。<br><strong>4. 效率</strong>：栈有硬件指令支持，效率高；堆容易产生碎片，效率低。</p></div></details><details class="folder" index="2"><summary><p>[重点] 简述程序编译的内存分配</p>
+</summary><div class="body"><p><strong>静态分配</strong>：编译时确定（全局/静态变量）。<br><strong>栈分配</strong>：函数执行时创建局部变量，函数结束自动释放。<br><strong>堆分配</strong>：运行时按需 <code>malloc</code>，需手动 <code>free</code>。</p></div></details><details class="folder" index="3"><summary><p>[必问] 什么是内存泄漏以及如何解决</p>
+</summary><div class="body"><p><strong>定义</strong>：程序申请了内存但用完后<strong>没有释放</strong>，导致可用内存逐渐减少。<br><strong>场景</strong>：忘记 <code>free</code>、指针丢失、异常退出未清理。<br><strong>解决</strong>：成对编写 <code>malloc/free</code>、使用智能指针（C++）、使用内存检测工具（Valgrind）。</p></div></details><details class="folder" index="4"><summary><p>[必问] 什么是内存访问越界</p>
+</summary><div class="body"><p><strong>定义</strong>：访问了超出申请范围的内存。<br><strong>读越界</strong>：读到随机脏数据或导致崩溃。<br><strong>写越界 (缓冲区溢出)</strong>：覆盖其他变量或破坏栈帧，可能导致安全漏洞。</p></div></details><details class="folder" index="5"><summary><p>[必问] 内存泄漏和堆内碎块</p>
+</summary><div class="body"><p><strong>内存泄漏</strong>：内存只进不出，最终耗尽。<br><strong>堆内碎块</strong>：频繁申请释放不同大小内存，导致内存不连续，有空闲但无法分配大块内存。<br><strong>预防碎块</strong>：使用内存池、显式调整 <code>M_MMAP_THRESHOLD</code>。</p></div></details><details class="folder" index="6"><summary><p>[了解] 内存碎片是什么意思</p>
+</summary><div class="body"><p><strong>内部碎片</strong>：分配给进程的内存块中未被利用的部分（如申请10字节给了16字节）。<br><strong>外部碎片</strong>：未被分配但太小而无法满足新请求的空闲块。</p></div></details><details class="folder" index="7"><summary><p>[了解] 内存溢出 vs 内存泄漏</p>
+</summary><div class="body"><p><strong>内存溢出 (OOM)</strong>：系统没有足够的空间供你申请（需求 &gt; 剩余）。<br><strong>内存泄漏</strong>：占着茅坑不拉屎，最终导致内存溢出。</p></div></details><details class="folder" index="8"><summary><p>[重点] strcpy与memcpy的区别</p>
+</summary><div class="body"><p><strong>strcpy</strong>：专用于字符串，遇到 <code>\0</code> 结束，容易溢出。<br><strong>memcpy</strong>：可复制任意数据（结构体、数组），<strong>需要指定长度</strong>，更安全通用。</p></div></details><details class="folder" index="9"><summary><p>[必问] 结构体和联合体的区别</p>
+</summary><div class="body"><p><strong>结构体 (Struct)</strong>：所有成员<strong>独立存储</strong>，大小约为所有成员之和。<br><strong>联合体 (Union)</strong>：所有成员<strong>共享同一块内存</strong>（起始地址相同），大小等于最大成员的大小。</p></div></details><details class="folder" index="10"><summary><p>[重点] 结构体内存大小 (内存对齐)</p>
+</summary><div class="body"><p>遵循对齐规则：</p><ol><li>成员起始地址必须是其类型的整数倍。</li><li><strong>结构体总大小</strong>必须是<strong>最大对齐数</strong>的整数倍。<br><em>目的：提高 CPU 访问内存的效率。</em></li></ol></div></details><details class="folder" index="11"><summary><p>[重点] 什么是地址对齐？</p>
+</summary><div class="body"><p>CPU 访问内存通常以字长（如4字节）为单位。如果数据地址不是字长的倍数，CPU 可能需要多次读取拼接，甚至触发异常。<strong>对齐</strong>就是让数据存放在字长的整数倍地址上。</p></div></details></div>
+
 <hr>
 <h3 id="第四部分：预处理、编译与库"><a href="#第四部分：预处理、编译与库" class="headerlink" title="第四部分：预处理、编译与库"></a>第四部分：预处理、编译与库</h3><p><em>这部分考察代码是如何变成可执行程序的，以及库的使用。</em></p>
-<div class="md-table-scroll"><table>
-<thead>
-<tr>
-<th align="left">问题</th>
-<th align="left">级别</th>
-<th align="left">详细解答</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><strong>编译器的编译过程</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left">1. <strong>预处理</strong> (.i)：宏替换、头文件展开、去注释。<br>2. <strong>编译</strong> (.s)：将 C 代码转为汇编代码。<br>3. <strong>汇编</strong> (.o)：将汇编转为机器码（二进制目标文件）。<br>4. <strong>链接</strong> (.exe/.elf)：链接库文件，生成可执行程序。</td>
-</tr>
-<tr>
-<td align="left"><strong>宏定义（宏函数）和内联函数的区别</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>宏</strong>：预处理阶段<strong>文本替换</strong>，无类型检查，难调试，无调用开销。<br><strong>内联函数 (inline)</strong>：编译阶段处理，<strong>有类型检查</strong>，可调试，编译器决定是否展开。短小函数推荐用 inline。</td>
-</tr>
-<tr>
-<td align="left"><strong>#{}和{}的区别</strong></td>
-<td align="left">了解</td>
-<td align="left"><code>{}</code> 是代码块作用域符。<br><code>#{}</code> 这种写法在标准 C 中不存在（<code>#</code> 是预处理符，<code>##</code> 是连接符）。</td>
-</tr>
-<tr>
-<td align="left"><strong>条件编译机制</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left">利用 <code>#ifdef</code>, <code>#ifndef</code>, <code>#elif</code> 等指令，在编译时根据条件选择性地保留或丢弃代码块。常用于跨平台适配、调试开关。</td>
-</tr>
-<tr>
-<td align="left"><strong>#ifndef #define #endif的作用</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left"><strong>头文件卫士</strong>：防止头文件被重复包含（Double Inclusion），避免重定义错误。</td>
-</tr>
-<tr>
-<td align="left"><strong>#include &lt;&gt; 和 “” 的区别</strong></td>
-<td align="left">了解</td>
-<td align="left"><code>&lt;&gt;</code>：直接去<strong>系统标准库路径</strong>查找。<br><code>""</code>：先在<strong>当前工程目录</strong>查找，找不到再去系统路径查找。</td>
-</tr>
-<tr>
-<td align="left"><strong>什么是预编译，何时需要？</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left">将不常改变的大型头文件预先编译成中间格式。<strong>场景</strong>：大型工程中，减少重复编译头文件的时间。</td>
-</tr>
-<tr>
-<td align="left"><strong>动态库与静态库的区别</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left">1. <strong>后缀名</strong>：<br> ● 静态库：Linux <code>.a</code> / Windows <code>.lib</code><br> ● 动态库：Linux <code>.so</code> / Windows <code>.dll</code><br>2. <strong>链接方式</strong>：静态库代码打包进程序，体积大；动态库运行时加载，体积小。<br>3. <strong>依赖性</strong>：静态库程序可独立运行；动态库程序依赖环境中的库文件。</td>
-</tr>
-<tr>
-<td align="left"><strong>动态库如何更新？</strong></td>
-<td align="left">了解</td>
-<td align="left">1. 编译新版 <code>.so</code> 文件。<br>2. 替换系统目录下的旧文件。<br>3. 重启依赖该库的程序（让其重新加载）。</td>
-</tr>
-<tr>
-<td align="left"><strong>Makefile 中 .PHONY 的作用</strong></td>
-<td align="left">了解</td>
-<td align="left">声明“伪目标”。告诉 Make 工具这不是一个文件名，避免目录下存在同名文件时导致命令无法执行（如 <code>make clean</code>）。</td>
-</tr>
-</tbody></table></div>
+<div class="tag-plugin colorful folders"><details class="folder" index="0"><summary><p>[必问] 编译器的编译过程</p>
+</summary><div class="body"><ol><li><strong>预处理</strong> (.i)：宏替换、头文件展开、去注释。</li><li><strong>编译</strong> (.s)：将 C 代码转为汇编代码。</li><li><strong>汇编</strong> (.o)：将汇编转为机器码（二进制目标文件）。</li><li><strong>链接</strong> (.exe/.elf)：链接库文件，生成可执行程序。</li></ol></div></details><details class="folder" index="1"><summary><p>[必问] 宏定义（宏函数）和内联函数的区别</p>
+</summary><div class="body"><p><strong>宏</strong>：预处理阶段<strong>文本替换</strong>，无类型检查，难调试，无调用开销。<br><strong>内联函数 (inline)</strong>：编译阶段处理，<strong>有类型检查</strong>，可调试，编译器决定是否展开。短小函数推荐用 inline。</p></div></details><details class="folder" index="2"><summary><p>[了解] #{}和{}的区别</p>
+</summary><div class="body"><p><code>{}</code> 是代码块作用域符。<br><code>#{}</code> 这种写法在标准 C 中不存在（<code>#</code> 是预处理符，<code>##</code> 是连接符）。</p></div></details><details class="folder" index="3"><summary><p>[必问] 条件编译机制</p>
+</summary><div class="body"><p>利用 <code>#ifdef</code>, <code>#ifndef</code>, <code>#elif</code> 等指令，在编译时根据条件选择性地保留或丢弃代码块。常用于跨平台适配、调试开关。</p></div></details><details class="folder" index="4"><summary><p>[重点] #ifndef #define #endif的作用</p>
+</summary><div class="body"><p><strong>头文件卫士</strong>：防止头文件被重复包含（Double Inclusion），避免重定义错误。</p></div></details><details class="folder" index="5"><summary><p>[了解] #include &lt;&gt; 和 “” 的区别</p>
+</summary><div class="body"><p><code>&lt;&gt;</code>：直接去<strong>系统标准库路径</strong>查找。<br><code>""</code>：先在<strong>当前工程目录</strong>查找，找不到再去系统路径查找。</p></div></details><details class="folder" index="6"><summary><p>[重点] 什么是预编译，何时需要？</p>
+</summary><div class="body"><p>将不常改变的大型头文件预先编译成中间格式。<strong>场景</strong>：大型工程中，减少重复编译头文件的时间。</p></div></details><details class="folder" index="7"><summary><p>[必问] 动态库与静态库的区别</p>
+</summary><div class="body"><ol><li><strong>后缀名</strong>：</li></ol><ul><li>静态库：Linux <code>.a</code> / Windows <code>.lib</code></li><li>动态库：Linux <code>.so</code> / Windows <code>.dll</code></li></ul><ol start="2"><li><strong>链接方式</strong>：静态库代码打包进程序，体积大；动态库运行时加载，体积小。</li><li><strong>依赖性</strong>：静态库程序可独立运行；动态库程序依赖环境中的库文件。</li></ol></div></details><details class="folder" index="8"><summary><p>[了解] 动态库如何更新？</p>
+</summary><div class="body"><ol><li>编译新版 <code>.so</code> 文件。</li><li>替换系统目录下的旧文件。</li><li>重启依赖该库的程序（让其重新加载）。</li></ol></div></details><details class="folder" index="9"><summary><p>[了解] Makefile 中 .PHONY 的作用</p>
+</summary><div class="body"><p>声明“伪目标”。告诉 Make 工具这不是一个文件名，避免目录下存在同名文件时导致命令无法执行（如 <code>make clean</code>）。</p></div></details></div>
+
 <hr>
 <h3 id="第五部分：位运算、数据类型与逻辑"><a href="#第五部分：位运算、数据类型与逻辑" class="headerlink" title="第五部分：位运算、数据类型与逻辑"></a>第五部分：位运算、数据类型与逻辑</h3><p><em>嵌入式开发离不开位操作和对数据范围的敏感度。</em></p>
-<div class="md-table-scroll"><table>
-<thead>
-<tr>
-<th align="left">问题</th>
-<th align="left">级别</th>
-<th align="left">详细解答</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><strong>&amp;和&amp;&amp;的区别</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left"><strong>&amp; (按位与)</strong>：位操作，如 <code>0x31 &amp; 0x0f</code>。也用于取地址。<br><strong>&amp;&amp; (逻辑与)</strong>：逻辑判断，具有<strong>短路特性</strong>（前为假则不计算后）。</td>
-</tr>
-<tr>
-<td align="left"><strong>C语言中对位的操作指令</strong></td>
-<td align="left">了解</td>
-<td align="left"><code>&amp;</code> (与), `</td>
-</tr>
-<tr>
-<td align="left"><strong>现场写代码：判断flag并置位/复位</strong></td>
-<td align="left">实战</td>
-<td align="left"><code>char func(char a, bool flag) {</code><br>`  if(flag) return a</td>
-</tr>
-<tr>
-<td align="left"><strong>什么是大端序，什么是小端序</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>大端序</strong>：高位字节存低地址（网络传输常用）。<br><strong>小端序</strong>：低位字节存低地址（Intel/ARM 常用）。</td>
-</tr>
-<tr>
-<td align="left"><strong>sizeof与strlen的区别</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>sizeof</strong>：运算符，计算变量/类型占用的<strong>字节内存大小</strong>，包含字符串结尾的 <code>\0</code>。<br><strong>strlen</strong>：函数，计算字符串的<strong>有效字符长度</strong>，遇到 <code>\0</code> 停止，<strong>不包含</strong> <code>\0</code>。</td>
-</tr>
-<tr>
-<td align="left"><strong>数据类型取值范围 (16位)</strong></td>
-<td align="left">了解</td>
-<td align="left"><strong>unsigned short</strong>：0 ~ 65535<br><strong>short</strong>：-32768 ~ 32767</td>
-</tr>
-<tr>
-<td align="left"><strong>int类型的最大正整数加一是啥？</strong></td>
-<td align="left">了解</td>
-<td align="left">有符号整数溢出属于 <strong>C 标准未定义行为（UB）</strong>；在常见二补码平台且未触发激进编译优化时，通常表现为回绕成最小值（-2147483648）。</td>
-</tr>
-<tr>
-<td align="left"><strong>如何rand()实现范围随机</strong></td>
-<td align="left">了解</td>
-<td align="left">公式：<code>rand() % (max - min + 1) + min</code></td>
-</tr>
-</tbody></table></div>
+<div class="tag-plugin colorful folders"><details class="folder" index="0"><summary><p>[重点] &amp;和&amp;&amp;的区别</p>
+</summary><div class="body"><p><strong>&amp; (按位与)</strong>：位操作，如 <code>0x31 &amp; 0x0f</code>。也用于取地址。<br><strong>&amp;&amp; (逻辑与)</strong>：逻辑判断，具有<strong>短路特性</strong>（前为假则不计算后）。</p></div></details><details class="folder" index="1"><summary><p>[了解] C语言中对位的操作指令</p>
+</summary><div class="body"><p><code>&amp;</code> (与), <code>|</code> (或), <code>^</code> (异或), <code>~</code> (取反), <code>&lt;&lt;</code> (左移), <code>&gt;&gt;</code> (右移)。</p></div></details><details class="folder" index="2"><summary><p>[实战] 现场写代码：判断flag并置位/复位</p>
+</summary><div class="body"><figure class="highlight c"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="type">char</span> <span class="title function_">func</span><span class="params">(<span class="type">char</span> a, <span class="type">bool</span> flag)</span> {</span><br><span class="line">  <span class="keyword">if</span> (flag) <span class="keyword">return</span> a | (<span class="number">1</span> &lt;&lt; <span class="number">5</span>);  <span class="comment">// 置第5位</span></span><br><span class="line">  <span class="keyword">else</span> <span class="keyword">return</span> a &amp; ~(<span class="number">1</span> &lt;&lt; <span class="number">5</span>);      <span class="comment">// 清第5位</span></span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure></div></details><details class="folder" index="3"><summary><p>[必问] 什么是大端序，什么是小端序</p>
+</summary><div class="body"><p><strong>大端序</strong>：高位字节存低地址（网络传输常用）。<br><strong>小端序</strong>：低位字节存低地址（Intel/ARM 常用）。</p></div></details><details class="folder" index="4"><summary><p>[必问] sizeof与strlen的区别</p>
+</summary><div class="body"><p><strong>sizeof</strong>：运算符，计算变量/类型占用的<strong>字节内存大小</strong>，包含字符串结尾的 <code>\0</code>。<br><strong>strlen</strong>：函数，计算字符串的<strong>有效字符长度</strong>，遇到 <code>\0</code> 停止，<strong>不包含</strong> <code>\0</code>。</p></div></details><details class="folder" index="5"><summary><p>[了解] 数据类型取值范围 (16位)</p>
+</summary><div class="body"><p><strong>unsigned short</strong>：0 ~ 65535<br><strong>short</strong>：-32768 ~ 32767</p></div></details><details class="folder" index="6"><summary><p>[了解] int类型的最大正整数加一是啥？</p>
+</summary><div class="body"><p>有符号整数溢出属于 <strong>C 标准未定义行为（UB）</strong>；在常见二补码平台且未触发激进编译优化时，通常表现为回绕成最小值（-2147483648）。</p></div></details><details class="folder" index="7"><summary><p>[了解] 如何rand()实现范围随机</p>
+</summary><div class="body"><p>公式：<code>rand() % (max - min + 1) + min</code></p></div></details></div>
+
 <hr>
 <h3 id="第六部分：系统、编程规范与优化"><a href="#第六部分：系统、编程规范与优化" class="headerlink" title="第六部分：系统、编程规范与优化"></a>第六部分：系统、编程规范与优化</h3><p><em>考察工程经验和解决问题的能力。</em></p>
-<div class="md-table-scroll"><table>
-<thead>
-<tr>
-<th align="left">问题</th>
-<th align="left">级别</th>
-<th align="left">详细解答</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><strong>main函数是谁调用</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left">父进程（通常是 Shell 或启动脚本 <code>start.s</code> 中的引导代码）。</td>
-</tr>
-<tr>
-<td align="left"><strong>地址传参和值传参的区别</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left"><strong>值传参</strong>：复制一份数据，函数内修改不影响原数据。<br><strong>地址传参</strong>：传递指针，函数内可以通过指针修改原数据。</td>
-</tr>
-<tr>
-<td align="left"><strong>回调函数机制</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left">将函数指针作为参数传递给另一个函数，由后者在特定事件发生时调用。<strong>优点</strong>：解耦合、异步处理。<strong>缺点</strong>：逻辑跳跃，多层嵌套难维护（回调地狱）。</td>
-</tr>
-<tr>
-<td align="left"><strong>递归次数过多如何优化</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left">1. 改为<strong>非递归</strong>（循环）。<br>2. 限制递归深度。<br>3. 使用“异步任务队列”将递归转为迭代任务。</td>
-</tr>
-<tr>
-<td align="left"><strong>出现段错误的根本原因及场景</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>根本原因</strong>：访问了无效或受保护的内存地址。<br><strong>场景</strong>：<br>1. 访问野指针/空指针。<br>2. 数组下标越界。<br>3. 修改文字常量区（只读区）。<br>4. 栈溢出（无限递归）。</td>
-</tr>
-<tr>
-<td align="left"><strong>scanf/printf 的原理</strong></td>
-<td align="left">了解</td>
-<td align="left"><strong>scanf</strong>：从标准输入缓冲区读取，根据格式符解析，匹配失败会残留在缓冲区。<br><strong>printf</strong>：<strong>变参函数</strong>，数据先写入 IO 缓冲区，遇到 <code>\n</code> 或缓冲区满时才刷新到屏幕。</td>
-</tr>
-<tr>
-<td align="left"><strong>C语言程序代码优化方法</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>1. 算法层</strong>：选用高效算法/数据结构。<br><strong>2. 编译层</strong>：开启 <code>-O2/-O3</code> 优化，使用 <code>inline</code>。<br><strong>3. 循环层</strong>：循环展开，提取循环无关代码。<br><strong>4. 内存层</strong>：减少 <code>malloc</code>（用内存池），减少指针间接访问。<br><strong>5. 变量层</strong>：使用 <code>register</code>，减少全局变量，使用位运算代替乘除。</td>
-</tr>
-<tr>
-<td align="left"><strong>模块化与设计</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left"><strong>模块化</strong>：将系统拆分。<strong>不是越多越好</strong>，过多的模块会增加接口调用开销和系统复杂度。应追求“高内聚，低耦合”。</td>
-</tr>
-<tr>
-<td align="left"><strong>编程规范与命名法则</strong></td>
-<td align="left">了解</td>
-<td align="left"><strong>规范价值</strong>：提高可读性、减少维护成本、利于协作。<br><strong>命名法</strong>：<br>1. <strong>驼峰</strong> (<code>myVar</code>)。<br>2. <strong>下划线</strong> (<code>my_var</code>)。<br>3. <strong>全大写</strong> (<code>MAX_NUM</code>，用于常量/宏)。<br>4. <strong>匈牙利</strong> (<code>iCount</code>，i代表int)。</td>
-</tr>
-</tbody></table></div>
+<div class="tag-plugin colorful folders"><details class="folder" index="0"><summary><p>[重点] main函数是谁调用</p>
+</summary><div class="body"><p>父进程（通常是 Shell 或启动脚本 <code>start.s</code> 中的引导代码）。</p></div></details><details class="folder" index="1"><summary><p>[重点] 地址传参和值传参的区别</p>
+</summary><div class="body"><p><strong>值传参</strong>：复制一份数据，函数内修改不影响原数据。<br><strong>地址传参</strong>：传递指针，函数内可以通过指针修改原数据。</p></div></details><details class="folder" index="2"><summary><p>[必问] 回调函数机制</p>
+</summary><div class="body"><p>将函数指针作为参数传递给另一个函数，由后者在特定事件发生时调用。<strong>优点</strong>：解耦合、异步处理。<strong>缺点</strong>：逻辑跳跃，多层嵌套难维护（回调地狱）。</p></div></details><details class="folder" index="3"><summary><p>[重点] 递归次数过多如何优化</p>
+</summary><div class="body"><ol><li>改为<strong>非递归</strong>（循环）。</li><li>限制递归深度。</li><li>使用“异步任务队列”将递归转为迭代任务。</li></ol></div></details><details class="folder" index="4"><summary><p>[必问] 出现段错误的根本原因及场景</p>
+</summary><div class="body"><p><strong>根本原因</strong>：访问了无效或受保护的内存地址。<br><strong>场景</strong>：</p><ol><li>访问野指针/空指针。</li><li>数组下标越界。</li><li>修改文字常量区（只读区）。</li><li>栈溢出（无限递归）。</li></ol></div></details><details class="folder" index="5"><summary><p>[了解] scanf/printf 的原理</p>
+</summary><div class="body"><p><strong>scanf</strong>：从标准输入缓冲区读取，根据格式符解析，匹配失败会残留在缓冲区。<br><strong>printf</strong>：<strong>变参函数</strong>，数据先写入 IO 缓冲区，遇到 <code>\n</code> 或缓冲区满时才刷新到屏幕。</p></div></details><details class="folder" index="6"><summary><p>[必问] C语言程序代码优化方法</p>
+</summary><div class="body"><p><strong>1. 算法层</strong>：选用高效算法/数据结构。<br><strong>2. 编译层</strong>：开启 <code>-O2/-O3</code> 优化，使用 <code>inline</code>。<br><strong>3. 循环层</strong>：循环展开，提取循环无关代码。<br><strong>4. 内存层</strong>：减少 <code>malloc</code>（用内存池），减少指针间接访问。<br><strong>5. 变量层</strong>：使用 <code>register</code>，减少全局变量，使用位运算代替乘除。</p></div></details><details class="folder" index="7"><summary><p>[重点] 模块化与设计</p>
+</summary><div class="body"><p><strong>模块化</strong>：将系统拆分。<strong>不是越多越好</strong>，过多的模块会增加接口调用开销和系统复杂度。应追求“高内聚，低耦合”。</p></div></details><details class="folder" index="8"><summary><p>[了解] 编程规范与命名法则</p>
+</summary><div class="body"><p><strong>规范价值</strong>：提高可读性、减少维护成本、利于协作。<br><strong>命名法</strong>：</p><ol><li><strong>驼峰</strong> (<code>myVar</code>)。</li><li><strong>下划线</strong> (<code>my_var</code>)。</li><li><strong>全大写</strong> (<code>MAX_NUM</code>，用于常量/宏)。</li><li><strong>匈牙利</strong> (<code>iCount</code>，i代表int)。</li></ol></div></details></div>
+
 <hr>
 
 

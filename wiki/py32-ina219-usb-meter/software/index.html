@@ -232,7 +232,7 @@
     <div class="top bread-nav footnote"><div class="top-row"><div class="left" id="breadcrumb"><a class="cap breadcrumb" href="/">主页</a>
 <span class="sep"></span><a class="cap breadcrumb" id="menu" href="/wiki/">文档</a><span class="sep"></span><a class="cap breadcrumb" id="proj" href="/wiki/py32-ina219-usb-meter/">USB功率计</a>
 </div></div><div class="meta-row">
-<div class="flex-row" id="post-meta"><span class="text created">更新于：<time datetime="2026-10-01T13:16:09.156Z">2026-10-01</time></span></div>
+<div class="flex-row" id="post-meta"><span class="text created">更新于：<time datetime="2026-12-27T16:58:41.567Z">2026-12-28</time></span></div>
 </div></div>
     
     <div class="bottom only-title">
@@ -286,11 +286,10 @@
 <h4 id="2-2-INA219-驱动模块-ina219-c"><a href="#2-2-INA219-驱动模块-ina219-c" class="headerlink" title="2.2 INA219 驱动模块 (ina219.c)"></a>2.2 INA219 驱动模块 (<code>ina219.c</code>)</h4><p>核心是 <strong>I2C 寄存器操作</strong>。</p>
 <ul>
 <li><strong>配置</strong>: 写入 <code>Configuration Register</code> (0x00)，设置增益 (Gain) 和 ADC 精度 (如 12-bit)。</li>
-<li><strong>校准</strong>: 这里的关键是 <code>Calibration Register</code> (0x05)。代码中会根据采样电阻（2mΩ）计算一个校准值写入该寄存器，使得芯片能直接返回正确的电流值，或者读取原始电压值在 MCU 内部计算。<ul>
-<li><em>Wiki 提示</em>: 项目文档提到需要修改 <code>main.c</code> 中的 <code>CURRENT_CALIBRATION</code> 宏，这通常是用于微调最终的电流读数系数。</li>
+<li><strong>校准</strong>: 这里的关键是 <code>Calibration Register</code> (0x05)。代码中会根据采样电阻（2mΩ）计算一个校准值写入该寄存器，使得芯片能直接返回正确的电流值，或者读取原始电压值在 MCU 内部计算。</li>
 </ul>
-</li>
-</ul>
+<div class="tag-plugin colorful note" color="blue"><div class="title">提示</div><div class="body"><p>项目文档提到需要修改 main.c 中的 CURRENT_CALIBRATION 宏，这通常是用于微调最终的电流读数系数。</p></div></div>
+
 <h4 id="2-3-OLED-显示模块-ssd1306-c"><a href="#2-3-OLED-显示模块-ssd1306-c" class="headerlink" title="2.3 OLED 显示模块 (ssd1306.c)"></a>2.3 OLED 显示模块 (<code>ssd1306.c</code>)</h4><p>典型的 <strong>FrameBuffer (显存缓冲)</strong> 机制。</p>
 <ul>
 <li>MCU 内存中开辟一个 <code>128 * 32 / 8</code> 字节的数组作为显存 (<code>GRAM</code>)。</li>

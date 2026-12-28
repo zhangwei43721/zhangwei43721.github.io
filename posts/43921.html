@@ -266,14 +266,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;58575&#x2F;" title="IOS小火箭教程">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;15440&#x2F;" title="Linux命令速查手册">
   
   
-  <span class="ui-collection__initial" aria-hidden="true">I</span>
+  <span class="ui-collection__initial" aria-hidden="true">L</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">IOS小火箭教程</span>
+      <span class="ui-collection__title">Linux命令速查手册</span>
       
       
     </span>
@@ -292,6 +292,42 @@
     <span class="ui-collection__content">
       
       <span class="ui-collection__title">用ai批量生成课设报告</span>
+      
+      
+    </span>
+  
+  
+  
+</a>
+
+  
+    
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;58575&#x2F;" title="IOS小火箭教程">
+  
+  
+  <span class="ui-collection__initial" aria-hidden="true">I</span>
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">IOS小火箭教程</span>
+      
+      
+    </span>
+  
+  
+  
+</a>
+
+  
+    
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;3106&#x2F;" title="Vim技巧整理">
+  
+  
+  <span class="ui-collection__initial" aria-hidden="true">V</span>
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">Vim技巧整理</span>
       
       
     </span>
@@ -338,24 +374,6 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;3106&#x2F;" title="Vim技巧整理">
-  
-  
-  <span class="ui-collection__initial" aria-hidden="true">V</span>
-  
-    <span class="ui-collection__content">
-      
-      <span class="ui-collection__title">Vim技巧整理</span>
-      
-      
-    </span>
-  
-  
-  
-</a>
-
-  
-    
 <a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;114521&#x2F;" title="为博客搭建免费图床">
   
   
@@ -382,24 +400,6 @@
     <span class="ui-collection__content">
       
       <span class="ui-collection__title">嘉立创EDA 核心快捷键与实用技巧速查</span>
-      
-      
-    </span>
-  
-  
-  
-</a>
-
-  
-    
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;posts&#x2F;11721&#x2F;" title="图形化Git使用指南">
-  
-  
-  <span class="ui-collection__initial" aria-hidden="true">图</span>
-  
-    <span class="ui-collection__content">
-      
-      <span class="ui-collection__title">图形化Git使用指南</span>
       
       
     </span>
@@ -478,25 +478,25 @@
 </ol>
 <p><img class="lazy" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAABGdBTUEAALGPC/xhBQAAADhlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAAqACAAQAAAABAAAAAaADAAQAAAABAAAAAQAAAADa6r/EAAAAC0lEQVQIHWNgAAIAAAUAAY27m/MAAAAASUVORK5CYII=" data-src="https://image.skyforever.top/blog/2026/08/a7ed34cac5822d30a605050bc2abd8d5.png" alt="构建文件所在目录" onerror="this.onerror&#x3D;null;this.src&#x3D;&quot;&#x2F;images&#x2F;stellar-error.491ee870f4940739.svg&quot;"></p>
 <ol start="2">
-<li><p>通过 ninja 的 <code>compdb</code> 工具导出编译数据库：</p>
-<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">ninja -C ./ -t compdb cxx cc &gt; compile_commands.json</span><br></pre></td></tr></tbody></table></figure>
-<blockquote>
-<p>注：该命令本质上是将 <code>ninja -C ./ -t compdb cxx cc</code> 导出的编译信息重定向到 <code>compile_commands.json</code> 文件中。</p>
-</blockquote>
-</li>
+<li>通过 ninja 的 <code>compdb</code> 工具导出编译数据库：<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">ninja -C ./ -t compdb cxx cc &gt; compile_commands.json</span><br></pre></td></tr></tbody></table></figure></li>
+</ol>
+<div class="tag-plugin colorful note" color="blue"><div class="title">说明</div><div class="body"><p>该命令本质上是将 ninja -C ./ -t compdb cxx cc 导出的编译信息重定向到 compile_commands.json 文件中。</p></div></div>
+
+<ol start="3">
 <li><p>将生成的 <code>compile_commands.json</code> 移动到 OpenHarmony 源码根目录下：</p>
 <figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">mv</span> ./compile_commands.json ../../../</span><br></pre></td></tr></tbody></table></figure>
 </li>
-<li><p>编写自动化一键脚本（可选）：<br>在修改 OpenHarmony 模块结构或增删源文件时，<code>compile_commands.json</code> 需要重新生成。可将上述步骤封装为 Bash 脚本：</p>
+<li><p>编写自动化一键脚本（可选）：<br>在修改 OpenHarmony 模块结构或增删源文件时，<code>compile_commands.json</code> 需要重新生成。</p>
 </li>
 </ol>
-<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">#!/bin/bash</span></span><br><span class="line"></span><br><span class="line">workspace=~/workspace/OpenHarmony-v3.1-Release/</span><br><span class="line">build_dir=<span class="variable">$workspace</span>/out/hispark_pegasus/wifiiot_hispark_pegasus/</span><br><span class="line"></span><br><span class="line"><span class="built_in">cd</span> <span class="string">"<span class="variable">$build_dir</span>"</span></span><br><span class="line"></span><br><span class="line"><span class="comment"># 1. 导出编译数据库</span></span><br><span class="line">ninja -C <span class="string">"<span class="variable">$build_dir</span>"</span> -t compdb cxx cc &gt; compile_commands.json</span><br><span class="line"></span><br><span class="line"><span class="comment"># 2. 移动到源码根目录</span></span><br><span class="line"><span class="built_in">mv</span> compile_commands.json <span class="string">"<span class="variable">$workspace</span>"</span></span><br></pre></td></tr></tbody></table></figure>
+<details class="tag-plugin colorful folding"><summary><p>展开查看自动化一键脚本（可选）</p>
+</summary><div class="body"><figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">#!/bin/bash</span></span><br><span class="line"></span><br><span class="line">workspace=~/workspace/OpenHarmony-v3.1-Release/</span><br><span class="line">build_dir=<span class="variable">$workspace</span>/out/hispark_pegasus/wifiiot_hispark_pegasus/</span><br><span class="line"></span><br><span class="line"><span class="built_in">cd</span> <span class="string">"<span class="variable">$build_dir</span>"</span></span><br><span class="line"></span><br><span class="line"><span class="comment"># 1. 导出编译数据库</span></span><br><span class="line">ninja -C <span class="string">"<span class="variable">$build_dir</span>"</span> -t compdb cxx cc &gt; compile_commands.json</span><br><span class="line"></span><br><span class="line"><span class="comment"># 2. 移动到源码根目录</span></span><br><span class="line"><span class="built_in">mv</span> compile_commands.json <span class="string">"<span class="variable">$workspace</span>"</span></span><br></pre></td></tr></tbody></table></figure> </div></details>
 
 <hr>
-<h2 id="配置方案"><a href="#配置方案" class="headerlink" title="配置方案"></a>配置方案</h2><div class="tag-plugin tabs" id="tab_16"><div class="nav-tabs"><div class="tab"><a href="#tab_16-1">方案一：微软官方插件</a></div><div class="tab active"><a href="#tab_16-2">方案二：切换到 Clangd（推荐）</a></div></div><div class="tab-content"><div class="tab-pane" id="tab_16-1"><p>如果不想换插件，可以直接配置 <code>.vscode/c_cpp_properties.json</code>，让它读取编译数据库，不再自己扫描头文件：</p>
+<h2 id="配置方案"><a href="#配置方案" class="headerlink" title="配置方案"></a>配置方案</h2><div class="tag-plugin tabs" id="tab_39"><div class="nav-tabs"><div class="tab"><a href="#tab_39-1">方案一：微软官方插件</a></div><div class="tab active"><a href="#tab_39-2">方案二：切换到 Clangd（推荐）</a></div></div><div class="tab-content"><div class="tab-pane" id="tab_39-1"><p>如果不想换插件，可以直接配置 <code>.vscode/c_cpp_properties.json</code>，让它读取编译数据库，不再自己扫描头文件：</p>
 <figure class="highlight json"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line"><span class="punctuation">{</span></span><br><span class="line">  <span class="attr">"configurations"</span><span class="punctuation">:</span> <span class="punctuation">[</span></span><br><span class="line">    <span class="punctuation">{</span></span><br><span class="line">      <span class="attr">"name"</span><span class="punctuation">:</span> <span class="string">"OpenHarmony"</span><span class="punctuation">,</span></span><br><span class="line">      <span class="comment">// 指定编译数据库路径，避免全局递归扫描</span></span><br><span class="line">      <span class="attr">"compileCommands"</span><span class="punctuation">:</span> <span class="string">"${workspaceFolder}/compile_commands.json"</span></span><br><span class="line">    <span class="punctuation">}</span></span><br><span class="line">  <span class="punctuation">]</span><span class="punctuation">,</span></span><br><span class="line">  <span class="attr">"version"</span><span class="punctuation">:</span> <span class="number">4</span></span><br><span class="line"><span class="punctuation">}</span></span><br></pre></td></tr></tbody></table></figure>
 
-<p>配置后插件直接通过编译数据库找头文件和宏定义，不会再在后台狂扫 20GB 源码，跳转速度会明显提升。</p></div><div class="tab-pane active" id="tab_16-2"><p>想要更极致的秒级跳转和更低的内存占用，推荐切换到 Clangd。</p>
+<p>配置后插件直接通过编译数据库找头文件和宏定义，不会再在后台狂扫 20GB 源码，跳转速度会明显提升。</p></div><div class="tab-pane active" id="tab_39-2"><p>想要更极致的秒级跳转和更低的内存占用，推荐切换到 Clangd。</p>
 <h4 id="1-本地安装后端"><a href="#1-本地安装后端" class="headerlink" title="1. 本地安装后端"></a>1. 本地安装后端</h4><p>VS Code 的 <code>clangd</code> 插件只是客户端，电脑本地需要先安装好后端程序：</p>
 <ul>
 <li><strong>官方预编译安装包</strong>：前往 <a target="_blank" rel="noopener" href="https://github.com/clangd/clangd/releases" data-md-link=""><span class="md-link-icon ui-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="currentColor"><g opacity=".5"><path d="M19.7388 4.26118C17.0572 1.57961 12.7095 1.57961 10.0279 4.26118L9.30707 4.98203C9.01418 5.27492 9.01418 5.7498 9.30707 6.04269C9.59997 6.33558 10.0748 6.33558 10.3677 6.04269L11.0886 5.32184C13.1844 3.22605 16.5823 3.22605 18.6781 5.32184C20.7739 7.41763 20.7739 10.8156 18.6781 12.9114L17.9573 13.6322C17.6644 13.9251 17.6644 14.4 17.9573 14.6929C18.2502 14.9858 18.725 14.9858 19.0179 14.6929L19.7388 13.972C22.4203 11.2905 22.4203 6.94276 19.7388 4.26118Z"></path><path d="M6.04269 9.30707C6.33558 9.59997 6.33558 10.0748 6.04269 10.3677L5.32184 11.0886C3.22605 13.1844 3.22605 16.5823 5.32184 18.6781C7.41763 20.7739 10.8156 20.7739 12.9114 18.6781L13.6322 17.9573C13.9251 17.6644 14.4 17.6644 14.6929 17.9573C14.9858 18.2501 14.9858 18.725 14.6929 19.0179L13.972 19.7388C11.2905 22.4203 6.94276 22.4203 4.26118 19.7388C1.57961 17.0572 1.57961 12.7095 4.26118 10.0279L4.98203 9.30707C5.27492 9.01418 5.7498 9.01418 6.04269 9.30707Z"></path></g><path d="M14.6933 9.30707C14.9862 9.59997 14.9862 10.0748 14.6933 10.3677L10.3682 14.6928C10.0753 14.9857 9.60045 14.9857 9.30756 14.6928C9.01467 14.3999 9.01467 13.9251 9.30756 13.6322L13.6327 9.30707C13.9255 9.01418 14.4004 9.01418 14.6933 9.30707Z"></path></g></svg></span>Clangd Releases 页面</a> 下载对应系统的压缩包（解压后将 <code>bin/clangd</code> 路径加入系统环境变量 <code>PATH</code> 即可）。</li>
@@ -527,7 +527,7 @@
 <p>也可以在导出 <code>compile_commands.json</code> 文件时用 <code>sed</code> 顺手把不兼容参数删掉：</p>
 <figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">#!/bin/bash</span></span><br><span class="line"></span><br><span class="line">workspace=~/workspace/OpenHarmony-v3.1-Release/</span><br><span class="line">build_dir=<span class="string">"<span class="variable">$workspace</span>/out/hispark_pegasus/wifiiot_hispark_pegasus/"</span></span><br><span class="line"></span><br><span class="line"><span class="built_in">cd</span> <span class="string">"<span class="variable">$build_dir</span>"</span></span><br><span class="line"></span><br><span class="line"><span class="comment"># 1. 导出编译数据库</span></span><br><span class="line">ninja -C <span class="string">"<span class="variable">$build_dir</span>"</span> -t compdb cxx cc &gt; compile_commands.json</span><br><span class="line"></span><br><span class="line"><span class="comment"># 2. 清洗 GCC 专有参数</span></span><br><span class="line">sed -i <span class="string">'s/-fno-optimize-strlen//g'</span> compile_commands.json</span><br><span class="line">sed -i <span class="string">'s/-freorder-blocks-algorithm=simple//g'</span> compile_commands.json</span><br><span class="line">sed -i <span class="string">'s/-mno-small-data-limit=0//g'</span> compile_commands.json</span><br><span class="line">sed -i <span class="string">'s/-fno-aggressive-loop-optimizations//g'</span> compile_commands.json</span><br><span class="line">sed -i <span class="string">'s/-msave-restore//g'</span> compile_commands.json</span><br><span class="line">sed -i <span class="string">'s/  / /g'</span> compile_commands.json</span><br><span class="line"></span><br><span class="line"><span class="comment"># 3. 移动到工程根目录</span></span><br><span class="line"><span class="built_in">mv</span> compile_commands.json <span class="string">"<span class="variable">$workspace</span>"</span></span><br></pre></td></tr></tbody></table></figure>
 
-<h4 id="4-检查生效"><a href="#4-检查生效" class="headerlink" title="4. 检查生效"></a>4. 检查生效</h4><p>打开 VS Code，看底部状态栏的 <code>clangd: idle</code>，只要在转圈说明正在建索引。如果没反应，按 <code>Ctrl + Shift + P</code> 执行 <code>clangd: Restart language server</code> 重启即可。</p>
+<h4 id="4-检查生效"><a href="#4-检查生效" class="headerlink" title="4. 检查生效"></a>4. 检查生效</h4><p>打开 VS Code，看底部状态栏的 <code>clangd: idle</code>，只要在转圈说明正在建索引。如果没反应，按 <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd> 执行 <code>clangd: Restart language server</code> 重启即可。</p>
 <p><img class="lazy" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAABGdBTUEAALGPC/xhBQAAADhlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAAqACAAQAAAABAAAAAaADAAQAAAABAAAAAQAAAADa6r/EAAAAC0lEQVQIHWNgAAIAAAUAAY27m/MAAAAASUVORK5CYII=" data-src="https://image.skyforever.top/blog/2026/08/6f0bd9812174568abbb79bf44587ccc3.png" alt="编辑器底部状态栏运行状态" onerror="this.onerror&#x3D;null;this.src&#x3D;&quot;&#x2F;images&#x2F;stellar-error.491ee870f4940739.svg&quot;"></p></div></div></div>
 
 
@@ -537,7 +537,7 @@
 
 
 </article>
-<div class="article-tags slide-up"><a class="tag" href="/tags/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>开发环境</a><a class="tag" href="/tags/C-C/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>C&#x2F;C++</a><a class="tag" href="/tags/VSCode/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>VSCode</a><a class="tag" href="/tags/OpenHarmony/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>OpenHarmony</a><a class="tag" href="/tags/Clangd/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>Clangd</a></div>
+<div class="article-tags slide-up"><a class="tag" href="/tags/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>开发环境</a><a class="tag" href="/tags/VSCode/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>VSCode</a><a class="tag" href="/tags/C-C/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>C&#x2F;C++</a><a class="tag" href="/tags/OpenHarmony/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>OpenHarmony</a><a class="tag" href="/tags/Clangd/"><svg class="icon" viewBox="0 0 1 1" data-icon="default:hashtag" aria-hidden="true"></svg>Clangd</a></div>
 
 
   <div class="article-share slide-up" id="share">

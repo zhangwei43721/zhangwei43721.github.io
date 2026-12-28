@@ -401,24 +401,6 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;Linux%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B&#x2F;" title="Linux系统编程面试题整理">
-  
-  
-  <span class="ui-collection__initial" aria-hidden="true">L</span>
-  
-    <span class="ui-collection__content">
-      
-      <span class="ui-collection__title">Linux系统编程面试题整理</span>
-      
-      
-    </span>
-  
-  
-  
-</a>
-
-  
-    
 <a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;C%E8%AF%AD%E8%A8%80%E6%95%B4%E7%90%86&#x2F;" title="C语言面试题整理">
   
   
@@ -473,6 +455,24 @@
 
   
     
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;Linux%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B&#x2F;" title="Linux系统编程面试题整理">
+  
+  
+  <span class="ui-collection__initial" aria-hidden="true">L</span>
+  
+    <span class="ui-collection__content">
+      
+      <span class="ui-collection__title">Linux系统编程面试题整理</span>
+      
+      
+    </span>
+  
+  
+  
+</a>
+
+  
+    
 <a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84&#x2F;" title="数据结构面试题整理">
   
   
@@ -491,14 +491,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;%E6%A8%A1%E7%94%B5%E6%95%B0%E7%94%B5%E4%B8%8E%E7%A1%AC%E4%BB%B6&#x2F;" title="模电数电与硬件面试题整理">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;%E6%96%87%E4%BB%B6IO&#x2F;" title="文件IO面试题整理">
   
   
-  <span class="ui-collection__initial" aria-hidden="true">模</span>
+  <span class="ui-collection__initial" aria-hidden="true">文</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">模电数电与硬件面试题整理</span>
+      <span class="ui-collection__title">文件IO面试题整理</span>
       
       
     </span>
@@ -509,14 +509,14 @@
 
   
     
-<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;%E6%96%87%E4%BB%B6IO&#x2F;" title="文件IO面试题整理">
+<a class="ui-collection__item ui-interactive card-hover card-hover--spotlight" href="&#x2F;data&#x2F;ESI&#x2F;%E6%A8%A1%E7%94%B5%E6%95%B0%E7%94%B5%E4%B8%8E%E7%A1%AC%E4%BB%B6&#x2F;" title="模电数电与硬件面试题整理">
   
   
-  <span class="ui-collection__initial" aria-hidden="true">文</span>
+  <span class="ui-collection__initial" aria-hidden="true">模</span>
   
     <span class="ui-collection__content">
       
-      <span class="ui-collection__title">文件IO面试题整理</span>
+      <span class="ui-collection__title">模电数电与硬件面试题整理</span>
       
       
     </span>
@@ -595,251 +595,59 @@
 
 
 <h3 id="第一板块：进程管理"><a href="#第一板块：进程管理" class="headerlink" title="第一板块：进程管理"></a>第一板块：进程管理</h3><p>这部分考察对操作系统核心概念的理解，以及进程的生命周期。</p>
-<div class="md-table-scroll"><table>
-<thead>
-<tr>
-<th align="left">问题</th>
-<th align="left">级别</th>
-<th align="left">详细解答</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><strong>什么是进程</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left">进程是一个正在执行的程序，也是 CPU 资源分配的基本实体。<br>进程在系统的进程队列 (<code>task list</code>) 中调度，该队列由进程控制块 (<code>task_struct</code>) 组成。一个 <code>task_struct</code> 管理一个进程。系统会为进程分配一个虚拟内存空间，通过页表映射到物理内存。</td>
-</tr>
-<tr>
-<td align="left"><strong>进程控制块 (PCB) 包含哪些信息</strong></td>
-<td align="left">了解</td>
-<td align="left">1. <strong>身份信息</strong>：进程ID (PID)、用户ID (UID)、组ID (GID)。<br>2. <strong>状态信息</strong>：程序计数器 (PC)、CPU 寄存器值、进程状态 (就绪/执行/阻塞等)。<br>3. <strong>内存信息</strong>：描述虚拟内存分配的地址信息。<br>4. <strong>文件信息</strong>：文件描述符表 (指向 <code>file</code> 结构体)、当前工作目录。<br>5. <strong>资源控制</strong>：资源上限、控制终端信息。</td>
-</tr>
-<tr>
-<td align="left"><strong>进程有哪些状态</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left">1. <strong>创建态</strong>：申请 PCB，分配资源，未完成则卡在此状态。<br>2. <strong>就绪态</strong>：已准备好，只差 CPU 时间片。<br>3. <strong>执行态</strong>：正在 CPU 上运行。<br>4. <strong>睡眠态 (阻塞态)</strong>：调用 <code>sleep</code>, <code>wait</code>, <code>pause</code> 等函数，等待事件。<br>5. <strong>暂停态</strong>：收到暂停信号 (<code>SIGSTOP</code>)。<br>6. <strong>僵尸态</strong>：进程退出但未被父进程回收。<br>7. <strong>死亡态</strong>：进程退出且已被回收。</td>
-</tr>
-<tr>
-<td align="left"><strong>进程状态是如何切换的</strong></td>
-<td align="left"></td>
-<td align="left">● <strong>就绪 → 运行</strong>：调度器选中。<br>● <strong>运行 → 就绪</strong>：时间片用完或被高优先级抢占。<br>● <strong>运行 → 阻塞</strong>：等待 I/O 或事件。<br>● <strong>阻塞 → 就绪</strong>：事件完成。<br>● <strong>运行 → 终止</strong>：执行结束。</td>
-</tr>
-<tr>
-<td align="left"><strong>进程的虚拟内存空间机制</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>概念</strong>：物理 CPU 只有一个，但通过虚拟化让每个进程认为自己独占 CPU 和内存。<br><strong>过程</strong>：进程加载时，内核创建 <code>task_struct</code> 和 <code>mm_struct</code> (虚拟地址描述符)。<br><strong>地址空间</strong>：本质是内核中的一张表，将内存分区域。进程运行时，通过 MMU 和页表将虚拟地址映射到物理内存。</td>
-</tr>
-<tr>
-<td align="left"><strong>设计虚拟地址的好处</strong></td>
-<td align="left">了解</td>
-<td align="left">1. <strong>独立性</strong>：链接器可设定固定地址，无需关心实际物理地址。<br>2. <strong>节省内存</strong>：共享代码 (如库文件) 在物理内存只存一份，映射给多进程。<br>3. <strong>利用碎片</strong>：虚拟地址连续，但物理地址可以离散。</td>
-</tr>
-<tr>
-<td align="left"><strong>Linux中子进程从父进程继承了什么</strong></td>
-<td align="left">了解</td>
-<td align="left">用户ID/组ID、环境变量、堆栈、共享内存、<strong>打开的文件描述符</strong>、当前工作目录、根目录、信号屏蔽字、资源限制、控制终端。</td>
-</tr>
-<tr>
-<td align="left"><strong>Linux中子进程独有的属性</strong></td>
-<td align="left">了解</td>
-<td align="left"><strong>进程号 (PID)</strong>、父进程号 (PPID)、自己的文件描述符拷贝、运行时间数据、<strong>文件锁</strong> (子进程不继承父进程的锁)。</td>
-</tr>
-<tr>
-<td align="left"><strong>fork() 与 vfork() 的区别</strong></td>
-<td align="left">重点</td>
-<td align="left"><strong>fork()</strong>：创建子进程，子进程<strong>复制</strong>父进程的地址空间 (写时复制)。<br><strong>vfork()</strong>：创建子进程，子进程与父进程<strong>共享</strong>地址空间。子进程必须先调用 <code>exec</code> 或 <code>_exit()</code>（注意不能调标准库 <code>exit()</code>，否则会刷新并破坏父进程共享的 stdio 缓冲区）。效率高但危险。</td>
-</tr>
-<tr>
-<td align="left"><strong>system 和 exec 函数族</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left"><strong>exec 族</strong> (如 <code>execl</code>)：执行新程序，<strong>取代</strong>当前进程的代码段、数据段。调用后原进程代码不再执行（我变成你）。<br><strong>system</strong>：在当前进程中调用 shell 执行命令，执行完后<strong>继续执行</strong>后面的代码（我找人帮你干活）。</td>
-</tr>
-<tr>
-<td align="left"><strong>exit、_exit、_Exit的区别</strong></td>
-<td align="left"></td>
-<td align="left"><strong>exit</strong>：标准 C 库函数。终止进程前会<strong>清理缓冲区</strong> (如 printf 内容)、调用 <code>atexit</code> 注册的函数、关闭文件。<br><strong>_exit / _Exit</strong>：系统调用。<strong>立即终止</strong>进程，不清理缓冲区。</td>
-</tr>
-<tr>
-<td align="left"><strong>进程调度的方法</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left">1. <strong>SCHED_FIFO</strong> (实时)：先来先服务，一直运行直到退出或放弃。<br>2. <strong>SCHED_RR</strong> (实时)：时间片轮转。<br>3. <strong>SCHED_OTHER</strong> (非实时)：普通分时调度 (CFS)。<br>实时进程会抢占非实时进程。</td>
-</tr>
-<tr>
-<td align="left"><strong>守护进程及设计步骤</strong></td>
-<td align="left">了解</td>
-<td align="left"><strong>定义</strong>：后台运行，脱离终端控制，通常用于系统服务。<br><strong>步骤</strong>：<br>1. <code>fork()</code> 创建子进程，父进程退出 (变孤儿)。<br>2. <code>setsid()</code> 创建新会话 (脱离控制终端)。<br>3. <code>chdir("/")</code> 改变工作目录 (防占用挂载点)。<br>4. <code>umask(0)</code> 重设文件掩码。<br>5. <code>close()</code> 关闭无用文件描述符 (0,1,2)。</td>
-</tr>
-</tbody></table></div>
+<div class="tag-plugin colorful folders"><details class="folder" index="0"><summary><p>[必问] 什么是进程</p>
+</summary><div class="body"><p>进程是一个正在执行的程序，也是 CPU 资源分配的基本实体。<br>进程在系统的进程队列 (<code>task list</code>) 中调度，该队列由进程控制块 (<code>task_struct</code>) 组成。一个 <code>task_struct</code> 管理一个进程。系统会为进程分配一个虚拟内存空间，通过页表映射到物理内存。</p></div></details><details class="folder" index="1"><summary><p>[了解] 进程控制块 (PCB) 包含哪些信息</p>
+</summary><div class="body"><ol><li><strong>身份信息</strong>：进程ID (PID)、用户ID (UID)、组ID (GID)。</li><li><strong>状态信息</strong>：程序计数器 (PC)、CPU 寄存器值、进程状态 (就绪/执行/阻塞等)。</li><li><strong>内存信息</strong>：描述虚拟内存分配的地址信息。</li><li><strong>文件信息</strong>：文件描述符表 (指向 <code>file</code> 结构体)、当前工作目录。</li><li><strong>资源控制</strong>：资源上限、控制终端信息。</li></ol></div></details><details class="folder" index="2"><summary><p>[重点] 进程有哪些状态</p>
+</summary><div class="body"><ol><li><strong>创建态</strong>：申请 PCB，分配资源，未完成则卡在此状态。</li><li><strong>就绪态</strong>：已准备好，只差 CPU 时间片。</li><li><strong>执行态</strong>：正在 CPU 上运行。</li><li><strong>睡眠态 (阻塞态)</strong>：调用 <code>sleep</code>, <code>wait</code>, <code>pause</code> 等函数，等待事件。</li><li><strong>暂停态</strong>：收到暂停信号 (<code>SIGSTOP</code>)。</li><li><strong>僵尸态</strong>：进程退出但未被父进程回收。</li><li><strong>死亡态</strong>：进程退出且已被回收。</li></ol></div></details><details class="folder" index="3"><summary><p>进程状态是如何切换的</p>
+</summary><div class="body"><ul><li><strong>就绪 → 运行</strong>：调度器选中。</li><li><strong>运行 → 就绪</strong>：时间片用完或被高优先级抢占。</li><li><strong>运行 → 阻塞</strong>：等待 I/O 或事件。</li><li><strong>阻塞 → 就绪</strong>：事件完成。</li><li><strong>运行 → 终止</strong>：执行结束。</li></ul></div></details><details class="folder" index="4"><summary><p>[必问] 进程的虚拟内存空间机制</p>
+</summary><div class="body"><p><strong>概念</strong>：物理 CPU 只有一个，但通过虚拟化让每个进程认为自己独占 CPU 和内存。<br><strong>过程</strong>：进程加载时，内核创建 <code>task_struct</code> 和 <code>mm_struct</code> (虚拟地址描述符)。<br><strong>地址空间</strong>：本质是内核中的一张表，将内存分区域。进程运行时，通过 MMU 和页表将虚拟地址映射到物理内存。</p></div></details><details class="folder" index="5"><summary><p>[了解] 设计虚拟地址的好处</p>
+</summary><div class="body"><ol><li><strong>独立性</strong>：链接器可设定固定地址，无需关心实际物理地址。</li><li><strong>节省内存</strong>：共享代码 (如库文件) 在物理内存只存一份，映射给多进程。</li><li><strong>利用碎片</strong>：虚拟地址连续，但物理地址可以离散。</li></ol></div></details><details class="folder" index="6"><summary><p>[了解] Linux中子进程从父进程继承了什么</p>
+</summary><div class="body"><p>用户ID/组ID、环境变量、堆栈、共享内存、<strong>打开的文件描述符</strong>、当前工作目录、根目录、信号屏蔽字、资源限制、控制终端。</p></div></details><details class="folder" index="7"><summary><p>[了解] Linux中子进程独有的属性</p>
+</summary><div class="body"><p><strong>进程号 (PID)</strong>、父进程号 (PPID)、自己的文件描述符拷贝、运行时间数据、<strong>文件锁</strong> (子进程不继承父进程的锁)。</p></div></details><details class="folder" index="8"><summary><p>[重点] fork() 与 vfork() 的区别</p>
+</summary><div class="body"><p><strong>fork()</strong>：创建子进程，子进程<strong>复制</strong>父进程的地址空间 (写时复制)。<br><strong>vfork()</strong>：创建子进程，子进程与父进程<strong>共享</strong>地址空间。子进程必须先调用 <code>exec</code> 或 <code>_exit()</code>（注意不能调标准库 <code>exit()</code>，否则会刷新并破坏父进程共享的 stdio 缓冲区）。效率高但危险。</p></div></details><details class="folder" index="9"><summary><p>[重点] system 和 exec 函数族</p>
+</summary><div class="body"><p><strong>exec 族</strong> (如 <code>execl</code>)：执行新程序，<strong>取代</strong>当前进程的代码段、数据段。调用后原进程代码不再执行（我变成你）。<br><strong>system</strong>：在当前进程中调用 shell 执行命令，执行完后<strong>继续执行</strong>后面的代码（我找人帮你干活）。</p></div></details><details class="folder" index="10"><summary><p>exit、_exit、_Exit的区别</p>
+</summary><div class="body"><p><strong>exit</strong>：标准 C 库函数。终止进程前会<strong>清理缓冲区</strong> (如 printf 内容)、调用 <code>atexit</code> 注册的函数、关闭文件。<br><strong>_exit / _Exit</strong>：系统调用。<strong>立即终止</strong>进程，不清理缓冲区。</p></div></details><details class="folder" index="11"><summary><p>[重点] 进程调度的方法</p>
+</summary><div class="body"><ol><li><strong>SCHED_FIFO</strong> (实时)：先来先服务，一直运行直到退出或放弃。</li><li><strong>SCHED_RR</strong> (实时)：时间片轮转。</li><li><strong>SCHED_OTHER</strong> (非实时)：普通分时调度 (CFS)。<br>实时进程会抢占非实时进程。</li></ol></div></details><details class="folder" index="12"><summary><p>[了解] 守护进程及设计步骤</p>
+</summary><div class="body"><p><strong>定义</strong>：后台运行，脱离终端控制，通常用于系统服务。<br><strong>步骤</strong>：</p><ol><li><code>fork()</code> 创建子进程，父进程退出 (变孤儿)。</li><li><code>setsid()</code> 创建新会话 (脱离控制终端)。</li><li><code>chdir("/")</code> 改变工作目录 (防占用挂载点)。</li><li><code>umask(0)</code> 重设文件掩码。</li><li><code>close()</code> 关闭无用文件描述符 (0,1,2)。</li></ol></div></details></div>
+
 <hr>
 <h3 id="第二板块：进程间通信"><a href="#第二板块：进程间通信" class="headerlink" title="第二板块：进程间通信"></a>第二板块：进程间通信</h3><p>这部分考察不同进程如何传递数据，是后端与嵌入式开发的重难点。</p>
-<div class="md-table-scroll"><table>
-<thead>
-<tr>
-<th align="left">问题</th>
-<th align="left">级别</th>
-<th align="left">详细解答</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><strong>进程的通信方式IPC有哪些</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left">1. <strong>无名管道 (Pipe)</strong>：半双工，仅限亲缘进程。<br>2. <strong>有名管道 (FIFO)</strong>：半双工，允许无亲缘进程，以文件形式存在。<br>3. <strong>信号 (Signal)</strong>：异步通信，通知事件。<br>4. <strong>消息队列 (Message Queue)</strong>：链表结构，支持按类型取消息。<br>5. <strong>共享内存 (Shared Memory)</strong>：映射同一块物理内存，<strong>速度最快</strong>。<br>6. <strong>信号量 (Semaphore)</strong>：计数器，主要用于<strong>同步和互斥</strong>，而非传数据。<br>7. <strong>套接字 (Socket)</strong>：跨机器网络通信。</td>
-</tr>
-<tr>
-<td align="left"><strong>哪些通信方式需要借助内核？</strong></td>
-<td align="left">了解</td>
-<td align="left">几乎所有：管道、FIFO、消息队列、信号量、共享内存、Socket 都需要内核支持。</td>
-</tr>
-<tr>
-<td align="left"><strong>管道通信机制 (Pipe vs FIFO)</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>本质</strong>：内核中的缓冲区。<br><strong>无名管道</strong> (<code>pipe</code>)：无文件名，通过文件描述符操作。读端 <code>fd[0]</code>，写端 <code>fd[1]</code>。读空管道阻塞，写满管道阻塞。<br><strong>有名管道</strong> (<code>mkfifo</code>)：有文件名，可用于任意进程。若文件已存在会报错 <code>File exists</code>，需先判断再打开。</td>
-</tr>
-<tr>
-<td align="left"><strong>信号机制</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>定义</strong>：软件层次对中断的模拟，异步通信。<br><strong>分类</strong>：非实时 (1-31)，实时 (34-64)。<br><strong>处理方式</strong>：1. 默认动作 (通常终止)。2. 捕获 (执行信号处理函数)。3. 忽略。<br><strong>特殊</strong>：<code>SIGKILL</code> (9) (立即处死)和 <code>SIGSTOP</code> (19) (立即冻结)<strong>不能被忽略或阻塞</strong>。<br><strong>阻塞</strong>：将信号加入屏蔽集，暂时挂起不处理。<br>按下<code>ctrl+c</code>，程序收到<code>SIGINT</code>信号</td>
-</tr>
-<tr>
-<td align="left"><strong>消息队列</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>特点</strong>：链表结构，存放在内核。支持<strong>按类型</strong>读取消息（不一定要先进先出）。独立于进程，进程退出消息仍在。</td>
-</tr>
-<tr>
-<td align="left"><strong>共享内存机制</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>原理</strong>：多个进程的虚拟地址映射到同一块物理内存。<br><strong>优点</strong>：<strong>最快</strong>的 IPC，因为无需内核与用户空间的数据拷贝。<br><strong>注意</strong>：需配合信号量使用，解决同步竞争问题。</td>
-</tr>
-</tbody></table></div>
+<div class="tag-plugin colorful folders"><details class="folder" index="0"><summary><p>[必问] 进程的通信方式IPC有哪些</p>
+</summary><div class="body"><ol><li><strong>无名管道 (Pipe)</strong>：半双工，仅限亲缘进程。</li><li><strong>有名管道 (FIFO)</strong>：半双工，允许无亲缘进程，以文件形式存在。</li><li><strong>信号 (Signal)</strong>：异步通信，通知事件。</li><li><strong>消息队列 (Message Queue)</strong>：链表结构，支持按类型取消息。</li><li><strong>共享内存 (Shared Memory)</strong>：映射同一块物理内存，<strong>速度最快</strong>。</li><li><strong>信号量 (Semaphore)</strong>：计数器，主要用于<strong>同步和互斥</strong>，而非传数据。</li><li><strong>套接字 (Socket)</strong>：跨机器网络通信。</li></ol></div></details><details class="folder" index="1"><summary><p>[了解] 哪些通信方式需要借助内核？</p>
+</summary><div class="body"><p>几乎所有：管道、FIFO、消息队列、信号量、共享内存、Socket 都需要内核支持。</p></div></details><details class="folder" index="2"><summary><p>[必问] 管道通信机制 (Pipe vs FIFO)</p>
+</summary><div class="body"><p><strong>本质</strong>：内核中的缓冲区。<br><strong>无名管道</strong> (<code>pipe</code>)：无文件名，通过文件描述符操作。读端 <code>fd[0]</code>，写端 <code>fd[1]</code>。读空管道阻塞，写满管道阻塞。<br><strong>有名管道</strong> (<code>mkfifo</code>)：有文件名，可用于任意进程。若文件已存在会报错 <code>File exists</code>，需先判断再打开。</p></div></details><details class="folder" index="3"><summary><p>[必问] 信号机制</p>
+</summary><div class="body"><p><strong>定义</strong>：软件层次对中断的模拟，异步通信。<br><strong>分类</strong>：非实时 (1-31)，实时 (34-64)。<br><strong>处理方式</strong>：1. 默认动作 (通常终止)。2. 捕获 (执行信号处理函数)。3. 忽略。<br><strong>特殊</strong>：<code>SIGKILL</code> (9) (立即处死)和 <code>SIGSTOP</code> (19) (立即冻结)<strong>不能被忽略或阻塞</strong>。<br><strong>阻塞</strong>：将信号加入屏蔽集，暂时挂起不处理。<br>按下<code>ctrl+c</code>，程序收到<code>SIGINT</code>信号</p></div></details><details class="folder" index="4"><summary><p>[必问] 消息队列</p>
+</summary><div class="body"><p><strong>特点</strong>：链表结构，存放在内核。支持<strong>按类型</strong>读取消息（不一定要先进先出）。独立于进程，进程退出消息仍在。</p></div></details><details class="folder" index="5"><summary><p>[必问] 共享内存机制</p>
+</summary><div class="body"><p><strong>原理</strong>：多个进程的虚拟地址映射到同一块物理内存。<br><strong>优点</strong>：<strong>最快</strong>的 IPC，因为无需内核与用户空间的数据拷贝。<br><strong>注意</strong>：需配合信号量使用，解决同步竞争问题。</p></div></details></div>
+
 <hr>
-<h3 id="第三板块：多线程编程"><a href="#第三板块：多线程编程" class="headerlink" title="第三板块：多线程编程"></a>第三板块：多线程编程</h3><div class="md-table-scroll"><table>
-<thead>
-<tr>
-<th align="left">问题</th>
-<th align="left">级别</th>
-<th align="left">详细解答</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><strong>进程与线程的区别</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>1. 资源</strong>：进程是资源分配的基本单位 (独立地址空间)；<br>                线程是 CPU 调度的基本单位 (共享进程资源)。<br><strong>2. 开销</strong>：进程切换开销大 (切页表/上下文)；线程切换开销小。<br><strong>3. 通信</strong>：进程需 IPC；线程共享全局变量，通信简单但需同步。<br><strong>4. 健壮性</strong>：进程崩溃不影响其他进程；线程崩溃导致整个进程死掉。<br><strong>5. 场景</strong>：多进程适合高隔离、高稳定；多线程适合高并发、高性能。</td>
-</tr>
-<tr>
-<td align="left"><strong>线程具有相同的堆栈吗</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left"><strong>不相同</strong>。每个线程有自己独立的<strong>栈空间</strong> (Stack)，但共享<strong>堆</strong> (Heap)、全局变量和代码段。</td>
-</tr>
-<tr>
-<td align="left"><strong>线程有哪些属性</strong></td>
-<td align="left">了解</td>
-<td align="left">作用域、栈尺寸、栈地址、优先级、<strong>分离状态 (detached)</strong>、调度策略。</td>
-</tr>
-<tr>
-<td align="left"><strong>线程如何回收</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left">默认是 <code>joinable</code> 状态，必须由其他线程调用 <code>pthread_join()</code> 回收资源，否则产生“僵尸线程”。<br>调用 <code>pthread_detach()</code> 可设置为分离态，线程结束后自动释放资源。</td>
-</tr>
-<tr>
-<td align="left"><strong>线程的相关函数名</strong></td>
-<td align="left"></td>
-<td align="left">创建: <code>pthread_create</code><br>退出: <code>pthread_exit</code><br>等待: <code>pthread_join</code><br>取消: <code>pthread_cancel</code><br>分离: <code>pthread_detach</code></td>
-</tr>
-<tr>
-<td align="left"><strong>线程池原理</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left"><strong>组成</strong>：1. 任务队列 (链表)。2. 工作线程 (N个)。3. 管理者线程 (1个)。<br><strong>工作流程</strong>：<br>生产者将任务加入队列 → 唤醒条件变量中的工作线程 → 工作线程取任务执行 → 执行完继续等待。<br>管理者线程定期检测，根据任务量动态增删线程。</td>
-</tr>
-<tr>
-<td align="left"><strong>多线程与线程池区别</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>多线程</strong>：来一个任务创建一个线程，销毁也需时间。并发极大时，频繁创建销毁开销巨大。<br><strong>线程池</strong>：预先创建一组线程，复用这些线程处理任务。避免了频繁创建销毁的开销，防止资源耗尽。</td>
-</tr>
-<tr>
-<td align="left"><strong>协程 (Coroutine)</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left"><strong>定义</strong>：用户态轻量级线程。和普通线程由系统调度不同，协程由程序员控制切换，非抢占式。<br><strong>优势</strong>：单线程内实现多任务并发，无锁机制，切换极快，适合高并发 IO 密集型任务。</td>
-</tr>
-<tr>
-<td align="left"><strong>可重入函数</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left"><strong>定义</strong>：被多个执行流重复调用时，结果依然正确。<br><strong>条件</strong>：不使用全局/静态变量，不返回静态地址，仅依赖栈上变量。<br>重入讨论的是函数被中断后再进入的安全性。</td>
-</tr>
-</tbody></table></div>
+<h3 id="第三板块：多线程编程"><a href="#第三板块：多线程编程" class="headerlink" title="第三板块：多线程编程"></a>第三板块：多线程编程</h3><div class="tag-plugin colorful folders"><details class="folder" index="0"><summary><p>[必问] 进程与线程的区别</p>
+</summary><div class="body"><p><strong>1. 资源</strong>：进程是资源分配的基本单位 (独立地址空间)；<br>                线程是 CPU 调度的基本单位 (共享进程资源)。<br><strong>2. 开销</strong>：进程切换开销大 (切页表/上下文)；线程切换开销小。<br><strong>3. 通信</strong>：进程需 IPC；线程共享全局变量，通信简单但需同步。<br><strong>4. 健壮性</strong>：进程崩溃不影响其他进程；线程崩溃导致整个进程死掉。<br><strong>5. 场景</strong>：多进程适合高隔离、高稳定；多线程适合高并发、高性能。</p></div></details><details class="folder" index="1"><summary><p>[重点] 线程具有相同的堆栈吗</p>
+</summary><div class="body"><p><strong>不相同</strong>。每个线程有自己独立的<strong>栈空间</strong> (Stack)，但共享<strong>堆</strong> (Heap)、全局变量和代码段。</p></div></details><details class="folder" index="2"><summary><p>[了解] 线程有哪些属性</p>
+</summary><div class="body"><p>作用域、栈尺寸、栈地址、优先级、<strong>分离状态 (detached)</strong>、调度策略。</p></div></details><details class="folder" index="3"><summary><p>[必问] 线程如何回收</p>
+</summary><div class="body"><p>默认是 <code>joinable</code> 状态，必须由其他线程调用 <code>pthread_join()</code> 回收资源，否则产生“僵尸线程”。<br>调用 <code>pthread_detach()</code> 可设置为分离态，线程结束后自动释放资源。</p></div></details><details class="folder" index="4"><summary><p>线程的相关函数名</p>
+</summary><div class="body"><p>创建: <code>pthread_create</code><br>退出: <code>pthread_exit</code><br>等待: <code>pthread_join</code><br>取消: <code>pthread_cancel</code><br>分离: <code>pthread_detach</code></p></div></details><details class="folder" index="5"><summary><p>[重点] 线程池原理</p>
+</summary><div class="body"><p><strong>组成</strong>：1. 任务队列 (链表)。2. 工作线程 (N个)。3. 管理者线程 (1个)。<br><strong>工作流程</strong>：<br>生产者将任务加入队列 → 唤醒条件变量中的工作线程 → 工作线程取任务执行 → 执行完继续等待。<br>管理者线程定期检测，根据任务量动态增删线程。</p></div></details><details class="folder" index="6"><summary><p>[必问] 多线程与线程池区别</p>
+</summary><div class="body"><p><strong>多线程</strong>：来一个任务创建一个线程，销毁也需时间。并发极大时，频繁创建销毁开销巨大。<br><strong>线程池</strong>：预先创建一组线程，复用这些线程处理任务。避免了频繁创建销毁的开销，防止资源耗尽。</p></div></details><details class="folder" index="7"><summary><p>[重点] 协程 (Coroutine)</p>
+</summary><div class="body"><p><strong>定义</strong>：用户态轻量级线程。和普通线程由系统调度不同，协程由程序员控制切换，非抢占式。<br><strong>优势</strong>：单线程内实现多任务并发，无锁机制，切换极快，适合高并发 IO 密集型任务。</p></div></details><details class="folder" index="8"><summary><p>[重点] 可重入函数</p>
+</summary><div class="body"><p><strong>定义</strong>：被多个执行流重复调用时，结果依然正确。<br><strong>条件</strong>：不使用全局/静态变量，不返回静态地址，仅依赖栈上变量。<br>重入讨论的是函数被中断后再进入的安全性。</p></div></details></div>
+
 <hr>
 <h3 id="第四板块：同步与互斥"><a href="#第四板块：同步与互斥" class="headerlink" title="第四板块：同步与互斥"></a>第四板块：同步与互斥</h3><p>这部分是多线程编程的灵魂，解决资源竞争问题。</p>
-<div class="md-table-scroll"><table>
-<thead>
-<tr>
-<th align="left">问题</th>
-<th align="left">级别</th>
-<th align="left">详细解答</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><strong>线程的同步方式</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left">1. <strong>互斥锁 (Mutex)</strong>：保护临界区，独占访问。<br>2. <strong>信号量 (Semaphore)</strong>：控制并发数量，同步。<br>3. <strong>条件变量 (Cond)</strong>：等待通知，协调执行顺序。<br>4. <strong>读写锁 (RWLock)</strong>：读共享，写独占。</td>
-</tr>
-<tr>
-<td align="left"><strong>互斥锁 (Mutex)</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>作用</strong>：保证同一时刻只有一个线程访问共享资源。<br><strong>机制</strong>：抢不到锁的线程会<strong>阻塞</strong> (睡眠)。</td>
-</tr>
-<tr>
-<td align="left"><strong>自旋锁 (Spinlock)</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left"><strong>作用</strong>：抢不到锁的线程会<strong>循环等待</strong> (忙等)，不睡眠。<br><strong>对比</strong>：自旋锁不切换上下文，适合持有时间极短的场景；互斥锁会睡眠，适合持有时间长的场景。</td>
-</tr>
-<tr>
-<td align="left"><strong>读写锁</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left"><strong>特性</strong>：写独占，读共享。写锁优先级通常高于读锁。<br><strong>场景</strong>：读多写少 (大量读取，少量修改)。</td>
-</tr>
-<tr>
-<td align="left"><strong>信号量 (Semaphore)</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>本质</strong>：计数器。<code>P操作</code> (减/等待)，<code>V操作</code> (加/释放)。<br><strong>类型</strong>：<br>1. <strong>二值信号量</strong>：类似互斥锁 (0或1)。<br>2. <strong>计数信号量</strong>：控制并发数 (如连接池)。<br><strong>注意</strong>：信号量为0时 P 操作会阻塞。</td>
-</tr>
-<tr>
-<td align="left"><strong>线程的条件变量</strong></td>
-<td align="left"></td>
-<td align="left"><strong>特点</strong>：不能单独使用，必须配合互斥锁。<br><strong>作用</strong>：让线程在满足特定条件前休眠，避免忙轮询。<code>pthread_cond_wait</code> 会原子性地释放锁并进入休眠。</td>
-</tr>
-<tr>
-<td align="left"><strong>死锁如何产生及4个必要条件</strong></td>
-<td align="left"><strong>必问</strong></td>
-<td align="left"><strong>4个条件</strong> (缺一不可)：<br>拿独木桥上的两个人举例子：<br>1. <strong>互斥</strong>：资源独占，（你独占了你的桥面）<br>2. <strong>占有且等待</strong>：拿了资源不放，还想要新的。（你独占了你的桥面，还想要别人的桥面）<br>3. <strong>不可抢占</strong>：不能强行剥夺别人的资源。（你不能强行抢了别人的桥面）<br>4. <strong>循环等待</strong>：A等B，B等A。（你想要别人的桥面，别人也想要你的桥面）<br><strong>常见场景</strong>：同一线程重复上锁；两线程交叉上锁；持锁时被取消。</td>
-</tr>
-<tr>
-<td align="left"><strong>死锁处理方式</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left"><strong>预防</strong>：破坏上面的4种条件 (如一次性申请所有资源、按序申请)。<br><strong>避免</strong>：银行家算法 (分配前评估安全性)。<br><strong>检测与解除</strong>：剥夺资源、撤销进程。</td>
-</tr>
-<tr>
-<td align="left"><strong>同步方式的选择场景</strong></td>
-<td align="left">实战</td>
-<td align="left">● <strong>互斥锁</strong>：简单保护独占资源。<br>● <strong>信号量</strong>：生产者-消费者模型，控制资源数量。<br>● <strong>条件变量</strong>：等待某个事件发生 (如队列非空)。</td>
-</tr>
-</tbody></table></div>
-<h3 id="附加板块：嵌入式常见延伸"><a href="#附加板块：嵌入式常见延伸" class="headerlink" title="附加板块：嵌入式常见延伸"></a>附加板块：嵌入式常见延伸</h3><div class="md-table-scroll"><table>
-<thead>
-<tr>
-<th align="left">问题</th>
-<th align="left">级别</th>
-<th align="left">详细解答</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><strong>内核链表 (kernel list)</strong></td>
-<td align="left"></td>
-<td align="left"><strong>定义</strong>：Linux 内核专用双向循环链表。<br><strong>特点</strong>：<br>1. 指针封装在 <code>struct list_head</code> 中。<br>2. <strong>数据与链表分离</strong>：链表节点嵌入在用户数据结构中，通过 <code>container_of</code> 宏反推数据地址。<br>3. 提供丰富宏操作：<code>list_add</code>, <code>list_del</code>, <code>list_for_each_entry</code>。</td>
-</tr>
-<tr>
-<td align="left"><strong>Lvgl是什么？</strong></td>
-<td align="left"><strong>重点</strong></td>
-<td align="left"><strong>LVGL (Light and Versatile Graphics Library)</strong>：开源嵌入式 GUI 库。<br><strong>特点</strong>：轻量 (适合 MCU)、控件丰富、跨平台、支持多输入设备。<br><strong>场景</strong>：智能手表、工业仪表、物联网设备界面。</td>
-</tr>
-</tbody></table></div>
+<div class="tag-plugin colorful folders"><details class="folder" index="0"><summary><p>[必问] 线程的同步方式</p>
+</summary><div class="body"><ol><li><strong>互斥锁 (Mutex)</strong>：保护临界区，独占访问。</li><li><strong>信号量 (Semaphore)</strong>：控制并发数量，同步。</li><li><strong>条件变量 (Cond)</strong>：等待通知，协调执行顺序。</li><li><strong>读写锁 (RWLock)</strong>：读共享，写独占。</li></ol></div></details><details class="folder" index="1"><summary><p>[必问] 互斥锁 (Mutex)</p>
+</summary><div class="body"><p><strong>作用</strong>：保证同一时刻只有一个线程访问共享资源。<br><strong>机制</strong>：抢不到锁的线程会<strong>阻塞</strong> (睡眠)。</p></div></details><details class="folder" index="2"><summary><p>[重点] 自旋锁 (Spinlock)</p>
+</summary><div class="body"><p><strong>作用</strong>：抢不到锁的线程会<strong>循环等待</strong> (忙等)，不睡眠。<br><strong>对比</strong>：自旋锁不切换上下文，适合持有时间极短的场景；互斥锁会睡眠，适合持有时间长的场景。</p></div></details><details class="folder" index="3"><summary><p>[重点] 读写锁</p>
+</summary><div class="body"><p><strong>特性</strong>：写独占，读共享。写锁优先级通常高于读锁。<br><strong>场景</strong>：读多写少 (大量读取，少量修改)。</p></div></details><details class="folder" index="4"><summary><p>[必问] 信号量 (Semaphore)</p>
+</summary><div class="body"><p><strong>本质</strong>：计数器。<code>P操作</code> (减/等待)，<code>V操作</code> (加/释放)。<br><strong>类型</strong>：</p><ol><li><strong>二值信号量</strong>：类似互斥锁 (0或1)。</li><li><strong>计数信号量</strong>：控制并发数 (如连接池)。<br><strong>注意</strong>：信号量为0时 P 操作会阻塞。</li></ol></div></details><details class="folder" index="5"><summary><p>线程的条件变量</p>
+</summary><div class="body"><p><strong>特点</strong>：不能单独使用，必须配合互斥锁。<br><strong>作用</strong>：让线程在满足特定条件前休眠，避免忙轮询。<code>pthread_cond_wait</code> 会原子性地释放锁并进入休眠。</p></div></details><details class="folder" index="6"><summary><p>[必问] 死锁如何产生及4个必要条件</p>
+</summary><div class="body"><p><strong>4个条件</strong> (缺一不可)：<br>拿独木桥上的两个人举例子：</p><ol><li><strong>互斥</strong>：资源独占，（你独占了你的桥面）</li><li><strong>占有且等待</strong>：拿了资源不放，还想要新的。（你独占了你的桥面，还想要别人的桥面）</li><li><strong>不可抢占</strong>：不能强行剥夺别人的资源。（你不能强行抢了别人的桥面）</li><li><strong>循环等待</strong>：A等B，B等A。（你想要别人的桥面，别人也想要你的桥面）<br><strong>常见场景</strong>：同一线程重复上锁；两线程交叉上锁；持锁时被取消。</li></ol></div></details><details class="folder" index="7"><summary><p>[重点] 死锁处理方式</p>
+</summary><div class="body"><p><strong>预防</strong>：破坏上面的4种条件 (如一次性申请所有资源、按序申请)。<br><strong>避免</strong>：银行家算法 (分配前评估安全性)。<br><strong>检测与解除</strong>：剥夺资源、撤销进程。</p></div></details><details class="folder" index="8"><summary><p>[实战] 同步方式的选择场景</p>
+</summary><div class="body"><ul><li><strong>互斥锁</strong>：简单保护独占资源。</li><li><strong>信号量</strong>：生产者-消费者模型，控制资源数量。</li><li><strong>条件变量</strong>：等待某个事件发生 (如队列非空)。</li></ul></div></details></div>
+
+<h3 id="附加板块：嵌入式常见延伸"><a href="#附加板块：嵌入式常见延伸" class="headerlink" title="附加板块：嵌入式常见延伸"></a>附加板块：嵌入式常见延伸</h3><div class="tag-plugin colorful folders"><details class="folder" index="0"><summary><p>内核链表 (kernel list)</p>
+</summary><div class="body"><p><strong>定义</strong>：Linux 内核专用双向循环链表。<br><strong>特点</strong>：</p><ol><li>指针封装在 <code>struct list_head</code> 中。</li><li><strong>数据与链表分离</strong>：链表节点嵌入在用户数据结构中，通过 <code>container_of</code> 宏反推数据地址。</li><li>提供丰富宏操作：<code>list_add</code>, <code>list_del</code>, <code>list_for_each_entry</code>。</li></ol></div></details><details class="folder" index="1"><summary><p>[重点] Lvgl是什么？</p>
+</summary><div class="body"><p><strong>LVGL (Light and Versatile Graphics Library)</strong>：开源嵌入式 GUI 库。<br><strong>特点</strong>：轻量 (适合 MCU)、控件丰富、跨平台、支持多输入设备。<br><strong>场景</strong>：智能手表、工业仪表、物联网设备界面。</p></div></details></div>
 
 
 

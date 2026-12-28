@@ -947,13 +947,9 @@
 <li>但如果有的数据要求初值非 0，那就需要使用 ROM 记录该初始值，运行时再复制到 RAM。</li>
 </ul>
 <p>启动文件中的 <code>Stack_Size</code> 是可以设定的。堆、栈大小可以在对应芯片型号的启动文件里配置（例如 STM32F407 使用 <code>startup_stm32f40_41xxx.s</code>，STM32F1 大容量型号使用 <code>startup_stm32f10x_hd.s</code>）。<br><img class="lazy" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAABGdBTUEAALGPC/xhBQAAADhlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAAqACAAQAAAABAAAAAaADAAQAAAABAAAAAQAAAADa6r/EAAAAC0lEQVQIHWNgAAIAAAUAAY27m/MAAAAASUVORK5CYII=" data-src="https://image.skyforever.top/blog/2025/11/c44734dd29c7bbc373615f5c5bbba9dc.png" alt="启动文件中的堆栈设置" onerror="this.onerror&#x3D;null;this.src&#x3D;&quot;&#x2F;images&#x2F;stellar-error.491ee870f4940739.svg&quot;"></p>
-<ul>
-<li>一般程序，（在允许范围内）设置多少STACK，并不影响程序真实使用的RAM大小，(编译出来的HEX文件都是一样),程序还是按照它原本的状态使用RAM，把STACK设置为0，并不是真实地减少RAM使用。仅仅是欺骗一下编译器，让程序表面上看起来少用了RAM。只是在Debug调试时会提示错，栈溢出。<ul>
-<li>单片机代码在函数里定义一个大数组 int buf[8192]，栈要是小于8192是会死的很惨。</li>
-<li>设置一定size的STACK，也并不是真的就多使用了RAM，只是让编译器帮你检查一下，是否能够保证有size大小的RAM没有被占用，可以用来作为堆栈。</li>
-</ul>
-</li>
-</ul>
+<div class="tag-plugin colorful note" color="warning"><div class="title"><strong><p>栈大小设置误区</p>
+</strong></div><div class="body"><p>一般程序在允许范围内设置多少 <code>STACK</code>，并不影响程序真实使用的 RAM 大小（编译出来的 HEX 文件都是一样的），程序还是按照原本的状态使用 RAM。把 <code>STACK</code> 设置为 0 并不是真的减少 RAM 使用，仅仅是欺骗编译器，Debug 调试时会提示栈溢出。</p><ul><li>单片机代码在函数里定义一个大数组 <code>int buf[8192]</code>，栈要是小于 8192 就会溢出崩溃。</li><li>设置一定 size 的 <code>STACK</code>，只是让编译器帮你检查是否能保证有这么大的空闲 RAM 可以作为堆栈。</li></ul></div></div>
+
 <p>flash占用空间可以在最终生成的bin文件查看，刚好是13116字节大小。<br><img class="lazy" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAABGdBTUEAALGPC/xhBQAAADhlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAAqACAAQAAAABAAAAAaADAAQAAAABAAAAAQAAAADa6r/EAAAAC0lEQVQIHWNgAAIAAAUAAY27m/MAAAAASUVORK5CYII=" data-src="https://image.skyforever.top/blog/2025/11/c0d12bf75d4900acca2b79ae6b869cab.png" alt="二进制文件大小" onerror="this.onerror&#x3D;null;this.src&#x3D;&quot;&#x2F;images&#x2F;stellar-error.491ee870f4940739.svg&quot;"><br>ram 占用空间在生成的 <code>.map</code> 文件中：</p>
 <p><img class="lazy" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAABGdBTUEAALGPC/xhBQAAADhlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAAqACAAQAAAABAAAAAaADAAQAAAABAAAAAQAAAADa6r/EAAAAC0lEQVQIHWNgAAIAAAUAAY27m/MAAAAASUVORK5CYII=" data-src="https://image.skyforever.top/blog/2025/11/c65e8a4dfc934e81273aebb09459006b.png" alt="内存映射文件中的占用" onerror="this.onerror&#x3D;null;this.src&#x3D;&quot;&#x2F;images&#x2F;stellar-error.491ee870f4940739.svg&quot;"></p>
 <p>map 文件中显示 ram 占用的 size 为 <code>0x19c0</code>，转换为 10 进制为 6592，而 <code>RW-data + ZI-data = 180 + 6412 = 6592</code>。</p>
@@ -981,7 +977,8 @@
 </ul>
 <h3 id="压栈"><a href="#压栈" class="headerlink" title="压栈"></a>压栈</h3><p>压栈（PUSH）： SP 先自减 4，再存入新的数值。<br><img class="lazy" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAABGdBTUEAALGPC/xhBQAAADhlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAAqACAAQAAAABAAAAAaADAAQAAAABAAAAAQAAAADa6r/EAAAAC0lEQVQIHWNgAAIAAAUAAY27m/MAAAAASUVORK5CYII=" data-src="https://image.skyforever.top/blog/2025/11/266aa595276e76e27fd45faec9085d40.png" alt="压栈过程" onerror="this.onerror&#x3D;null;this.src&#x3D;&quot;&#x2F;images&#x2F;stellar-error.491ee870f4940739.svg&quot;"></p>
 <h3 id="出栈"><a href="#出栈" class="headerlink" title="出栈"></a>出栈</h3><p>先从 SP 指针处读取上一次被压入的值，再把 SP 指针自增 4。<br><img class="lazy" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAABGdBTUEAALGPC/xhBQAAADhlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAAqACAAQAAAABAAAAAaADAAQAAAABAAAAAQAAAADa6r/EAAAAC0lEQVQIHWNgAAIAAAUAAY27m/MAAAAASUVORK5CYII=" data-src="https://image.skyforever.top/blog/2025/11/38ebb5f6316ff3a25428fc86970b5f4a.png" alt="出栈过程" onerror="this.onerror&#x3D;null;this.src&#x3D;&quot;&#x2F;images&#x2F;stellar-error.491ee870f4940739.svg&quot;"></p>
-<p>虽然 POP 后被压入的数值还保存在栈中，但它已经无效了，因为下次的 PUSH 将覆盖它的值！</p>
+<div class="tag-plugin colorful note" color="warning"><div class="title">注意</div><div class="body"><p>虽然 POP 后被压入的数值还保存在栈中，但它已经无效了，因为下次的 PUSH 将覆盖它的值！</p></div></div>
+
 <h3 id="双堆栈机制"><a href="#双堆栈机制" class="headerlink" title="双堆栈机制"></a>双堆栈机制</h3><ul>
 <li>堆栈分为主堆栈（MSP）和进程堆栈（PSP），由CONTROL寄存器（特殊功能寄存器）决定当前使用哪个堆栈指针。</li>
 </ul>
